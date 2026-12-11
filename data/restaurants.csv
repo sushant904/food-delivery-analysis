@@ -1,0 +1,31 @@
+Restaurant_ID,Restaurant_Name,Cuisine,City,Restaurant_Rating
+R2001,Spice Route,Burgers,Navi Mumbai,3.9
+R2002,Urban Tadka,Maharashtrian,Navi Mumbai,4.1
+R2003,Dosa House,North Indian,Mumbai,3.8
+R2004,Burger Hub,North Indian,Thane,4.0
+R2005,Pizza Point,Pizza,Pune,4.3
+R2006,Biryani Bowl,Maharashtrian,Thane,4.5
+R2007,Wok Express,Chinese,Navi Mumbai,4.6
+R2008,Curry Culture,Burgers,Thane,4.6
+R2009,The Sandwich Co,North Indian,Thane,4.5
+R2010,Cafe Aroma,Pizza,Navi Mumbai,4.4
+R2011,South Street,Maharashtrian,Thane,3.8
+R2012,Punjabi Zaika,Burgers,Mumbai,4.0
+R2013,Roll Nation,Maharashtrian,Mumbai,4.1
+R2014,Healthy Bites,Fast Food,Mumbai,3.5
+R2015,Maharaja Meals,Pizza,Navi Mumbai,4.2
+R2016,Tandoori Tales,Burgers,Mumbai,4.1
+R2017,Pasta Corner,Multi-Cuisine,Pune,4.6
+R2018,Street Chaat,Biryani,Mumbai,4.9
+R2019,Coastal Kitchen,Biryani,Pune,4.2
+R2020,The Food Lab,Burgers,Navi Mumbai,3.9
+R2021,Wrap & Roll,Maharashtrian,Navi Mumbai,3.5
+R2022,Noodle Nation,Pizza,Mumbai,4.8
+R2023,Royal Biryani,Biryani,Navi Mumbai,4.8
+R2024,Green Leaf,Pizza,Pune,3.8
+R2025,Desi Rasoi,Biryani,Mumbai,4.4
+R2026,Grill House,Fast Food,Thane,3.5
+R2027,Mumbai Tiffin,Maharashtrian,Pune,3.6
+R2028,Sweet & Spice,Fast Food,Mumbai,3.7
+R2029,Kitchen 24,Biryani,Thane,3.8
+R2030,Food Junction,Multi-Cuisine,Mumbai,4.9

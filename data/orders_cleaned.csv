@@ -1,0 +1,1201 @@
+Order_ID,Order_Date,Customer_ID,Restaurant_ID,City,Order_Value,Delivery_Time_Min,Distance_KM,Payment_Method,Order_Status,Rating,Discount,Delivery_Fee,Customer_Type,Restaurant_Name,Cuisine
+O50924,2026-02-21,C1110,R2016,Thane,113,40.0,4.9,CARD,Delivered,5.0,11.0,27,New,Tandoori Tales,Burgers
+O50754,2026-01-05,C1059,R2027,Mumbai,126,32.0,5.3,UPI,Delivered,5.0,0.0,32,New,Mumbai Tiffin,Maharashtrian
+O50056,2026-03-25,C1019,R2011,Thane,128,25.0,0.8,CARD,Delivered,3.0,26.0,39,Returning,South Street,Maharashtrian
+O50831,2026-06-27,C1063,R2025,Mumbai,129,41.0,0.8,CARD,Delivered,4.0,0.0,45,Returning,Desi Rasoi,Biryani
+O50197,2026-08-10,C1118,R2003,Pune,157,52.0,6.0,CARD,Delivered,5.0,16.0,51,New,Dosa House,North Indian
+O50216,2026-04-08,C1049,R2016,Navi Mumbai,157,34.0,4.9,CARD,Delivered,5.0,0.0,52,Returning,Tandoori Tales,Burgers
+O50091,2026-02-17,C1048,R2030,Mumbai,159,40.0,5.8,CASH,Delivered,5.0,32.0,47,Returning,Food Junction,Multi-Cuisine
+O50022,2026-08-29,C1055,R2024,Mumbai,176,16.0,8.1,WALLET,Delivered,2.0,0.0,39,Returning,Green Leaf,Pizza
+O50478,2026-03-17,C1013,R2016,Mumbai,176,40.0,3.0,UPI,Delivered,4.0,26.0,53,Returning,Tandoori Tales,Burgers
+O51023,2026-02-14,C1046,R2001,Mumbai,178,33.0,5.8,UPI,Delivered,4.0,0.0,54,Returning,Spice Route,Burgers
+O50827,2026-05-26,C1046,R2007,Mumbai,183,18.0,6.8,CARD,Delivered,5.0,9.0,22,Returning,Wok Express,Chinese
+O50054,2026-02-07,C1132,R2021,Thane,190,32.0,4.5,UPI,Delivered,4.0,19.0,46,New,Wrap & Roll,Maharashtrian
+O50787,2026-02-18,C1147,R2024,Pune,193,31.0,2.3,UPI,Delivered,5.0,39.0,36,Returning,Green Leaf,Pizza
+O50564,2026-03-05,C1012,R2026,Thane,214,49.0,3.3,UPI,Delivered,5.0,0.0,47,Returning,Grill House,Fast Food
+O50108,2026-05-29,C1025,R2015,Mumbai,216,32.0,3.6,CARD,Delivered,3.0,43.0,62,Returning,Maharaja Meals,Pizza
+O50125,2026-04-03,C1106,R2006,Navi Mumbai,216,42.0,4.9,UPI,Cancelled,,22.0,44,New,Biryani Bowl,Maharashtrian
+O50948,2026-08-27,C1068,R2017,Mumbai,217,35.0,0.8,UPI,Delivered,5.0,11.0,49,Returning,Pasta Corner,Multi-Cuisine
+O50512,2026-03-06,C1086,R2013,Mumbai,226,22.0,,UPI,Cancelled,,0.0,53,New,Roll Nation,Maharashtrian
+O50997,2026-05-10,C1076,R2018,Pune,227,28.0,4.1,CARD,Delivered,5.0,11.0,65,Returning,Street Chaat,Biryani
+O51103,2026-04-19,C1094,R2022,Pune,242,47.0,4.2,CARD,Delivered,4.0,48.0,40,Returning,Noodle Nation,Pizza
+O50469,2026-03-23,C1122,R2004,Mumbai,243,50.0,50.0,UPI,Delivered,5.0,12.0,36,Returning,Burger Hub,North Indian
+O50744,2026-06-02,C1066,R2017,Mumbai,245,59.0,4.6,CARD,Delivered,5.0,0.0,34,Returning,Pasta Corner,Multi-Cuisine
+O50537,2026-01-22,C1128,R2013,Thane,247,36.0,5.0,UPI,Pending,,0.0,29,Returning,Roll Nation,Maharashtrian
+O50808,2026-05-06,C1109,R2026,Pune,248,25.0,2.5,UPI,Delivered,5.0,25.0,49,New,Grill House,Fast Food
+O50961,2026-08-10,C1035,R2006,Mumbai,249,45.0,7.3,UPI,Delivered,5.0,0.0,49,Returning,Biryani Bowl,Maharashtrian
+O50390,2026-07-02,C1120,R2009,Mumbai,252,20.0,0.8,WALLET,Delivered,5.0,50.0,38,Returning,The Sandwich Co,North Indian
+O51049,2026-08-16,C1039,R2005,Navi Mumbai,252,25.0,7.6,CARD,Delivered,4.0,50.0,65,Returning,Pizza Point,Pizza
+O50481,2026-06-05,C1032,R2008,Navi Mumbai,253,33.0,0.8,CARD,Pending,,51.0,40,New,Curry Culture,Burgers
+O50578,2026-02-03,C1020,R2011,Pune,253,45.0,6.7,CARD,Delivered,5.0,51.0,46,New,South Street,Maharashtrian
+O50946,2026-04-24,C1078,R2005,Mumbai,253,51.0,3.3,UPI,Delivered,5.0,51.0,45,New,Pizza Point,Pizza
+O50073,2026-02-16,C1060,R2026,Mumbai,254,31.0,3.9,UPI,Pending,,51.0,62,New,Grill House,Fast Food
+O50716,2026-02-14,C1115,R2008,Thane,256,42.0,2.6,CASH,Delivered,5.0,0.0,44,Returning,Curry Culture,Burgers
+O50191,2026-01-15,C1035,R2004,Mumbai,258,33.0,1.0,CASH,Delivered,4.0,0.0,57,Returning,Burger Hub,North Indian
+O50548,2026-03-22,C1104,R2005,Thane,259,31.0,1.1,UPI,Delivered,5.0,0.0,55,Returning,Pizza Point,Pizza
+O50474,2026-05-16,C1140,R2001,Pune,264,27.0,2.2,CASH,Delivered,4.0,13.0,36,Returning,Spice Route,Burgers
+O51066,2026-02-14,C1090,R2001,Mumbai,266,33.0,5.9,UPI,Delivered,5.0,13.0,27,Returning,Spice Route,Burgers
+O50018,2026-04-02,C1102,R2004,Pune,270,44.0,4.8,CARD,Pending,,,51,Returning,Burger Hub,North Indian
+O50736,2026-05-11,C1065,R2023,Mumbai,273,32.0,7.0,CARD,Delivered,4.0,41.0,58,New,Royal Biryani,Biryani
+O50344,2026-07-08,C1130,R2027,Mumbai,274,26.0,10.0,CARD,Delivered,4.0,55.0,28,Returning,Mumbai Tiffin,Maharashtrian
+O51155,2026-07-26,C1136,R2022,Mumbai,275,30.0,4.9,UPI,Delivered,4.0,28.0,57,New,Noodle Nation,Pizza
+O51146,2026-02-23,C1019,R2002,Thane,277,33.0,4.4,WALLET,Delivered,5.0,14.0,54,Returning,Urban Tadka,Maharashtrian
+O50850,2026-01-06,C1116,R2010,Pune,278,24.0,6.4,WALLET,Delivered,4.0,14.0,43,Returning,Cafe Aroma,Pizza
+O51059,2026-02-25,C1108,R2019,Navi Mumbai,278,29.0,1.3,UPI,Delivered,4.0,42.0,57,Returning,Coastal Kitchen,Biryani
+O50513,2026-05-07,C1150,R2007,Thane,280,56.0,2.0,UPI,Delivered,5.0,0.0,53,New,Wok Express,Chinese
+O50653,2026-05-07,C1069,R2030,Navi Mumbai,283,46.0,2.2,UPI,Delivered,5.0,0.0,48,New,Food Junction,Multi-Cuisine
+O50813,2026-02-16,C1040,R2004,Thane,283,39.0,2.9,CARD,Delivered,2.0,0.0,42,Returning,Burger Hub,North Indian
+O51182,2026-05-27,C1035,R2027,Mumbai,283,32.0,2.9,UPI,Delivered,4.0,57.0,31,Returning,Mumbai Tiffin,Maharashtrian
+O50089,2026-06-19,C1012,R2011,Thane,284,39.0,5.4,CASH,Delivered,4.0,57.0,34,Returning,South Street,Maharashtrian
+O51054,2026-05-09,C1077,R2023,Pune,284,24.0,7.3,CASH,Delivered,5.0,28.0,57,Returning,Royal Biryani,Biryani
+O50632,2026-07-18,C1124,R2011,Pune,288,41.0,1.3,WALLET,Delivered,5.0,0.0,41,New,South Street,Maharashtrian
+O50061,2026-02-06,C1109,R2022,Pune,289,53.0,5.6,WALLET,Delivered,5.0,0.0,43,New,Noodle Nation,Pizza
+O50128,2026-01-19,C1077,R2005,Pune,293,36.0,5.9,UPI,Delivered,4.0,44.0,40,Returning,Pizza Point,Pizza
+O50119,2026-02-01,C1117,R2017,Thane,294,45.0,6.2,CARD,Delivered,5.0,29.0,50,Returning,Pasta Corner,Multi-Cuisine
+O50146,2026-08-09,C1054,R2016,Thane,294,40.0,7.2,UPI,Delivered,2.0,59.0,45,Returning,Tandoori Tales,Burgers
+O51082,2026-06-19,C1143,R2005,Mumbai,298,30.0,5.6,CASH,Delivered,5.0,0.0,46,Returning,Pizza Point,Pizza
+O50555,2026-05-06,C1046,R2022,Mumbai,299,30.0,3.9,WALLET,Delivered,4.0,15.0,22,Returning,Noodle Nation,Pizza
+O50609,2026-01-18,C1076,R2029,Pune,300,36.0,4.4,UPI,Delivered,5.0,45.0,53,Returning,Kitchen 24,Biryani
+O50019,2026-01-06,C1005,R2019,Pune,303,32.0,5.0,CARD,Delivered,2.0,30.0,53,New,Coastal Kitchen,Biryani
+O51051,2026-02-05,C1011,R2007,Mumbai,305,35.0,5.6,CASH,Delivered,5.0,0.0,30,New,Wok Express,Chinese
+O50134,2026-01-23,C1095,R2016,Pune,307,35.0,3.0,CARD,Delivered,4.0,0.0,64,Returning,Tandoori Tales,Burgers
+O50427,2026-05-15,C1087,R2022,Mumbai,313,18.0,4.1,CARD,Delivered,5.0,0.0,38,Returning,Noodle Nation,Pizza
+O50618,2026-07-01,C1063,R2030,Mumbai,313,14.0,4.0,UPI,Delivered,3.0,0.0,47,Returning,Food Junction,Multi-Cuisine
+O50704,2026-06-17,C1120,R2005,Mumbai,313,24.0,1.9,WALLET,Delivered,3.0,16.0,34,Returning,Pizza Point,Pizza
+O50972,2026-03-05,C1035,R2027,Mumbai,314,41.0,11.0,CARD,Cancelled,,31.0,41,Returning,Mumbai Tiffin,Maharashtrian
+O50154,2026-01-13,C1150,R2025,Thane,317,31.0,7.2,CARD,Delivered,3.0,63.0,34,New,Desi Rasoi,Biryani
+O50269,2026-03-03,C1149,R2014,Thane,320,12.0,3.3,CASH,Delivered,4.0,16.0,47,New,Healthy Bites,Fast Food
+O50956,2026-06-10,C1127,R2002,Mumbai,320,32.0,7.2,UPI,Delivered,5.0,64.0,51,Returning,Urban Tadka,Maharashtrian
+O51123,2026-03-12,C1073,R2029,Mumbai,321,21.0,7.2,UPI,Delivered,5.0,16.0,32,New,Kitchen 24,Biryani
+O51115,2026-08-18,C1023,R2024,Mumbai,322,22.0,6.0,UPI,Delivered,5.0,48.0,64,New,Green Leaf,Pizza
+O50915,2026-02-27,C1078,R2007,Mumbai,324,31.0,2.0,UPI,Delivered,5.0,16.0,39,New,Wok Express,Chinese
+O50928,2026-08-03,C1071,R2010,Mumbai,324,36.0,2.1,WALLET,Delivered,5.0,16.0,53,Returning,Cafe Aroma,Pizza
+O50942,2026-05-12,C1052,R2015,Mumbai,324,19.0,3.4,CARD,Delivered,5.0,16.0,58,Returning,Maharaja Meals,Pizza
+O50544,2026-04-25,C1108,R2026,Navi Mumbai,325,39.0,2.3,WALLET,Delivered,4.0,32.0,47,Returning,Grill House,Fast Food
+O50364,2026-06-05,C1004,R2030,Mumbai,326,28.0,6.9,UPI,Cancelled,,0.0,43,Returning,Food Junction,Multi-Cuisine
+O50340,2026-08-12,C1060,R2026,Mumbai,327,41.0,4.7,UPI,Delivered,5.0,16.0,42,New,Grill House,Fast Food
+O50502,2026-05-13,C1012,R2007,Thane,327,21.0,1.4,UPI,Delivered,5.0,49.0,48,Returning,Wok Express,Chinese
+O50804,2026-05-03,C1130,R2007,Mumbai,327,32.0,4.3,UPI,Delivered,4.0,0.0,38,Returning,Wok Express,Chinese
+O50445,2026-08-07,C1143,R2014,Mumbai,331,35.0,5.2,CARD,Delivered,5.0,66.0,48,Returning,Healthy Bites,Fast Food
+O50863,2026-01-19,C1051,R2030,Thane,332,52.0,3.9,WALLET,Delivered,4.0,17.0,42,Returning,Food Junction,Multi-Cuisine
+O50487,2026-08-13,C1017,R2021,Thane,334,28.0,5.8,UPI,Delivered,2.0,33.0,48,New,Wrap & Roll,Maharashtrian
+O50841,2026-08-23,C1069,R2024,Navi Mumbai,337,18.0,4.0,WALLET,Delivered,2.0,17.0,50,New,Green Leaf,Pizza
+O50657,2026-03-21,C1149,R2005,Thane,343,18.0,10.8,UPI,Delivered,3.0,17.0,38,New,Pizza Point,Pizza
+O50014,2026-05-21,C1085,R2021,Mumbai,347,27.0,2.2,UPI,Delivered,5.0,35.0,38,New,Wrap & Roll,Maharashtrian
+O50900,2026-07-21,C1099,R2030,Mumbai,348,20.0,2.8,UPI,Delivered,5.0,0.0,39,New,Food Junction,Multi-Cuisine
+O50355,2026-06-12,C1137,R2005,Navi Mumbai,349,53.0,7.6,UPI,Delivered,5.0,52.0,58,Returning,Pizza Point,Pizza
+O50782,2026-07-26,C1042,R2026,Mumbai,349,35.0,5.5,UPI,Delivered,4.0,35.0,33,Returning,Grill House,Fast Food
+O50919,2026-08-19,C1088,R2021,Mumbai,350,33.0,2.1,CASH,Delivered,4.0,0.0,40,Returning,Wrap & Roll,Maharashtrian
+O51060,2026-06-24,C1019,R2019,Thane,354,46.0,5.1,WALLET,Cancelled,,18.0,50,Returning,Coastal Kitchen,Biryani
+O50273,2026-04-26,C1016,R2015,Mumbai,355,12.0,4.6,CARD,Delivered,3.0,0.0,56,New,Maharaja Meals,Pizza
+O50634,2026-04-19,C1103,R2001,Pune,358,43.0,6.2,UPI,Pending,,0.0,54,New,Spice Route,Burgers
+O50155,2026-05-07,C1118,R2030,Pune,359,36.0,3.2,CASH,Delivered,5.0,36.0,28,New,Food Junction,Multi-Cuisine
+O50912,2026-02-02,C1035,R2015,Mumbai,361,43.0,5.1,UPI,Delivered,3.0,36.0,55,Returning,Maharaja Meals,Pizza
+O51181,2026-05-07,C1101,R2015,Navi Mumbai,362,12.0,6.8,CARD,Delivered,4.0,0.0,46,New,Maharaja Meals,Pizza
+O50397,2026-03-27,C1052,R2016,Mumbai,367,18.0,6.6,UPI,Delivered,4.0,73.0,43,Returning,Tandoori Tales,Burgers
+O50938,2026-02-13,C1030,R2017,Mumbai,371,30.0,3.4,CASH,Delivered,5.0,37.0,48,New,Pasta Corner,Multi-Cuisine
+O50200,2026-08-26,C1046,R2013,Mumbai,374,37.0,7.0,UPI,Delivered,4.0,56.0,48,Returning,Roll Nation,Maharashtrian
+O50048,2026-01-19,C1073,R2017,Mumbai,375,38.0,4.4,UPI,Delivered,4.0,56.0,43,New,Pasta Corner,Multi-Cuisine
+O50431,2026-08-03,C1101,R2028,Navi Mumbai,376,40.0,3.8,CARD,Delivered,4.0,19.0,53,New,Sweet & Spice,Fast Food
+O50794,2026-01-22,C1085,R2024,Mumbai,376,42.0,0.8,CASH,Delivered,5.0,56.0,57,New,Green Leaf,Pizza
+O50393,2026-04-05,C1013,R2005,Mumbai,377,49.0,5.4,CARD,Delivered,4.0,19.0,47,Returning,Pizza Point,Pizza
+O50687,2026-05-15,C1106,R2030,Navi Mumbai,377,48.0,5.1,CARD,Delivered,4.0,57.0,30,New,Food Junction,Multi-Cuisine
+O50541,2026-06-03,C1144,R2012,Mumbai,379,20.0,1.2,UPI,Delivered,5.0,19.0,45,New,Punjabi Zaika,Burgers
+O50658,2026-04-15,C1074,R2025,Navi Mumbai,379,12.0,3.8,UPI,Delivered,3.0,38.0,42,Returning,Desi Rasoi,Biryani
+O50282,2026-03-27,C1075,R2012,Pune,380,31.0,4.0,UPI,Cancelled,,57.0,45,Returning,Punjabi Zaika,Burgers
+O50386,2026-08-07,C1079,R2012,Thane,380,67.0,1.5,UPI,Delivered,5.0,38.0,33,New,Punjabi Zaika,Burgers
+O50005,2026-03-01,C1084,R2010,Mumbai,382,46.0,8.1,CARD,Delivered,4.0,38.0,34,New,Cafe Aroma,Pizza
+O50833,2026-05-28,C1119,R2004,Mumbai,382,52.0,5.5,UPI,Delivered,5.0,76.0,59,Returning,Burger Hub,North Indian
+O50374,2026-07-12,C1124,R2005,Pune,386,28.0,5.9,WALLET,Delivered,3.0,77.0,45,New,Pizza Point,Pizza
+O50138,2026-03-15,C1141,R2022,Pune,388,52.0,4.1,CARD,Delivered,3.0,39.0,29,Returning,Noodle Nation,Pizza
+O50611,2026-08-23,C1058,R2021,Thane,388,35.0,4.5,UPI,Delivered,5.0,78.0,38,New,Wrap & Roll,Maharashtrian
+O50551,2026-07-03,C1098,R2018,Navi Mumbai,389,57.0,7.3,UPI,Delivered,5.0,58.0,31,Returning,Street Chaat,Biryani
+O50843,2026-03-11,C1131,R2008,Pune,389,52.0,4.1,CARD,Delivered,3.0,0.0,30,New,Curry Culture,Burgers
+O51105,2026-07-11,C1002,R2015,Mumbai,390,60.0,10.1,UPI,Cancelled,,39.0,48,Returning,Maharaja Meals,Pizza
+O51166,2026-06-26,C1075,R2009,Pune,393,39.0,8.5,CARD,Delivered,4.0,0.0,57,Returning,The Sandwich Co,North Indian
+O50170,2026-06-13,C1050,R2025,Pune,398,27.0,4.7,CARD,Delivered,5.0,60.0,64,New,Desi Rasoi,Biryani
+O50790,2026-05-16,C1012,R2029,Thane,400,55.0,4.1,CARD,Delivered,5.0,80.0,49,Returning,Kitchen 24,Biryani
+O51048,2026-04-09,C1041,R2025,Navi Mumbai,401,34.0,0.8,UPI,Delivered,5.0,0.0,47,New,Desi Rasoi,Biryani
+O50201,2026-01-26,C1019,R2013,Thane,403,44.0,4.9,UPI,Delivered,5.0,0.0,42,Returning,Roll Nation,Maharashtrian
+O50299,2026-06-11,C1007,R2018,Mumbai,403,26.0,1.4,CARD,Pending,,20.0,47,New,Street Chaat,Biryani
+O50001,2026-03-22,C1050,R2027,Pune,404,28.0,8.2,WALLET,Cancelled,,40.0,60,New,Mumbai Tiffin,Maharashtrian
+O50034,2026-07-27,C1033,R2028,Mumbai,405,20.0,3.9,UPI,Delivered,4.0,81.0,38,New,Sweet & Spice,Fast Food
+O50329,2026-03-03,C1068,R2019,Mumbai,406,40.0,5.6,UPI,Delivered,4.0,20.0,38,Returning,Coastal Kitchen,Biryani
+O50752,2026-07-23,C1088,R2017,Navi Mumbai,406,18.0,3.0,CASH,Cancelled,,0.0,54,Returning,Pasta Corner,Multi-Cuisine
+O51074,2026-05-03,C1068,R2012,Mumbai,406,28.0,6.1,CARD,Delivered,3.0,20.0,44,Returning,Punjabi Zaika,Burgers
+O50964,2026-01-29,C1050,R2023,Pune,409,63.0,3.4,CARD,Delivered,4.0,0.0,49,New,Royal Biryani,Biryani
+O51151,2026-02-14,C1113,R2028,Mumbai,410,31.0,6.3,WALLET,Delivered,3.0,0.0,62,Returning,Sweet & Spice,Fast Food
+O50173,2026-03-28,C1060,R2015,Mumbai,412,35.0,0.8,UPI,Pending,,0.0,51,New,Maharaja Meals,Pizza
+O51142,2026-01-25,C1056,R2007,Mumbai,412,33.0,4.0,CARD,Delivered,5.0,41.0,55,Returning,Wok Express,Chinese
+O50411,2026-05-26,C1120,R2002,Mumbai,413,34.0,3.7,UPI,Delivered,3.0,21.0,54,Returning,Urban Tadka,Maharashtrian
+O50593,2026-08-21,C1014,R2026,Mumbai,413,31.0,3.4,UPI,Delivered,4.0,41.0,53,New,Grill House,Fast Food
+O50760,2026-02-28,C1135,R2020,Mumbai,413,12.0,2.8,CARD,Delivered,5.0,21.0,46,Returning,The Food Lab,Burgers
+O50985,2026-08-04,C1093,R2012,Mumbai,413,35.0,6.0,UPI,Delivered,5.0,41.0,44,Returning,Punjabi Zaika,Burgers
+O50442,2026-06-09,C1058,R2015,Thane,414,30.0,5.2,CASH,Pending,,83.0,36,New,Maharaja Meals,Pizza
+O50665,2026-02-04,C1039,R2018,Navi Mumbai,418,41.0,3.3,WALLET,Delivered,4.0,21.0,34,Returning,Street Chaat,Biryani
+O51154,2026-05-18,C1069,R2006,Navi Mumbai,419,12.0,5.7,UPI,Delivered,4.0,63.0,37,New,Biryani Bowl,Maharashtrian
+O50897,2026-07-23,C1145,R2023,Pune,420,30.0,1.1,WALLET,Delivered,4.0,0.0,43,New,Royal Biryani,Biryani
+O50922,2026-05-05,C1150,R2008,Thane,422,37.0,4.5,UPI,Delivered,5.0,21.0,33,New,Curry Culture,Burgers
+O50067,2026-02-16,C1143,R2005,Mumbai,423,27.0,4.5,CASH,Delivered,5.0,85.0,45,Returning,Pizza Point,Pizza
+O50252,2026-07-26,C1144,R2025,Mumbai,425,48.0,10.1,UPI,Delivered,5.0,64.0,36,New,Desi Rasoi,Biryani
+O51070,2026-05-01,C1087,R2021,Mumbai,426,28.0,4.2,WALLET,Delivered,5.0,0.0,42,Returning,Wrap & Roll,Maharashtrian
+O50648,2026-06-14,C1109,R2028,Pune,427,33.0,2.3,CASH,Delivered,5.0,43.0,60,New,Sweet & Spice,Fast Food
+O50698,2026-04-11,C1070,R2018,Mumbai,429,33.0,5.9,UPI,Delivered,4.0,21.0,32,Returning,Street Chaat,Biryani
+O50748,2026-06-07,C1112,R2021,Pune,430,22.0,3.7,UPI,Delivered,3.0,43.0,34,New,Wrap & Roll,Maharashtrian
+O50194,2026-05-31,C1146,R2011,Navi Mumbai,432,56.0,6.6,WALLET,Delivered,4.0,22.0,28,New,South Street,Maharashtrian
+O50834,2026-01-05,C1021,R2026,Mumbai,435,27.0,4.4,CARD,Delivered,5.0,44.0,44,Returning,Grill House,Fast Food
+O50453,2026-02-08,C1008,R2004,Thane,439,31.0,7.4,CASH,Delivered,1.0,0.0,58,Returning,Burger Hub,North Indian
+O51169,2026-04-11,C1107,R2012,Navi Mumbai,439,34.0,4.7,CASH,Cancelled,,0.0,46,New,Punjabi Zaika,Burgers
+O50823,2026-08-21,C1032,R2009,Navi Mumbai,446,47.0,7.8,UPI,Delivered,5.0,22.0,40,New,The Sandwich Co,North Indian
+O50016,2026-02-18,C1008,R2011,Thane,450,27.0,0.8,UPI,Delivered,4.0,90.0,53,Returning,South Street,Maharashtrian
+O50742,2026-06-16,C1112,R2029,Pune,453,37.0,5.5,CARD,Delivered,5.0,91.0,39,New,Kitchen 24,Biryani
+O50935,2026-07-31,C1142,R2010,Thane,454,37.0,4.2,UPI,Delivered,2.0,23.0,27,New,Cafe Aroma,Pizza
+O50615,2026-01-05,C1094,R2006,Pune,456,31.0,3.9,UPI,Delivered,4.0,91.0,48,Returning,Biryani Bowl,Maharashtrian
+O50112,2026-06-13,C1068,R2013,Mumbai,458,41.0,0.8,UPI,Delivered,4.0,23.0,40,Returning,Roll Nation,Maharashtrian
+O50621,2026-08-07,C1047,R2010,Thane,459,34.0,7.6,WALLET,Delivered,3.0,0.0,58,New,Cafe Aroma,Pizza
+O50846,2026-02-18,C1148,R2002,Mumbai,459,29.0,5.1,CARD,Delivered,4.0,69.0,54,Returning,Urban Tadka,Maharashtrian
+O51044,2026-06-24,C1088,R2002,Navi Mumbai,459,42.0,2.5,UPI,Delivered,4.0,23.0,33,Returning,Urban Tadka,Maharashtrian
+O51119,2026-06-18,C1107,R2025,Navi Mumbai,459,35.0,1.9,UPI,Delivered,5.0,92.0,46,New,Desi Rasoi,Biryani
+O50211,2026-02-14,C1136,R2017,Mumbai,460,36.0,4.1,UPI,Delivered,5.0,69.0,37,New,Pasta Corner,Multi-Cuisine
+O50335,2026-07-08,C1141,R2019,Pune,460,40.0,9.0,UPI,Delivered,4.0,46.0,28,Returning,Coastal Kitchen,Biryani
+O50412,2026-07-23,C1137,R2009,Navi Mumbai,460,43.0,8.0,UPI,Delivered,1.0,92.0,33,Returning,The Sandwich Co,North Indian
+O50533,2026-01-08,C1039,R2029,Navi Mumbai,461,51.0,0.8,CARD,Delivered,5.0,23.0,27,Returning,Kitchen 24,Biryani
+O51189,2026-01-17,C1059,R2027,Mumbai,462,22.0,4.0,WALLET,Delivered,5.0,92.0,32,New,Mumbai Tiffin,Maharashtrian
+O50123,2026-06-01,C1136,R2008,Mumbai,463,52.0,4.2,UPI,Pending,,93.0,48,New,Curry Culture,Burgers
+O50212,2026-06-01,C1097,R2023,Navi Mumbai,464,23.0,4.0,CASH,Cancelled,,46.0,42,Returning,Royal Biryani,Biryani
+O50383,2026-05-15,C1130,R2018,Mumbai,464,24.0,3.0,WALLET,Delivered,5.0,0.0,31,Returning,Street Chaat,Biryani
+O50697,2026-02-09,C1007,R2024,Mumbai,464,39.0,4.0,CASH,Delivered,5.0,70.0,35,New,Green Leaf,Pizza
+O50854,2026-04-18,C1139,R2025,Mumbai,465,39.0,3.1,CASH,Delivered,5.0,70.0,27,New,Desi Rasoi,Biryani
+O50926,2026-05-14,C1019,R2023,Thane,465,31.0,5.7,UPI,Delivered,4.0,0.0,38,Returning,Royal Biryani,Biryani
+O50055,2026-02-21,C1102,R2002,Pune,468,34.0,2.4,UPI,Cancelled,,94.0,52,Returning,Urban Tadka,Maharashtrian
+O50472,2026-04-11,C1010,R2026,Mumbai,469,40.0,1.6,UPI,Delivered,3.0,94.0,38,Returning,Grill House,Fast Food
+O50654,2026-04-27,C1093,R2025,Mumbai,470,15.0,9.1,CARD,Delivered,5.0,70.0,55,Returning,Desi Rasoi,Biryani
+O51186,2026-08-16,C1113,R2016,Mumbai,470,23.0,1.2,CARD,Cancelled,,94.0,48,Returning,Tandoori Tales,Burgers
+O51083,2026-02-24,C1041,R2022,Navi Mumbai,472,49.0,3.9,UPI,Delivered,4.0,0.0,41,New,Noodle Nation,Pizza
+O50422,2026-01-24,C1028,R2012,Mumbai,477,28.0,2.3,CARD,Delivered,3.0,48.0,51,Returning,Punjabi Zaika,Burgers
+O50635,2026-07-18,C1137,R2017,Navi Mumbai,478,35.0,1.2,UPI,Delivered,2.0,96.0,30,Returning,Pasta Corner,Multi-Cuisine
+O50821,2026-04-07,C1110,R2029,Thane,478,52.0,6.6,WALLET,Delivered,5.0,0.0,45,New,Kitchen 24,Biryani
+O50532,2026-04-03,C1030,R2009,Mumbai,479,26.0,0.8,CARD,Delivered,4.0,24.0,47,New,The Sandwich Co,North Indian
+O51199,2026-03-29,C1086,R2025,Mumbai,479,39.0,5.5,UPI,Delivered,3.0,72.0,33,New,Desi Rasoi,Biryani
+O50875,2026-02-13,C1015,R2010,Mumbai,480,26.0,6.7,CARD,Delivered,4.0,96.0,34,New,Cafe Aroma,Pizza
+O50065,2026-07-26,C1054,R2007,Thane,481,29.0,3.4,CARD,Delivered,5.0,96.0,53,Returning,Wok Express,Chinese
+O50284,2026-04-12,C1055,R2014,Mumbai,482,39.0,3.5,WALLET,Delivered,3.0,0.0,40,Returning,Healthy Bites,Fast Food
+O50471,2026-05-25,C1114,R2028,Thane,484,28.0,6.9,CASH,Delivered,4.0,48.0,43,Returning,Sweet & Spice,Fast Food
+O50542,2026-03-28,C1072,R2026,Mumbai,484,37.0,7.1,CARD,Delivered,5.0,73.0,46,New,Grill House,Fast Food
+O50437,2026-01-22,C1109,R2022,Pune,485,39.0,6.7,UPI,Delivered,2.0,97.0,37,New,Noodle Nation,Pizza
+O50540,2026-08-06,C1106,R2023,Navi Mumbai,485,36.0,5.4,CARD,Delivered,5.0,24.0,42,New,Royal Biryani,Biryani
+O50612,2026-01-17,C1117,R2014,Thane,486,41.0,5.1,UPI,Cancelled,,49.0,37,Returning,Healthy Bites,Fast Food
+O51168,2026-07-17,C1004,R2020,Mumbai,486,38.0,8.2,UPI,Delivered,4.0,73.0,41,Returning,The Food Lab,Burgers
+O50242,2026-08-25,C1077,R2017,Pune,487,26.0,6.4,CARD,Delivered,5.0,0.0,31,Returning,Pasta Corner,Multi-Cuisine
+O50356,2026-05-22,C1099,R2001,Mumbai,488,38.0,8.2,UPI,Cancelled,,0.0,35,New,Spice Route,Burgers
+O50663,2026-02-17,C1004,R2006,Mumbai,489,55.0,5.7,UPI,Delivered,5.0,24.0,27,Returning,Biryani Bowl,Maharashtrian
+O51030,2026-05-30,C1090,R2016,Mumbai,489,33.0,5.6,UPI,Delivered,4.0,98.0,27,Returning,Tandoori Tales,Burgers
+O50060,2026-08-10,C1083,R2012,Mumbai,491,44.0,5.9,WALLET,Delivered,3.0,98.0,48,New,Punjabi Zaika,Burgers
+O50914,2026-02-09,C1030,R2004,Mumbai,491,42.0,4.5,UPI,Pending,,74.0,51,New,Burger Hub,North Indian
+O50543,2026-03-13,C1129,R2004,Mumbai,492,24.0,4.0,UPI,Delivered,4.0,74.0,34,New,Burger Hub,North Indian
+O50749,2026-05-31,C1125,R2030,Mumbai,492,46.0,8.6,UPI,Cancelled,,74.0,40,New,Food Junction,Multi-Cuisine
+O51077,2026-01-23,C1147,R2001,Pune,492,26.0,4.1,UPI,Delivered,5.0,0.0,21,Returning,Spice Route,Burgers
+O51143,2026-03-02,C1065,R2027,Mumbai,492,25.0,5.8,CARD,Delivered,5.0,98.0,44,New,Mumbai Tiffin,Maharashtrian
+O50545,2026-02-10,C1005,R2008,Pune,493,23.0,2.0,UPI,Delivered,5.0,25.0,30,New,Curry Culture,Burgers
+O50017,2026-04-17,C1096,R2007,Mumbai,495,34.0,6.4,UPI,Delivered,5.0,25.0,50,Returning,Wok Express,Chinese
+O50969,2026-06-09,C1101,R2025,Navi Mumbai,496,20.0,5.7,UPI,Delivered,4.0,0.0,44,New,Desi Rasoi,Biryani
+O51009,2026-02-18,C1006,R2029,Mumbai,496,15.0,4.9,UPI,Delivered,3.0,99.0,37,New,Kitchen 24,Biryani
+O50372,2026-07-09,C1052,R2010,Mumbai,497,34.0,5.5,UPI,Delivered,5.0,75.0,46,Returning,Cafe Aroma,Pizza
+O51112,2026-04-16,C1062,R2024,Thane,498,35.0,3.2,UPI,Pending,,25.0,43,New,Green Leaf,Pizza
+O50404,2026-02-02,C1042,R2022,Mumbai,500,37.0,6.2,UPI,Delivered,5.0,0.0,60,Returning,Noodle Nation,Pizza
+O50415,2026-05-14,C1060,R2007,Mumbai,501,51.0,5.3,CARD,Cancelled,,100.0,28,New,Wok Express,Chinese
+O50382,2026-05-14,C1133,R2016,Mumbai,502,41.0,6.0,CASH,Delivered,3.0,75.0,48,New,Tandoori Tales,Burgers
+O50718,2026-06-07,C1085,R2023,Mumbai,504,25.0,3.3,CARD,Delivered,4.0,50.0,38,New,Royal Biryani,Biryani
+O50623,2026-06-07,C1118,R2013,Pune,509,21.0,5.2,UPI,Delivered,5.0,76.0,30,New,Roll Nation,Maharashtrian
+O50721,2026-02-17,C1117,R2027,Thane,510,45.0,3.1,UPI,Delivered,5.0,102.0,50,Returning,Mumbai Tiffin,Maharashtrian
+O51148,2026-02-03,C1126,R2003,Pune,510,42.0,5.0,UPI,Delivered,4.0,102.0,53,Returning,Dosa House,North Indian
+O51047,2026-01-02,C1059,R2019,Mumbai,511,41.0,4.4,UPI,Delivered,5.0,0.0,65,New,Coastal Kitchen,Biryani
+O50304,2026-07-30,C1066,R2024,Mumbai,514,46.0,2.0,UPI,Delivered,3.0,51.0,32,Returning,Green Leaf,Pizza
+O50670,2026-03-02,C1070,R2019,Mumbai,514,44.0,2.8,CARD,Delivered,5.0,0.0,51,Returning,Coastal Kitchen,Biryani
+O51184,2026-04-26,C1134,R2009,Navi Mumbai,514,31.0,6.9,CARD,Delivered,5.0,26.0,39,New,The Sandwich Co,North Indian
+O50347,2026-08-22,C1005,R2023,Pune,517,40.0,5.2,UPI,Cancelled,,52.0,44,New,Royal Biryani,Biryani
+O50660,2026-06-11,C1100,R2019,Mumbai,517,37.0,5.0,CARD,Cancelled,,0.0,40,New,Coastal Kitchen,Biryani
+O50743,2026-02-24,C1057,R2007,Navi Mumbai,518,48.0,9.5,UPI,Delivered,5.0,78.0,35,New,Wok Express,Chinese
+O50920,2026-08-01,C1014,R2022,Mumbai,518,42.0,4.0,UPI,Delivered,5.0,78.0,34,New,Noodle Nation,Pizza
+O50998,2026-02-06,C1067,R2017,Thane,518,21.0,4.6,UPI,Delivered,4.0,26.0,48,New,Pasta Corner,Multi-Cuisine
+O51025,2026-07-04,C1136,R2027,Mumbai,518,29.0,5.0,CARD,Delivered,5.0,104.0,44,New,Mumbai Tiffin,Maharashtrian
+O50092,2026-01-18,C1037,R2024,Mumbai,519,31.0,1.8,CARD,Cancelled,,78.0,34,New,Green Leaf,Pizza
+O50384,2026-06-24,C1062,R2014,Thane,519,37.0,3.8,CARD,Delivered,5.0,0.0,47,New,Healthy Bites,Fast Food
+O51069,2026-04-14,C1091,R2030,Thane,520,23.0,6.1,CARD,Delivered,5.0,26.0,50,New,Food Junction,Multi-Cuisine
+O50629,2026-01-13,C1143,R2008,Mumbai,521,39.0,0.8,UPI,Delivered,5.0,26.0,50,Returning,Curry Culture,Burgers
+O51036,2026-04-22,C1054,R2027,Thane,522,31.0,0.8,UPI,Cancelled,,78.0,57,Returning,Mumbai Tiffin,Maharashtrian
+O50063,2026-05-22,C1129,R2022,Mumbai,523,44.0,4.6,WALLET,Cancelled,,105.0,54,New,Noodle Nation,Pizza
+O50937,2026-06-23,C1061,R2025,Mumbai,523,25.0,6.1,CASH,Cancelled,,78.0,44,New,Desi Rasoi,Biryani
+O50226,2026-04-17,C1125,R2002,Mumbai,524,24.0,3.4,CARD,Delivered,5.0,0.0,55,New,Urban Tadka,Maharashtrian
+O51156,2026-06-22,C1116,R2026,Pune,524,30.0,5.2,CASH,Delivered,4.0,0.0,31,Returning,Grill House,Fast Food
+O50241,2026-04-15,C1036,R2001,Thane,525,13.0,4.7,UPI,Delivered,4.0,52.0,56,Returning,Spice Route,Burgers
+O50810,2026-05-17,C1027,R2005,Pune,526,26.0,3.0,CARD,Delivered,5.0,26.0,58,New,Pizza Point,Pizza
+O50066,2026-03-13,C1089,R2028,Mumbai,528,59.0,4.6,UPI,Delivered,1.0,26.0,49,Returning,Sweet & Spice,Fast Food
+O50647,2026-03-22,C1081,R2003,Pune,529,37.0,4.8,UPI,Delivered,5.0,79.0,42,Returning,Dosa House,North Indian
+O50927,2026-01-10,C1028,R2010,Mumbai,529,38.0,4.6,CARD,Delivered,5.0,53.0,45,Returning,Cafe Aroma,Pizza
+O50636,2026-08-02,C1090,R2016,Mumbai,530,49.0,0.8,CASH,Delivered,5.0,80.0,45,Returning,Tandoori Tales,Burgers
+O50908,2026-08-24,C1038,R2025,Mumbai,530,29.0,3.5,UPI,Cancelled,,0.0,52,New,Desi Rasoi,Biryani
+O50531,2026-01-23,C1023,R2029,Mumbai,532,54.0,4.7,CASH,Delivered,4.0,0.0,36,New,Kitchen 24,Biryani
+O50955,2026-02-16,C1120,R2024,Mumbai,532,31.0,1.6,UPI,Delivered,5.0,0.0,38,Returning,Green Leaf,Pizza
+O50070,2026-07-23,C1143,R2020,Mumbai,534,51.0,5.1,UPI,Delivered,5.0,107.0,33,Returning,The Food Lab,Burgers
+O50405,2026-05-11,C1021,R2001,Mumbai,538,36.0,3.2,UPI,Delivered,5.0,0.0,37,Returning,Spice Route,Burgers
+O50417,2026-08-12,C1029,R2018,Mumbai,538,48.0,4.2,UPI,Delivered,4.0,108.0,58,Returning,Street Chaat,Biryani
+O50861,2026-03-27,C1034,R2013,Pune,538,55.0,4.5,CARD,Delivered,5.0,108.0,43,Returning,Roll Nation,Maharashtrian
+O51174,2026-02-18,C1125,R2002,Mumbai,538,19.0,0.9,CARD,Delivered,2.0,0.0,54,New,Urban Tadka,Maharashtrian
+O50681,2026-06-17,C1135,R2002,Mumbai,539,32.0,2.8,CARD,Delivered,5.0,27.0,50,Returning,Urban Tadka,Maharashtrian
+O50570,2026-05-29,C1144,R2011,Mumbai,540,24.0,3.0,UPI,Delivered,4.0,27.0,53,New,South Street,Maharashtrian
+O50336,2026-02-26,C1031,R2005,Mumbai,542,18.0,6.6,WALLET,Delivered,5.0,54.0,47,Returning,Pizza Point,Pizza
+O50190,2026-03-09,C1064,R2014,Mumbai,543,21.0,6.9,UPI,Delivered,5.0,109.0,50,New,Healthy Bites,Fast Food
+O50267,2026-01-12,C1121,R2018,Mumbai,543,39.0,4.7,WALLET,Delivered,4.0,109.0,49,Returning,Street Chaat,Biryani
+O50620,2026-08-21,C1113,R2014,Mumbai,543,31.0,4.7,CARD,Delivered,4.0,27.0,44,Returning,Healthy Bites,Fast Food
+O50726,2026-03-19,C1081,R2029,Pune,543,42.0,2.3,UPI,Delivered,4.0,27.0,46,Returning,Kitchen 24,Biryani
+O50730,2026-03-19,C1028,R2013,Mumbai,543,26.0,6.5,CASH,Delivered,4.0,54.0,58,Returning,Roll Nation,Maharashtrian
+O51122,2026-01-04,C1119,R2030,Mumbai,543,19.0,1.7,UPI,Delivered,1.0,81.0,42,Returning,Food Junction,Multi-Cuisine
+O50126,2026-04-28,C1146,R2003,Navi Mumbai,545,33.0,5.3,CASH,Delivered,5.0,54.0,38,New,Dosa House,North Indian
+O50728,2026-04-05,C1061,R2012,Mumbai,545,33.0,6.7,CARD,Delivered,5.0,27.0,53,New,Punjabi Zaika,Burgers
+O50462,2026-01-28,C1073,R2012,Mumbai,546,27.0,8.6,WALLET,Delivered,3.0,55.0,53,New,Punjabi Zaika,Burgers
+O50519,2026-07-09,C1002,R2008,Mumbai,546,26.0,7.6,CARD,Delivered,2.0,0.0,61,Returning,Curry Culture,Burgers
+O50642,2026-07-27,C1003,R2012,Mumbai,546,45.0,8.6,UPI,Delivered,5.0,82.0,50,Returning,Punjabi Zaika,Burgers
+O50110,2026-07-29,C1051,R2004,Thane,549,29.0,4.5,UPI,Delivered,4.0,110.0,24,Returning,Burger Hub,North Indian
+O50463,2026-03-04,C1049,R2022,Navi Mumbai,549,42.0,2.9,CARD,Delivered,5.0,110.0,22,Returning,Noodle Nation,Pizza
+O50984,2026-06-17,C1052,R2017,Mumbai,549,38.0,3.3,UPI,Cancelled,,55.0,33,Returning,Pasta Corner,Multi-Cuisine
+O51185,2026-04-30,C1018,R2001,Mumbai,549,26.0,6.5,UPI,Delivered,3.0,0.0,26,Returning,Spice Route,Burgers
+O50324,2026-06-13,C1117,R2004,Thane,550,20.0,6.1,CARD,Delivered,1.0,0.0,35,Returning,Burger Hub,North Indian
+O50575,2026-06-01,C1111,R2004,Thane,550,17.0,7.4,UPI,Delivered,5.0,55.0,42,New,Burger Hub,North Indian
+O50479,2026-06-09,C1095,R2015,Pune,551,21.0,0.8,UPI,Delivered,5.0,55.0,38,Returning,Maharaja Meals,Pizza
+O50753,2026-06-16,C1038,R2007,Mumbai,551,26.0,4.6,UPI,Delivered,5.0,0.0,41,New,Wok Express,Chinese
+O50116,2026-06-29,C1034,R2008,Pune,552,16.0,3.2,UPI,Delivered,3.0,0.0,27,Returning,Curry Culture,Burgers
+O50696,2026-01-10,C1021,R2020,Mumbai,552,38.0,4.1,UPI,Delivered,5.0,55.0,40,Returning,The Food Lab,Burgers
+O50763,2026-06-24,C1127,R2021,Mumbai,552,26.0,2.9,UPI,Delivered,5.0,55.0,49,Returning,Wrap & Roll,Maharashtrian
+O50680,2026-04-26,C1086,R2002,Mumbai,553,26.0,4.2,UPI,Delivered,5.0,0.0,39,New,Urban Tadka,Maharashtrian
+O50884,2026-06-09,C1001,R2019,Mumbai,553,57.0,4.9,UPI,Delivered,4.0,111.0,46,New,Coastal Kitchen,Biryani
+O50243,2026-02-23,C1031,R2009,Mumbai,555,25.0,4.3,CASH,Delivered,5.0,111.0,39,Returning,The Sandwich Co,North Indian
+O50049,2026-04-28,C1077,R2005,Pune,556,33.0,4.8,CARD,Delivered,5.0,56.0,62,Returning,Pizza Point,Pizza
+O50256,2026-07-08,C1144,R2023,Mumbai,557,23.0,2.4,UPI,Delivered,4.0,111.0,35,New,Royal Biryani,Biryani
+O51164,2026-05-06,C1088,R2020,Navi Mumbai,557,28.0,4.5,UPI,Delivered,5.0,84.0,56,Returning,The Food Lab,Burgers
+O50963,2026-05-29,C1064,R2015,Mumbai,559,28.0,6.9,UPI,Delivered,3.0,56.0,54,New,Maharaja Meals,Pizza
+O50240,2026-02-18,C1044,R2007,Mumbai,560,36.0,3.6,UPI,Delivered,3.0,84.0,25,Returning,Wok Express,Chinese
+O50524,2026-06-24,C1088,R2008,Navi Mumbai,560,39.0,3.8,CASH,Delivered,5.0,28.0,51,Returning,Curry Culture,Burgers
+O51029,2026-06-20,C1097,R2013,Navi Mumbai,560,25.0,6.1,CASH,Delivered,5.0,0.0,41,Returning,Roll Nation,Maharashtrian
+O50486,2026-06-12,C1015,R2022,Mumbai,561,28.0,4.4,UPI,Delivered,5.0,0.0,48,New,Noodle Nation,Pizza
+O50694,2026-05-24,C1082,R2017,Mumbai,561,12.0,9.0,UPI,Delivered,1.0,28.0,49,Returning,Pasta Corner,Multi-Cuisine
+O51087,2026-08-28,C1051,R2030,Thane,561,14.0,9.4,CARD,Delivered,2.0,56.0,50,Returning,Food Junction,Multi-Cuisine
+O50603,2026-02-06,C1147,R2001,Pune,562,12.0,6.5,CARD,Delivered,5.0,84.0,54,Returning,Spice Route,Burgers
+O50685,2026-03-12,C1080,R2010,Mumbai,562,45.0,4.2,CASH,Cancelled,,84.0,33,New,Cafe Aroma,Pizza
+O50334,2026-05-16,C1092,R2012,Thane,563,25.0,6.9,CASH,Delivered,4.0,28.0,55,Returning,Punjabi Zaika,Burgers
+O50674,2026-07-19,C1057,R2002,Navi Mumbai,563,34.0,4.8,CARD,Delivered,5.0,84.0,31,New,Urban Tadka,Maharashtrian
+O50496,2026-06-06,C1120,R2007,Mumbai,564,19.0,2.3,CARD,Delivered,5.0,113.0,58,Returning,Wok Express,Chinese
+O50025,2026-03-02,C1145,R2013,Pune,565,35.0,5.1,CARD,Delivered,5.0,28.0,52,New,Roll Nation,Maharashtrian
+O50679,2026-05-02,C1106,R2016,Navi Mumbai,565,47.0,3.9,CASH,Delivered,5.0,56.0,51,New,Tandoori Tales,Burgers
+O50095,2026-06-26,C1043,R2027,Mumbai,566,28.0,5.6,CARD,Delivered,4.0,57.0,40,New,Mumbai Tiffin,Maharashtrian
+O50209,2026-02-18,C1131,R2002,Pune,566,20.0,5.7,WALLET,Delivered,4.0,113.0,45,New,Urban Tadka,Maharashtrian
+O50895,2026-01-20,C1046,R2005,Mumbai,567,43.0,4.4,UPI,Delivered,3.0,113.0,41,Returning,Pizza Point,Pizza
+O50306,2026-08-16,C1130,R2008,Mumbai,569,58.0,4.8,UPI,Delivered,2.0,85.0,56,Returning,Curry Culture,Burgers
+O51102,2026-07-07,C1144,R2020,Mumbai,571,24.0,6.6,UPI,Cancelled,,86.0,43,New,The Food Lab,Burgers
+O50141,2026-01-28,C1042,R2022,Mumbai,575,41.0,3.0,UPI,Cancelled,,58.0,35,Returning,Noodle Nation,Pizza
+O50516,2026-08-20,C1092,R2019,Thane,575,47.0,5.0,UPI,Delivered,1.0,86.0,30,Returning,Coastal Kitchen,Biryani
+O50221,2026-07-04,C1149,R2026,Thane,579,38.0,8.6,CASH,Delivered,5.0,29.0,49,New,Grill House,Fast Food
+O50204,2026-05-08,C1042,R2029,Mumbai,580,17.0,6.9,CARD,Delivered,4.0,0.0,31,Returning,Kitchen 24,Biryani
+O50348,2026-05-15,C1010,R2010,Mumbai,580,30.0,3.5,CASH,Delivered,5.0,58.0,55,Returning,Cafe Aroma,Pizza
+O50684,2026-08-10,C1138,R2013,Pune,581,31.0,4.7,UPI,Delivered,4.0,58.0,40,Returning,Roll Nation,Maharashtrian
+O50675,2026-05-03,C1031,R2017,Mumbai,582,33.0,0.8,UPI,Cancelled,,29.0,42,Returning,Pasta Corner,Multi-Cuisine
+O50505,2026-08-29,C1141,R2030,Pune,583,26.0,5.7,WALLET,Delivered,5.0,58.0,50,Returning,Food Junction,Multi-Cuisine
+O51042,2026-08-30,C1041,R2012,Navi Mumbai,583,13.0,2.8,WALLET,Delivered,4.0,87.0,49,New,Punjabi Zaika,Burgers
+O50387,2026-01-26,C1149,R2009,Thane,585,35.0,4.8,UPI,Delivered,1.0,0.0,52,New,The Sandwich Co,North Indian
+O50093,2026-04-11,C1044,R2023,Mumbai,591,28.0,8.5,UPI,Delivered,4.0,89.0,37,Returning,Royal Biryani,Biryani
+O51133,2026-07-01,C1104,R2005,Thane,591,32.0,8.5,CASH,Delivered,5.0,118.0,32,Returning,Pizza Point,Pizza
+O50627,2026-01-15,C1148,R2006,Mumbai,592,43.0,6.0,UPI,Delivered,5.0,30.0,44,Returning,Biryani Bowl,Maharashtrian
+O50960,2026-05-19,C1012,R2027,Thane,592,30.0,4.9,CASH,Delivered,5.0,0.0,26,Returning,Mumbai Tiffin,Maharashtrian
+O50064,2026-04-06,C1088,R2011,Navi Mumbai,593,43.0,1.1,CARD,Delivered,1.0,59.0,35,Returning,South Street,Maharashtrian
+O50403,2026-05-01,C1082,R2024,Mumbai,593,29.0,5.6,UPI,Delivered,5.0,119.0,40,Returning,Green Leaf,Pizza
+O50278,2026-04-12,C1066,R2027,Mumbai,594,27.0,3.9,WALLET,Delivered,4.0,89.0,37,Returning,Mumbai Tiffin,Maharashtrian
+O50596,2026-03-14,C1055,R2005,Mumbai,594,48.0,3.0,CARD,Pending,,30.0,33,Returning,Pizza Point,Pizza
+O50864,2026-08-20,C1082,R2021,Mumbai,595,33.0,1.9,CARD,Delivered,5.0,30.0,45,Returning,Wrap & Roll,Maharashtrian
+O51041,2026-01-16,C1049,R2004,Navi Mumbai,596,44.0,6.6,UPI,Delivered,5.0,119.0,45,Returning,Burger Hub,North Indian
+O50443,2026-08-01,C1110,R2021,Thane,597,33.0,1.5,UPI,Delivered,4.0,60.0,31,New,Wrap & Roll,Maharashtrian
+O51179,2026-05-16,C1037,R2003,Mumbai,599,29.0,5.9,UPI,Delivered,4.0,120.0,43,New,Dosa House,North Indian
+O50288,2026-04-01,C1086,R2002,Mumbai,600,42.0,3.0,CASH,Delivered,5.0,120.0,62,New,Urban Tadka,Maharashtrian
+O50574,2026-08-19,C1132,R2008,Thane,600,33.0,6.4,UPI,Delivered,4.0,60.0,43,New,Curry Culture,Burgers
+O50995,2026-06-17,C1004,R2004,Mumbai,601,32.0,5.8,CASH,Delivered,4.0,60.0,69,Returning,Burger Hub,North Indian
+O50311,2026-01-25,C1054,R2025,Thane,603,47.0,7.7,CASH,Cancelled,,60.0,41,Returning,Desi Rasoi,Biryani
+O50708,2026-07-15,C1058,R2028,Thane,603,32.0,4.1,CARD,Delivered,5.0,0.0,51,New,Sweet & Spice,Fast Food
+O51134,2026-06-27,C1075,R2018,Pune,603,46.0,6.4,UPI,Delivered,3.0,0.0,50,Returning,Street Chaat,Biryani
+O50187,2026-01-02,C1078,R2009,Mumbai,604,17.0,3.4,CARD,Delivered,5.0,121.0,57,New,The Sandwich Co,North Indian
+O50343,2026-05-03,C1043,R2028,Mumbai,604,45.0,7.5,WALLET,Pending,,30.0,27,New,Sweet & Spice,Fast Food
+O50567,2026-02-19,C1121,R2027,Mumbai,604,39.0,5.7,UPI,Delivered,5.0,30.0,61,Returning,Mumbai Tiffin,Maharashtrian
+O50976,2026-08-16,C1087,R2013,Mumbai,605,42.0,4.3,UPI,Delivered,2.0,30.0,49,Returning,Roll Nation,Maharashtrian
+O51130,2026-03-06,C1041,R2028,Navi Mumbai,605,42.0,1.1,WALLET,Delivered,5.0,30.0,53,New,Sweet & Spice,Fast Food
+O50352,2026-05-24,C1011,R2021,Mumbai,606,15.0,5.0,CASH,Cancelled,,0.0,45,New,Wrap & Roll,Maharashtrian
+O51152,2026-06-08,C1038,R2024,Mumbai,606,24.0,2.1,WALLET,Delivered,3.0,91.0,37,New,Green Leaf,Pizza
+O50294,2026-08-14,C1082,R2025,Mumbai,607,49.0,5.5,UPI,Delivered,5.0,0.0,34,Returning,Desi Rasoi,Biryani
+O50923,2026-06-29,C1083,R2017,Mumbai,607,37.0,3.9,CASH,Delivered,5.0,30.0,38,New,Pasta Corner,Multi-Cuisine
+O50409,2026-02-01,C1105,R2013,Pune,608,17.0,6.2,UPI,Pending,,30.0,48,Returning,Roll Nation,Maharashtrian
+O50539,2026-08-25,C1136,R2028,Mumbai,608,55.0,3.5,UPI,Delivered,2.0,0.0,36,New,Sweet & Spice,Fast Food
+O50571,2026-05-01,C1070,R2013,Mumbai,609,50.0,7.0,CARD,Cancelled,,61.0,49,Returning,Roll Nation,Maharashtrian
+O50765,2026-03-10,C1110,R2018,Thane,609,23.0,5.7,UPI,Delivered,5.0,91.0,35,New,Street Chaat,Biryani
+O50268,2026-07-24,C1030,R2028,Mumbai,611,65.0,5.2,UPI,Delivered,4.0,122.0,52,New,Sweet & Spice,Fast Food
+O51065,2026-01-24,C1045,R2028,Pune,611,34.0,5.4,CARD,Delivered,1.0,61.0,55,New,Sweet & Spice,Fast Food
+O51007,2026-04-03,C1061,R2014,Mumbai,613,36.0,6.0,CARD,Delivered,4.0,31.0,32,New,Healthy Bites,Fast Food
+O50186,2026-02-12,C1138,R2023,Pune,615,50.0,3.6,CARD,Delivered,5.0,0.0,44,Returning,Royal Biryani,Biryani
+O50601,2026-02-13,C1147,R2024,Pune,615,56.0,7.4,CARD,Delivered,4.0,0.0,34,Returning,Green Leaf,Pizza
+O50873,2026-03-16,C1139,R2005,Mumbai,617,35.0,4.2,UPI,Delivered,5.0,0.0,48,New,Pizza Point,Pizza
+O50026,2026-01-19,C1026,R2015,Mumbai,618,29.0,7.0,CASH,Delivered,5.0,31.0,61,Returning,Maharaja Meals,Pizza
+O50865,2026-08-14,C1058,R2030,Thane,620,29.0,5.3,UPI,Delivered,3.0,93.0,32,New,Food Junction,Multi-Cuisine
+O50522,2026-02-18,C1050,R2025,Pune,622,14.0,6.4,UPI,Delivered,4.0,0.0,46,New,Desi Rasoi,Biryani
+O51073,2026-07-17,C1146,R2027,Navi Mumbai,623,61.0,5.0,CASH,Delivered,3.0,125.0,37,New,Mumbai Tiffin,Maharashtrian
+O50107,2026-01-09,C1143,R2019,Mumbai,624,38.0,5.3,UPI,Cancelled,,0.0,44,Returning,Coastal Kitchen,Biryani
+O50320,2026-07-03,C1131,R2027,Pune,626,30.0,6.8,UPI,Delivered,5.0,0.0,45,New,Mumbai Tiffin,Maharashtrian
+O50099,2026-07-10,C1108,R2018,Navi Mumbai,627,14.0,4.8,UPI,Delivered,5.0,125.0,47,Returning,Street Chaat,Biryani
+O50523,2026-08-05,C1095,R2024,Pune,627,24.0,1.0,UPI,Delivered,4.0,31.0,51,Returning,Green Leaf,Pizza
+O50396,2026-04-30,C1149,R2002,Thane,628,31.0,4.1,UPI,Delivered,5.0,126.0,48,New,Urban Tadka,Maharashtrian
+O50638,2026-08-10,C1069,R2013,Navi Mumbai,628,21.0,5.2,UPI,Delivered,4.0,126.0,42,New,Roll Nation,Maharashtrian
+O50047,2026-03-28,C1013,R2005,Mumbai,629,26.0,0.8,CARD,Delivered,4.0,94.0,40,Returning,Pizza Point,Pizza
+O50579,2026-07-24,C1138,R2011,Pune,629,25.0,3.0,WALLET,Delivered,5.0,126.0,46,Returning,South Street,Maharashtrian
+O50233,2026-07-07,C1102,R2030,Pune,630,25.0,6.7,CARD,Delivered,5.0,94.0,54,Returning,Food Junction,Multi-Cuisine
+O51040,2026-06-06,C1037,R2020,Mumbai,632,22.0,4.3,UPI,Delivered,4.0,126.0,36,New,The Food Lab,Burgers
+O50766,2026-07-20,C1116,R2004,Pune,633,42.0,4.5,CASH,Delivered,4.0,32.0,43,Returning,Burger Hub,North Indian
+O50210,2026-05-02,C1073,R2008,Mumbai,638,43.0,0.8,UPI,Delivered,5.0,96.0,43,New,Curry Culture,Burgers
+O50350,2026-05-13,C1130,R2023,Mumbai,638,37.0,6.2,UPI,Delivered,3.0,0.0,54,Returning,Royal Biryani,Biryani
+O50797,2026-06-15,C1137,R2003,Navi Mumbai,639,40.0,5.1,UPI,Delivered,5.0,128.0,52,Returning,Dosa House,North Indian
+O50880,2026-03-04,C1066,R2021,Mumbai,639,26.0,0.8,CASH,Delivered,5.0,96.0,48,Returning,Wrap & Roll,Maharashtrian
+O50428,2026-06-09,C1088,R2001,Navi Mumbai,641,27.0,4.0,UPI,Delivered,3.0,0.0,63,Returning,Spice Route,Burgers
+O50896,2026-04-09,C1142,R2013,Thane,641,20.0,5.7,UPI,Cancelled,,0.0,50,New,Roll Nation,Maharashtrian
+O51062,2026-06-13,C1072,R2020,Mumbai,641,37.0,6.2,UPI,Delivered,5.0,64.0,28,New,The Food Lab,Burgers
+O50435,2026-08-19,C1043,R2025,Mumbai,645,37.0,6.5,CARD,Delivered,5.0,64.0,27,New,Desi Rasoi,Biryani
+O50788,2026-05-12,C1051,R2013,Thane,645,13.0,7.3,UPI,Delivered,5.0,129.0,43,Returning,Roll Nation,Maharashtrian
+O50876,2026-08-18,C1091,R2008,Thane,645,38.0,3.9,UPI,Delivered,5.0,64.0,41,New,Curry Culture,Burgers
+O50705,2026-08-12,C1128,R2010,Thane,648,23.0,7.8,CARD,Delivered,5.0,0.0,33,Returning,Cafe Aroma,Pizza
+O50185,2026-07-12,C1011,R2008,Mumbai,651,19.0,4.7,UPI,Delivered,5.0,33.0,24,New,Curry Culture,Burgers
+O50587,2026-05-18,C1057,R2028,Navi Mumbai,652,29.0,7.0,UPI,Delivered,4.0,0.0,37,New,Sweet & Spice,Fast Food
+O50734,2026-06-10,C1098,R2022,Navi Mumbai,652,28.0,2.5,UPI,Delivered,5.0,98.0,40,Returning,Noodle Nation,Pizza
+O50962,2026-07-27,C1011,R2001,Mumbai,652,14.0,6.4,CASH,Delivered,4.0,130.0,35,New,Spice Route,Burgers
+O50354,2026-04-20,C1083,R2013,Mumbai,653,32.0,4.0,WALLET,Delivered,5.0,33.0,46,New,Roll Nation,Maharashtrian
+O50460,2026-01-12,C1136,R2006,Mumbai,653,36.0,6.4,CASH,Delivered,5.0,98.0,50,New,Biryani Bowl,Maharashtrian
+O51131,2026-05-21,C1063,R2030,Mumbai,653,30.0,2.4,CARD,Delivered,5.0,131.0,27,Returning,Food Junction,Multi-Cuisine
+O50325,2026-07-23,C1136,R2018,Mumbai,656,34.0,9.4,UPI,Cancelled,,0.0,54,New,Street Chaat,Biryani
+O51200,2026-05-21,C1053,R2010,Mumbai,657,26.0,3.5,CASH,Delivered,5.0,66.0,35,Returning,Cafe Aroma,Pizza
+O50199,2026-03-29,C1024,R2028,Pune,658,23.0,5.1,CASH,Delivered,4.0,33.0,33,New,Sweet & Spice,Fast Food
+O50050,2026-02-27,C1068,R2004,Mumbai,661,53.0,6.1,CARD,Cancelled,,66.0,33,Returning,Burger Hub,North Indian
+O50036,2026-06-01,C1147,R2008,Pune,662,46.0,4.6,WALLET,Delivered,5.0,33.0,21,Returning,Curry Culture,Burgers
+O51097,2026-01-31,C1084,R2015,Mumbai,663,37.0,7.3,CARD,Delivered,5.0,66.0,37,New,Maharaja Meals,Pizza
+O50395,2026-02-09,C1139,R2004,Mumbai,664,35.0,5.2,CASH,Delivered,5.0,33.0,42,New,Burger Hub,North Indian
+O50825,2026-07-03,C1012,R2019,Thane,664,25.0,4.4,UPI,Delivered,4.0,100.0,36,Returning,Coastal Kitchen,Biryani
+O50420,2026-07-12,C1058,R2006,Thane,665,31.0,5.1,CARD,Cancelled,,133.0,39,New,Biryani Bowl,Maharashtrian
+O50421,2026-03-18,C1021,R2012,Mumbai,666,41.0,4.2,WALLET,Delivered,4.0,67.0,37,Returning,Punjabi Zaika,Burgers
+O50381,2026-04-09,C1086,R2015,Mumbai,667,33.0,0.8,UPI,Delivered,5.0,100.0,35,New,Maharaja Meals,Pizza
+O50377,2026-04-24,C1062,R2007,Thane,669,38.0,0.8,CARD,Cancelled,,134.0,23,New,Wok Express,Chinese
+O51055,2026-08-04,C1127,R2003,Mumbai,670,28.0,2.6,WALLET,Delivered,5.0,0.0,37,Returning,Dosa House,North Indian
+O51020,2026-07-28,C1056,R2008,Mumbai,671,33.0,7.5,CARD,Delivered,5.0,34.0,52,Returning,Curry Culture,Burgers
+O51056,2026-05-27,C1046,R2018,Mumbai,671,48.0,7.6,UPI,Delivered,4.0,34.0,47,Returning,Street Chaat,Biryani
+O51167,2026-08-05,C1045,R2022,Pune,671,33.0,0.8,UPI,Cancelled,,34.0,30,New,Noodle Nation,Pizza
+O50659,2026-05-17,C1005,R2018,Pune,672,29.0,5.8,WALLET,Delivered,2.0,67.0,37,New,Street Chaat,Biryani
+O50349,2026-07-18,C1089,R2015,Mumbai,675,18.0,4.3,CARD,Cancelled,,135.0,49,Returning,Maharaja Meals,Pizza
+O50477,2026-04-27,C1118,R2028,Pune,676,43.0,2.0,CASH,Delivered,5.0,0.0,41,New,Sweet & Spice,Fast Food
+O50781,2026-03-28,C1097,R2005,Navi Mumbai,676,26.0,3.4,CASH,Delivered,4.0,101.0,35,Returning,Pizza Point,Pizza
+O50796,2026-07-26,C1055,R2021,Mumbai,676,49.0,5.1,UPI,Delivered,5.0,0.0,57,Returning,Wrap & Roll,Maharashtrian
+O50254,2026-01-28,C1136,R2017,Mumbai,677,44.0,5.2,WALLET,Delivered,5.0,68.0,56,New,Pasta Corner,Multi-Cuisine
+O50695,2026-05-13,C1107,R2027,Navi Mumbai,677,24.0,4.3,CARD,Pending,,34.0,39,New,Mumbai Tiffin,Maharashtrian
+O50771,2026-06-06,C1092,R2026,Thane,677,24.0,7.4,UPI,Delivered,5.0,68.0,22,Returning,Grill House,Fast Food
+O50989,2026-02-26,C1038,R2023,Mumbai,677,28.0,3.7,CARD,Delivered,3.0,34.0,42,New,Royal Biryani,Biryani
+O50573,2026-01-21,C1101,R2008,Navi Mumbai,678,43.0,1.6,CARD,Delivered,5.0,102.0,50,New,Curry Culture,Burgers
+O50677,2026-08-23,C1036,R2011,Thane,678,13.0,5.3,CASH,Delivered,4.0,34.0,50,Returning,South Street,Maharashtrian
+O50552,2026-08-05,C1010,R2011,Mumbai,679,43.0,4.8,CARD,Delivered,5.0,34.0,36,Returning,South Street,Maharashtrian
+O50801,2026-04-08,C1042,R2019,Mumbai,680,32.0,7.1,CARD,Delivered,1.0,68.0,50,Returning,Coastal Kitchen,Biryani
+O50028,2026-04-21,C1047,R2011,Thane,681,36.0,5.6,UPI,Delivered,2.0,102.0,49,New,South Street,Maharashtrian
+O50178,2026-03-21,C1049,R2005,Navi Mumbai,682,42.0,6.6,UPI,Delivered,5.0,102.0,32,Returning,Pizza Point,Pizza
+O50321,2026-04-20,C1134,R2002,Navi Mumbai,682,44.0,1.5,CASH,Delivered,4.0,136.0,31,New,Urban Tadka,Maharashtrian
+O50528,2026-04-15,C1003,R2004,Mumbai,682,30.0,6.1,UPI,Cancelled,,102.0,50,Returning,Burger Hub,North Indian
+O50589,2026-01-12,C1017,R2015,Thane,682,39.0,4.6,UPI,Delivered,2.0,102.0,45,New,Maharaja Meals,Pizza
+O50057,2026-07-29,C1082,R2022,Mumbai,683,40.0,4.0,UPI,Delivered,5.0,68.0,34,Returning,Noodle Nation,Pizza
+O50090,2026-06-05,C1133,R2001,Mumbai,683,27.0,6.3,CASH,Delivered,5.0,137.0,39,New,Spice Route,Burgers
+O50885,2026-05-20,C1087,R2022,Mumbai,683,43.0,2.4,WALLET,Delivered,5.0,137.0,47,Returning,Noodle Nation,Pizza
+O50198,2026-03-14,C1125,R2014,Mumbai,685,30.0,0.8,UPI,Delivered,4.0,103.0,31,New,Healthy Bites,Fast Food
+O50302,2026-04-04,C1143,R2017,Mumbai,685,40.0,3.1,CARD,Delivered,4.0,34.0,43,Returning,Pasta Corner,Multi-Cuisine
+O50530,2026-07-19,C1019,R2003,Thane,686,23.0,3.3,UPI,Delivered,5.0,34.0,23,Returning,Dosa House,North Indian
+O51058,2026-05-28,C1001,R2023,Mumbai,686,29.0,3.2,CASH,Delivered,1.0,34.0,25,New,Royal Biryani,Biryani
+O50525,2026-03-23,C1044,R2013,Mumbai,688,28.0,5.7,UPI,Delivered,5.0,103.0,31,Returning,Roll Nation,Maharashtrian
+O51116,2026-07-17,C1038,R2018,Mumbai,688,34.0,6.1,CARD,Delivered,3.0,138.0,69,New,Street Chaat,Biryani
+O50032,2026-06-01,C1089,R2017,Mumbai,690,33.0,0.8,CARD,Cancelled,,34.0,53,Returning,Pasta Corner,Multi-Cuisine
+O50651,2026-08-14,C1035,R2027,Mumbai,690,43.0,3.2,UPI,Delivered,3.0,34.0,52,Returning,Mumbai Tiffin,Maharashtrian
+O50103,2026-01-29,C1080,R2014,Mumbai,691,12.0,2.1,CASH,Delivered,4.0,0.0,46,New,Healthy Bites,Fast Food
+O50482,2026-01-09,C1032,R2028,Navi Mumbai,691,34.0,5.6,CASH,Delivered,4.0,0.0,40,New,Sweet & Spice,Fast Food
+O51006,2026-01-30,C1145,R2001,Pune,692,19.0,1.6,UPI,Delivered,5.0,0.0,44,New,Spice Route,Burgers
+O50385,2026-03-05,C1149,R2003,Thane,694,34.0,2.4,UPI,Pending,,35.0,40,New,Dosa House,North Indian
+O50408,2026-02-20,C1113,R2023,Mumbai,694,47.0,5.3,WALLET,Delivered,4.0,69.0,49,Returning,Royal Biryani,Biryani
+O50559,2026-06-18,C1137,R2026,Navi Mumbai,694,34.0,2.5,UPI,Delivered,4.0,0.0,37,Returning,Grill House,Fast Food
+O50887,2026-05-07,C1067,R2004,Thane,694,17.0,2.1,WALLET,Delivered,4.0,139.0,32,New,Burger Hub,North Indian
+O50292,2026-08-08,C1049,R2017,Navi Mumbai,695,31.0,3.0,CARD,Pending,,70.0,31,Returning,Pasta Corner,Multi-Cuisine
+O50699,2026-02-09,C1127,R2022,Mumbai,695,33.0,5.6,UPI,Delivered,3.0,70.0,47,Returning,Noodle Nation,Pizza
+O50981,2026-03-26,C1105,R2021,Pune,695,35.0,5.5,UPI,Delivered,5.0,35.0,34,Returning,Wrap & Roll,Maharashtrian
+O50789,2026-06-25,C1011,R2009,Mumbai,696,28.0,5.5,CARD,Delivered,5.0,70.0,60,New,The Sandwich Co,North Indian
+O50464,2026-07-09,C1036,R2020,Thane,698,49.0,4.5,WALLET,Delivered,5.0,105.0,39,Returning,The Food Lab,Burgers
+O50664,2026-06-02,C1126,R2022,Pune,699,33.0,6.8,UPI,Delivered,4.0,70.0,59,Returning,Noodle Nation,Pizza
+O50930,2026-05-12,C1073,R2002,Mumbai,699,39.0,6.4,CARD,Delivered,5.0,105.0,42,New,Urban Tadka,Maharashtrian
+O50362,2026-04-24,C1144,R2015,Mumbai,700,45.0,4.7,CARD,Delivered,4.0,140.0,45,New,Maharaja Meals,Pizza
+O51039,2026-04-12,C1088,R2025,Navi Mumbai,700,29.0,4.0,CARD,Delivered,5.0,105.0,34,Returning,Desi Rasoi,Biryani
+O50819,2026-04-20,C1101,R2020,Navi Mumbai,701,40.0,1.2,CASH,Delivered,5.0,35.0,58,New,The Food Lab,Burgers
+O50370,2026-02-16,C1103,R2012,Pune,702,20.0,4.6,CASH,Delivered,4.0,0.0,37,New,Punjabi Zaika,Burgers
+O50423,2026-03-14,C1034,R2021,Pune,702,21.0,7.9,CARD,Delivered,5.0,105.0,51,Returning,Wrap & Roll,Maharashtrian
+O50944,2026-06-12,C1142,R2027,Thane,704,54.0,4.9,CARD,Delivered,4.0,35.0,62,New,Mumbai Tiffin,Maharashtrian
+O50115,2026-06-22,C1019,R2009,Thane,705,32.0,0.8,UPI,Delivered,4.0,141.0,35,Returning,The Sandwich Co,North Indian
+O50346,2026-04-26,C1031,R2024,Mumbai,705,21.0,3.8,CARD,Delivered,5.0,141.0,55,Returning,Green Leaf,Pizza
+O51014,2026-04-15,C1093,R2029,Mumbai,705,57.0,2.4,WALLET,Delivered,5.0,0.0,53,Returning,Kitchen 24,Biryani
+O50319,2026-03-22,C1125,R2009,Mumbai,706,35.0,7.5,UPI,Delivered,5.0,141.0,44,New,The Sandwich Co,North Indian
+O50113,2026-01-22,C1021,R2003,Mumbai,707,30.0,2.2,UPI,Delivered,5.0,35.0,51,Returning,Dosa House,North Indian
+O51013,2026-07-05,C1106,R2027,Navi Mumbai,708,50.0,6.3,UPI,Delivered,3.0,71.0,59,New,Mumbai Tiffin,Maharashtrian
+O50289,2026-05-15,C1060,R2011,Mumbai,709,27.0,6.7,UPI,Delivered,2.0,106.0,46,New,South Street,Maharashtrian
+O50438,2026-07-25,C1017,R2022,Thane,710,38.0,8.9,CARD,Delivered,3.0,36.0,33,New,Noodle Nation,Pizza
+O51158,2026-02-07,C1031,R2023,Mumbai,710,49.0,5.5,UPI,Delivered,1.0,0.0,40,Returning,Royal Biryani,Biryani
+O51001,2026-01-28,C1105,R2020,Pune,713,42.0,5.2,UPI,Delivered,4.0,143.0,25,Returning,The Food Lab,Burgers
+O51012,2026-04-08,C1124,R2024,Pune,713,22.0,7.6,CARD,Delivered,5.0,143.0,41,New,Green Leaf,Pizza
+O51192,2026-07-01,C1109,R2028,Pune,713,23.0,5.1,CARD,Delivered,4.0,71.0,50,New,Sweet & Spice,Fast Food
+O50561,2026-02-07,C1090,R2007,Mumbai,714,40.0,3.7,WALLET,Delivered,5.0,0.0,41,Returning,Wok Express,Chinese
+O50569,2026-04-26,C1075,R2019,Pune,714,43.0,2.2,CARD,Delivered,4.0,0.0,34,Returning,Coastal Kitchen,Biryani
+O51159,2026-03-01,C1132,R2007,Thane,714,31.0,4.1,UPI,Delivered,5.0,36.0,38,New,Wok Express,Chinese
+O50630,2026-02-21,C1047,R2012,Thane,716,24.0,3.3,CASH,Delivered,4.0,72.0,51,New,Punjabi Zaika,Burgers
+O50916,2026-06-05,C1084,R2016,Mumbai,717,23.0,4.5,WALLET,Delivered,5.0,72.0,44,New,Tandoori Tales,Burgers
+O50991,2026-07-01,C1132,R2017,Thane,717,51.0,0.8,UPI,Delivered,1.0,108.0,33,New,Pasta Corner,Multi-Cuisine
+O50052,2026-04-29,C1125,R2019,Mumbai,718,51.0,2.2,UPI,Cancelled,,144.0,33,New,Coastal Kitchen,Biryani
+O50192,2026-06-14,C1007,R2030,Mumbai,718,31.0,4.0,WALLET,Delivered,5.0,108.0,56,New,Food Junction,Multi-Cuisine
+O50139,2026-03-08,C1071,R2011,Mumbai,719,43.0,2.6,WALLET,Delivered,5.0,144.0,58,Returning,South Street,Maharashtrian
+O50295,2026-05-04,C1035,R2017,Mumbai,719,31.0,1.9,CASH,Delivered,4.0,72.0,43,Returning,Pasta Corner,Multi-Cuisine
+O50904,2026-07-05,C1091,R2016,Thane,719,21.0,4.3,CARD,Delivered,5.0,0.0,50,New,Tandoori Tales,Burgers
+O50652,2026-07-29,C1046,R2026,Mumbai,721,44.0,6.1,CARD,Pending,,0.0,41,Returning,Grill House,Fast Food
+O50977,2026-01-10,C1076,R2006,Pune,721,33.0,5.1,UPI,Delivered,2.0,108.0,39,Returning,Biryani Bowl,Maharashtrian
+O50371,2026-03-04,C1124,R2005,Pune,723,27.0,0.8,UPI,Delivered,4.0,145.0,45,New,Pizza Point,Pizza
+O50646,2026-08-28,C1118,R2004,Pune,724,29.0,5.8,UPI,Cancelled,,72.0,31,New,Burger Hub,North Indian
+O50309,2026-03-02,C1025,R2005,Mumbai,725,38.0,1.5,UPI,Delivered,5.0,36.0,38,Returning,Pizza Point,Pizza
+O50234,2026-06-20,C1035,R2023,Mumbai,726,40.0,7.6,CASH,Delivered,5.0,0.0,34,Returning,Royal Biryani,Biryani
+O51076,2026-02-03,C1082,R2006,Mumbai,726,44.0,7.0,WALLET,Delivered,4.0,145.0,54,Returning,Biryani Bowl,Maharashtrian
+O50195,2026-04-24,C1067,R2003,Thane,727,21.0,4.0,CASH,Delivered,5.0,0.0,40,New,Dosa House,North Indian
+O51000,2026-03-19,C1091,R2011,Thane,729,38.0,3.4,UPI,Delivered,5.0,109.0,50,New,South Street,Maharashtrian
+O50129,2026-04-19,C1132,R2013,Thane,730,34.0,5.8,UPI,Pending,,36.0,62,New,Roll Nation,Maharashtrian
+O50328,2026-04-07,C1079,R2013,Thane,731,29.0,2.5,CASH,Delivered,4.0,73.0,32,New,Roll Nation,Maharashtrian
+O50351,2026-06-30,C1126,R2021,Pune,733,34.0,5.9,UPI,Delivered,3.0,37.0,36,Returning,Wrap & Roll,Maharashtrian
+O50251,2026-01-05,C1145,R2025,Pune,734,37.0,4.7,CARD,Delivered,5.0,147.0,51,New,Desi Rasoi,Biryani
+O50044,2026-05-25,C1063,R2021,Mumbai,739,40.0,0.8,CARD,Delivered,2.0,111.0,31,Returning,Wrap & Roll,Maharashtrian
+O50436,2026-04-18,C1129,R2017,Mumbai,739,37.0,5.9,CARD,Delivered,5.0,148.0,47,New,Pasta Corner,Multi-Cuisine
+O51113,2026-02-25,C1049,R2020,Navi Mumbai,741,30.0,6.4,CARD,Cancelled,,37.0,54,Returning,The Food Lab,Burgers
+O50224,2026-04-18,C1067,R2015,Thane,742,28.0,2.4,UPI,Delivered,4.0,111.0,47,New,Maharaja Meals,Pizza
+O50586,2026-06-23,C1004,R2022,Mumbai,742,36.0,9.1,CARD,Delivered,5.0,111.0,38,Returning,Noodle Nation,Pizza
+O50135,2026-01-19,C1108,R2018,Navi Mumbai,743,41.0,8.0,CARD,Delivered,5.0,74.0,37,Returning,Street Chaat,Biryani
+O50886,2026-04-20,C1128,R2015,Thane,743,56.0,8.6,WALLET,Delivered,4.0,149.0,27,Returning,Maharaja Meals,Pizza
+O51153,2026-08-13,C1064,R2010,Mumbai,743,52.0,2.9,UPI,Delivered,5.0,149.0,52,New,Cafe Aroma,Pizza
+O50643,2026-04-15,C1107,R2006,Navi Mumbai,745,12.0,1.8,UPI,Delivered,5.0,74.0,45,New,Biryani Bowl,Maharashtrian
+O50366,2026-03-31,C1103,R2021,Pune,747,28.0,7.1,UPI,Delivered,5.0,112.0,45,New,Wrap & Roll,Maharashtrian
+O51194,2026-05-05,C1068,R2029,Mumbai,748,38.0,6.0,WALLET,Cancelled,,150.0,45,Returning,Kitchen 24,Biryani
+O50275,2026-01-17,C1142,R2030,Thane,749,44.0,6.9,UPI,Delivered,5.0,75.0,49,New,Food Junction,Multi-Cuisine
+O50869,2026-03-07,C1150,R2025,Thane,749,46.0,8.7,WALLET,Delivered,5.0,75.0,43,New,Desi Rasoi,Biryani
+O51015,2026-04-14,C1109,R2019,Pune,749,41.0,6.2,WALLET,Delivered,5.0,37.0,47,New,Coastal Kitchen,Biryani
+O51033,2026-01-17,C1062,R2019,Thane,750,44.0,3.8,CARD,Delivered,4.0,38.0,59,New,Coastal Kitchen,Biryani
+O50468,2026-05-16,C1105,R2025,Pune,751,42.0,2.0,CASH,Delivered,4.0,75.0,43,Returning,Desi Rasoi,Biryani
+O50737,2026-05-12,C1074,R2027,Navi Mumbai,751,28.0,2.9,UPI,Delivered,2.0,75.0,30,Returning,Mumbai Tiffin,Maharashtrian
+O51110,2026-07-30,C1045,R2022,Pune,751,48.0,3.3,UPI,Delivered,4.0,150.0,35,New,Noodle Nation,Pizza
+O51198,2026-07-27,C1109,R2026,Pune,754,39.0,2.6,CARD,Delivered,4.0,75.0,35,New,Grill House,Fast Food
+O50693,2026-04-25,C1084,R2007,Mumbai,755,18.0,6.6,CARD,Delivered,5.0,151.0,53,New,Wok Express,Chinese
+O51034,2026-02-21,C1106,R2012,Navi Mumbai,757,61.0,2.1,CARD,Delivered,5.0,151.0,35,New,Punjabi Zaika,Burgers
+O50083,2026-05-03,C1003,R2020,Mumbai,758,46.0,7.2,UPI,Delivered,5.0,152.0,40,Returning,The Food Lab,Burgers
+O50313,2026-08-28,C1095,R2028,Pune,758,38.0,6.6,WALLET,Delivered,5.0,152.0,47,Returning,Sweet & Spice,Fast Food
+O51079,2026-04-05,C1113,R2025,Mumbai,758,34.0,3.5,UPI,Delivered,4.0,152.0,28,Returning,Desi Rasoi,Biryani
+O50229,2026-07-19,C1086,R2008,Mumbai,759,44.0,6.2,UPI,Delivered,4.0,38.0,31,New,Curry Culture,Burgers
+O50357,2026-06-10,C1149,R2024,Thane,759,26.0,6.7,UPI,Delivered,4.0,0.0,46,New,Green Leaf,Pizza
+O50802,2026-02-07,C1060,R2013,Mumbai,759,22.0,4.0,UPI,Delivered,5.0,152.0,46,New,Roll Nation,Maharashtrian
+O50283,2026-02-13,C1067,R2023,Thane,760,23.0,5.3,CARD,Delivered,4.0,0.0,50,New,Royal Biryani,Biryani
+O51161,2026-04-07,C1109,R2029,Pune,761,37.0,6.2,WALLET,Delivered,5.0,38.0,54,New,Kitchen 24,Biryani
+O50310,2026-01-14,C1025,R2012,Mumbai,763,47.0,4.8,UPI,Delivered,4.0,0.0,62,Returning,Punjabi Zaika,Burgers
+O50338,2026-02-23,C1020,R2026,Pune,763,34.0,7.2,UPI,Delivered,4.0,0.0,41,New,Grill House,Fast Food
+O50152,2026-05-24,C1141,R2024,Pune,765,23.0,3.2,CARD,Delivered,4.0,153.0,32,Returning,Green Leaf,Pizza
+O51196,2026-04-23,C1049,R2001,Navi Mumbai,765,41.0,0.8,UPI,Delivered,5.0,153.0,28,Returning,Spice Route,Burgers
+O50625,2026-07-24,C1145,R2003,Pune,766,12.0,2.2,UPI,Delivered,4.0,153.0,32,New,Dosa House,North Indian
+O50762,2026-05-11,C1020,R2020,Pune,767,24.0,6.4,CARD,Delivered,4.0,38.0,32,New,The Food Lab,Burgers
+O50375,2026-05-04,C1063,R2022,Mumbai,768,28.0,4.0,CARD,Delivered,3.0,154.0,37,Returning,Noodle Nation,Pizza
+O50959,2026-01-13,C1113,R2007,Mumbai,769,12.0,5.7,UPI,Delivered,1.0,115.0,49,Returning,Wok Express,Chinese
+O50148,2026-06-28,C1120,R2002,Mumbai,771,44.0,3.3,CARD,Delivered,5.0,116.0,43,Returning,Urban Tadka,Maharashtrian
+O50480,2026-04-14,C1144,R2017,Mumbai,774,20.0,4.4,WALLET,Delivered,5.0,0.0,40,New,Pasta Corner,Multi-Cuisine
+O50617,2026-04-21,C1146,R2022,Navi Mumbai,774,16.0,6.2,CARD,Delivered,4.0,116.0,59,New,Noodle Nation,Pizza
+O50172,2026-01-08,C1100,R2001,Mumbai,775,29.0,3.2,UPI,Delivered,4.0,39.0,38,New,Spice Route,Burgers
+O50308,2026-07-26,C1010,R2006,Mumbai,775,28.0,5.8,UPI,Pending,,155.0,24,Returning,Biryani Bowl,Maharashtrian
+O50500,2026-04-28,C1119,R2023,Mumbai,775,34.0,2.2,UPI,Pending,,78.0,38,Returning,Royal Biryani,Biryani
+O51147,2026-05-12,C1146,R2025,Navi Mumbai,775,12.0,4.0,UPI,Delivered,4.0,78.0,37,New,Desi Rasoi,Biryani
+O50373,2026-05-15,C1052,R2017,Mumbai,776,40.0,8.3,CASH,Delivered,4.0,78.0,67,Returning,Pasta Corner,Multi-Cuisine
+O50550,2026-08-22,C1106,R2020,Navi Mumbai,776,46.0,2.7,UPI,Delivered,5.0,78.0,44,New,The Food Lab,Burgers
+O50600,2026-03-20,C1082,R2011,Mumbai,776,41.0,3.0,UPI,Delivered,5.0,116.0,50,Returning,South Street,Maharashtrian
+O51027,2026-08-29,C1148,R2006,Mumbai,779,46.0,4.6,UPI,Delivered,4.0,0.0,49,Returning,Biryani Bowl,Maharashtrian
+O50882,2026-06-21,C1148,R2020,Mumbai,780,41.0,0.8,UPI,Delivered,3.0,0.0,39,Returning,The Food Lab,Burgers
+O51045,2026-05-24,C1021,R2024,Mumbai,780,21.0,1.8,UPI,Delivered,4.0,78.0,53,Returning,Green Leaf,Pizza
+O50122,2026-07-12,C1035,R2001,Mumbai,781,12.0,3.7,UPI,Delivered,4.0,156.0,40,Returning,Spice Route,Burgers
+O51096,2026-02-23,C1003,R2030,Mumbai,781,36.0,4.6,UPI,Cancelled,,78.0,34,Returning,Food Junction,Multi-Cuisine
+O51088,2026-01-27,C1075,R2018,Pune,782,38.0,5.3,UPI,Delivered,5.0,156.0,44,Returning,Street Chaat,Biryani
+O50439,2026-02-23,C1133,R2010,Mumbai,783,39.0,8.2,CARD,Delivered,3.0,117.0,63,New,Cafe Aroma,Pizza
+O51093,2026-08-13,C1121,R2005,Mumbai,783,37.0,2.9,UPI,Delivered,5.0,39.0,49,Returning,Pizza Point,Pizza
+O50039,2026-02-08,C1053,R2024,Mumbai,784,38.0,4.5,UPI,Cancelled,,39.0,39,Returning,Green Leaf,Pizza
+O50588,2026-04-23,C1020,R2025,Pune,784,30.0,7.7,CARD,Cancelled,,0.0,37,New,Desi Rasoi,Biryani
+O51139,2026-02-02,C1124,R2027,Pune,784,22.0,9.0,CARD,Delivered,5.0,78.0,50,New,Mumbai Tiffin,Maharashtrian
+O50130,2026-03-01,C1090,R2015,Mumbai,785,31.0,5.6,UPI,Delivered,4.0,157.0,38,Returning,Maharaja Meals,Pizza
+O50402,2026-05-04,C1112,R2022,Pune,785,43.0,2.9,UPI,Delivered,4.0,157.0,42,New,Noodle Nation,Pizza
+O50707,2026-02-18,C1057,R2005,Navi Mumbai,787,22.0,4.6,UPI,Delivered,5.0,157.0,37,New,Pizza Point,Pizza
+O50949,2026-06-03,C1008,R2001,Thane,787,49.0,7.3,CASH,Delivered,5.0,39.0,61,Returning,Spice Route,Burgers
+O50993,2026-02-08,C1092,R2026,Thane,788,40.0,0.8,CARD,Delivered,5.0,0.0,50,Returning,Grill House,Fast Food
+O50333,2026-03-03,C1096,R2024,Mumbai,791,28.0,7.5,CARD,Delivered,5.0,40.0,58,Returning,Green Leaf,Pizza
+O51178,2026-06-21,C1125,R2022,Mumbai,792,42.0,4.5,UPI,Delivered,4.0,119.0,47,New,Noodle Nation,Pizza
+O50021,2026-02-22,C1034,R2028,Pune,794,27.0,4.7,UPI,Delivered,5.0,0.0,50,Returning,Sweet & Spice,Fast Food
+O50360,2026-03-29,C1007,R2017,Mumbai,794,49.0,4.9,UPI,Delivered,4.0,79.0,50,New,Pasta Corner,Multi-Cuisine
+O50102,2026-08-12,C1107,R2021,Navi Mumbai,795,12.0,6.9,UPI,Delivered,2.0,159.0,42,New,Wrap & Roll,Maharashtrian
+O50303,2026-03-18,C1149,R2023,Thane,795,33.0,5.6,CARD,Delivered,4.0,80.0,24,New,Royal Biryani,Biryani
+O50929,2026-02-01,C1063,R2027,Mumbai,795,28.0,2.9,UPI,Delivered,5.0,0.0,52,Returning,Mumbai Tiffin,Maharashtrian
+O50968,2026-02-21,C1020,R2030,Pune,795,39.0,6.2,CASH,Cancelled,,159.0,48,New,Food Junction,Multi-Cuisine
+O50878,2026-03-26,C1125,R2007,Mumbai,796,26.0,0.8,UPI,Delivered,4.0,159.0,53,New,Wok Express,Chinese
+O50529,2026-03-27,C1118,R2008,Pune,799,36.0,6.4,UPI,Delivered,5.0,0.0,27,New,Curry Culture,Burgers
+O51089,2026-04-01,C1010,R2016,Mumbai,801,15.0,5.5,UPI,Delivered,3.0,80.0,52,Returning,Tandoori Tales,Burgers
+O50291,2026-04-04,C1012,R2012,Thane,802,49.0,2.6,CARD,Delivered,5.0,120.0,60,Returning,Punjabi Zaika,Burgers
+O50682,2026-02-14,C1014,R2023,Mumbai,804,53.0,4.9,UPI,Delivered,5.0,0.0,23,New,Royal Biryani,Biryani
+O50042,2026-07-27,C1105,R2005,Pune,806,32.0,6.3,CARD,Delivered,4.0,40.0,44,Returning,Pizza Point,Pizza
+O50087,2026-03-01,C1048,R2004,Mumbai,808,53.0,5.3,UPI,Delivered,5.0,121.0,35,Returning,Burger Hub,North Indian
+O50207,2026-01-20,C1036,R2006,Thane,808,41.0,3.1,UPI,Delivered,5.0,40.0,48,Returning,Biryani Bowl,Maharashtrian
+O51127,2026-06-07,C1098,R2006,Navi Mumbai,809,37.0,4.3,UPI,Delivered,4.0,40.0,54,Returning,Biryani Bowl,Maharashtrian
+O50729,2026-03-25,C1098,R2013,Navi Mumbai,811,44.0,3.4,UPI,Cancelled,,162.0,34,Returning,Roll Nation,Maharashtrian
+O50751,2026-04-22,C1076,R2003,Pune,811,22.0,9.5,CARD,Delivered,5.0,162.0,47,Returning,Dosa House,North Indian
+O51005,2026-04-24,C1006,R2026,Mumbai,812,31.0,6.4,CARD,Delivered,4.0,162.0,35,New,Grill House,Fast Food
+O50358,2026-04-30,C1073,R2012,Mumbai,813,47.0,2.0,CARD,Delivered,5.0,0.0,34,New,Punjabi Zaika,Burgers
+O50723,2026-05-25,C1071,R2005,Mumbai,815,32.0,0.8,UPI,Delivered,3.0,0.0,45,Returning,Pizza Point,Pizza
+O50909,2026-07-27,C1142,R2030,Thane,815,49.0,4.6,WALLET,Delivered,1.0,41.0,43,New,Food Junction,Multi-Cuisine
+O50982,2026-06-03,C1147,R2003,Pune,816,23.0,7.7,WALLET,Delivered,2.0,0.0,39,Returning,Dosa House,North Indian
+O50581,2026-08-09,C1037,R2017,Mumbai,817,34.0,7.2,CASH,Delivered,4.0,123.0,45,New,Pasta Corner,Multi-Cuisine
+O50857,2026-08-01,C1131,R2021,Pune,817,43.0,5.8,CARD,Delivered,4.0,82.0,57,New,Wrap & Roll,Maharashtrian
+O51022,2026-03-30,C1049,R2021,Navi Mumbai,817,46.0,6.6,UPI,Delivered,5.0,163.0,59,Returning,Wrap & Roll,Maharashtrian
+O50992,2026-04-17,C1055,R2003,Mumbai,818,40.0,3.8,CASH,Delivered,5.0,41.0,47,Returning,Dosa House,North Indian
+O50661,2026-02-27,C1070,R2023,Mumbai,819,68.0,6.3,UPI,Delivered,4.0,123.0,26,Returning,Royal Biryani,Biryani
+O51063,2026-05-16,C1109,R2016,Pune,820,26.0,1.4,WALLET,Cancelled,,82.0,53,New,Tandoori Tales,Burgers
+O50098,2026-07-17,C1046,R2019,Mumbai,822,59.0,6.8,UPI,Pending,,41.0,35,Returning,Coastal Kitchen,Biryani
+O50689,2026-04-15,C1044,R2015,Mumbai,824,56.0,3.3,CASH,Delivered,3.0,0.0,43,Returning,Maharaja Meals,Pizza
+O50298,2026-04-23,C1080,R2026,Mumbai,826,39.0,6.1,CARD,Delivered,4.0,41.0,46,New,Grill House,Fast Food
+O50556,2026-03-13,C1066,R2009,Mumbai,826,34.0,5.4,CARD,Delivered,5.0,0.0,29,Returning,The Sandwich Co,North Indian
+O50419,2026-08-09,C1010,R2028,Mumbai,827,12.0,6.6,UPI,Cancelled,,0.0,39,Returning,Sweet & Spice,Fast Food
+O50724,2026-01-12,C1086,R2027,Mumbai,829,30.0,0.8,CARD,Delivered,3.0,0.0,42,New,Mumbai Tiffin,Maharashtrian
+O50077,2026-08-21,C1102,R2019,Pune,831,44.0,1.5,CARD,Pending,,125.0,32,Returning,Coastal Kitchen,Biryani
+O50631,2026-07-14,C1078,R2013,Mumbai,832,29.0,5.8,UPI,Delivered,5.0,166.0,40,New,Roll Nation,Maharashtrian
+O50690,2026-08-10,C1073,R2030,Mumbai,833,26.0,5.4,UPI,Delivered,4.0,0.0,48,New,Food Junction,Multi-Cuisine
+O50706,2026-04-19,C1142,R2004,Thane,833,48.0,2.7,UPI,Delivered,5.0,42.0,24,New,Burger Hub,North Indian
+O50820,2026-05-12,C1004,R2013,Mumbai,833,38.0,3.9,UPI,Delivered,4.0,0.0,45,Returning,Roll Nation,Maharashtrian
+O50068,2026-03-06,C1065,R2017,Mumbai,834,35.0,1.7,UPI,Delivered,5.0,125.0,33,New,Pasta Corner,Multi-Cuisine
+O50492,2026-04-30,C1114,R2009,Thane,834,36.0,4.8,UPI,Delivered,5.0,83.0,46,Returning,The Sandwich Co,North Indian
+O50096,2026-01-04,C1087,R2011,Mumbai,835,48.0,6.1,CARD,Delivered,5.0,167.0,40,Returning,South Street,Maharashtrian
+O50149,2026-07-06,C1106,R2009,Navi Mumbai,835,67.0,2.3,CARD,Delivered,4.0,125.0,47,New,The Sandwich Co,North Indian
+O50432,2026-01-04,C1008,R2011,Thane,835,27.0,7.5,UPI,Delivered,5.0,84.0,38,Returning,South Street,Maharashtrian
+O50484,2026-02-17,C1011,R2012,Mumbai,836,40.0,3.1,UPI,Delivered,5.0,42.0,48,New,Punjabi Zaika,Burgers
+O50936,2026-02-10,C1120,R2022,Mumbai,837,12.0,2.1,CARD,Delivered,5.0,0.0,53,Returning,Noodle Nation,Pizza
+O50037,2026-03-24,C1031,R2022,Mumbai,838,32.0,5.0,WALLET,Delivered,4.0,84.0,32,Returning,Noodle Nation,Pizza
+O50518,2026-04-12,C1013,R2011,Mumbai,838,31.0,3.1,UPI,Delivered,4.0,168.0,52,Returning,South Street,Maharashtrian
+O51028,2026-04-16,C1124,R2008,Pune,838,50.0,6.5,UPI,Delivered,5.0,0.0,38,New,Curry Culture,Burgers
+O50809,2026-02-01,C1003,R2008,Mumbai,839,39.0,3.4,UPI,Delivered,4.0,0.0,42,Returning,Curry Culture,Burgers
+O50009,2026-05-27,C1052,R2026,Mumbai,840,22.0,9.6,CASH,Delivered,4.0,84.0,33,Returning,Grill House,Fast Food
+O50497,2026-05-04,C1149,R2021,Thane,840,54.0,5.0,UPI,Delivered,5.0,168.0,49,New,Wrap & Roll,Maharashtrian
+O50974,2026-03-03,C1008,R2029,Thane,842,37.0,4.0,UPI,Delivered,4.0,126.0,47,Returning,Kitchen 24,Biryani
+O50163,2026-05-09,C1121,R2008,Mumbai,843,31.0,3.8,UPI,Cancelled,,42.0,48,Returning,Curry Culture,Burgers
+O50560,2026-03-26,C1086,R2012,Mumbai,844,38.0,2.6,WALLET,Delivered,5.0,42.0,43,New,Punjabi Zaika,Burgers
+O50826,2026-03-09,C1139,R2016,Mumbai,844,25.0,1.1,UPI,Delivered,4.0,169.0,41,New,Tandoori Tales,Burgers
+O51138,2026-01-23,C1100,R2017,Mumbai,845,33.0,5.6,CARD,Delivered,5.0,42.0,31,New,Pasta Corner,Multi-Cuisine
+O50470,2026-08-16,C1119,R2026,Mumbai,846,37.0,6.9,CARD,Delivered,5.0,85.0,51,Returning,Grill House,Fast Food
+O50807,2026-01-06,C1131,R2007,Pune,847,26.0,7.4,CASH,Delivered,2.0,42.0,52,New,Wok Express,Chinese
+O51067,2026-03-13,C1103,R2017,Pune,847,43.0,2.8,CASH,Delivered,2.0,169.0,42,New,Pasta Corner,Multi-Cuisine
+O51098,2026-04-02,C1117,R2007,Thane,849,39.0,3.4,UPI,Delivered,4.0,170.0,47,Returning,Wok Express,Chinese
+O50030,2026-08-12,C1076,R2019,Pune,850,33.0,2.7,UPI,Delivered,2.0,42.0,39,Returning,Coastal Kitchen,Biryani
+O50515,2026-06-01,C1022,R2015,Mumbai,850,27.0,5.5,UPI,Delivered,3.0,128.0,36,New,Maharaja Meals,Pizza
+O51190,2026-07-28,C1126,R2004,Pune,851,26.0,4.4,UPI,Delivered,2.0,43.0,36,Returning,Burger Hub,North Indian
+O50153,2026-03-05,C1119,R2030,Mumbai,853,49.0,3.0,CASH,Delivered,5.0,85.0,56,Returning,Food Junction,Multi-Cuisine
+O50165,2026-02-25,C1072,R2030,Mumbai,853,33.0,4.5,CASH,Delivered,4.0,128.0,31,New,Food Junction,Multi-Cuisine
+O51032,2026-06-16,C1085,R2003,Mumbai,853,31.0,4.0,CARD,Delivered,5.0,128.0,42,New,Dosa House,North Indian
+O50425,2026-03-19,C1079,R2008,Thane,855,35.0,1.8,UPI,Pending,,43.0,55,New,Curry Culture,Burgers
+O50755,2026-03-17,C1138,R2026,Pune,855,29.0,3.1,UPI,Delivered,4.0,43.0,55,Returning,Grill House,Fast Food
+O50280,2026-02-26,C1085,R2008,Mumbai,859,23.0,3.3,CASH,Delivered,5.0,129.0,52,New,Curry Culture,Burgers
+O50868,2026-04-13,C1128,R2029,Thane,860,45.0,4.5,UPI,Delivered,4.0,43.0,37,Returning,Kitchen 24,Biryani
+O51121,2026-02-21,C1099,R2026,Mumbai,861,22.0,2.2,UPI,Delivered,5.0,43.0,31,New,Grill House,Fast Food
+O50554,2026-05-02,C1128,R2028,Thane,862,40.0,2.9,UPI,Pending,,172.0,38,Returning,Sweet & Spice,Fast Food
+O50839,2026-02-20,C1128,R2003,Thane,862,40.0,4.2,CARD,Delivered,4.0,86.0,51,Returning,Dosa House,North Indian
+O50988,2026-04-15,C1051,R2013,Thane,864,12.0,5.6,UPI,Delivered,5.0,173.0,57,Returning,Roll Nation,Maharashtrian
+O50769,2026-02-27,C1079,R2001,Thane,865,20.0,3.3,UPI,Delivered,1.0,130.0,45,New,Spice Route,Burgers
+O50503,2026-03-28,C1018,R2020,Mumbai,867,40.0,4.4,UPI,Delivered,3.0,173.0,47,Returning,The Food Lab,Burgers
+O50604,2026-01-15,C1049,R2018,Navi Mumbai,867,18.0,4.8,CARD,Delivered,5.0,130.0,42,Returning,Street Chaat,Biryani
+O50733,2026-06-14,C1017,R2009,Thane,867,12.0,3.4,UPI,Delivered,5.0,87.0,45,New,The Sandwich Co,North Indian
+O51188,2026-01-14,C1077,R2009,Pune,867,19.0,4.3,UPI,Delivered,5.0,87.0,29,Returning,The Sandwich Co,North Indian
+O50622,2026-03-21,C1057,R2014,Navi Mumbai,868,28.0,2.7,CARD,Delivered,3.0,43.0,40,New,Healthy Bites,Fast Food
+O51101,2026-06-29,C1131,R2013,Pune,868,42.0,5.7,WALLET,Delivered,4.0,0.0,34,New,Roll Nation,Maharashtrian
+O50182,2026-04-30,C1150,R2004,Thane,869,27.0,2.5,UPI,Cancelled,,87.0,63,New,Burger Hub,North Indian
+O50222,2026-03-02,C1008,R2013,Thane,869,52.0,1.5,CARD,Delivered,3.0,43.0,53,Returning,Roll Nation,Maharashtrian
+O50644,2026-06-03,C1113,R2009,Mumbai,869,51.0,5.2,UPI,Delivered,5.0,0.0,43,Returning,The Sandwich Co,North Indian
+O50572,2026-06-15,C1056,R2021,Mumbai,872,42.0,6.2,CARD,Delivered,4.0,87.0,48,Returning,Wrap & Roll,Maharashtrian
+O50757,2026-06-13,C1063,R2017,Mumbai,874,45.0,6.5,WALLET,Delivered,4.0,44.0,43,Returning,Pasta Corner,Multi-Cuisine
+O50592,2026-01-31,C1004,R2018,Mumbai,876,24.0,6.3,UPI,Delivered,5.0,131.0,34,Returning,Street Chaat,Biryani
+O50394,2026-04-20,C1082,R2013,Mumbai,877,37.0,3.6,UPI,Delivered,5.0,44.0,56,Returning,Roll Nation,Maharashtrian
+O50701,2026-03-27,C1148,R2022,Mumbai,877,46.0,2.6,UPI,Delivered,4.0,132.0,40,Returning,Noodle Nation,Pizza
+O50806,2026-08-13,C1080,R2023,Mumbai,879,27.0,2.3,UPI,Delivered,4.0,176.0,35,New,Royal Biryani,Biryani
+O50971,2026-03-02,C1068,R2002,Mumbai,879,44.0,7.3,CARD,Delivered,5.0,132.0,44,Returning,Urban Tadka,Maharashtrian
+O50975,2026-01-06,C1045,R2009,Pune,880,37.0,3.1,UPI,Delivered,4.0,132.0,47,New,The Sandwich Co,North Indian
+O50418,2026-07-03,C1097,R2003,Navi Mumbai,881,46.0,3.5,WALLET,Delivered,4.0,88.0,40,Returning,Dosa House,North Indian
+O51197,2026-06-15,C1141,R2019,Pune,882,12.0,3.6,WALLET,Delivered,5.0,44.0,60,Returning,Coastal Kitchen,Biryani
+O51177,2026-02-23,C1122,R2002,Mumbai,883,46.0,5.5,UPI,Delivered,4.0,44.0,60,Returning,Urban Tadka,Maharashtrian
+O50339,2026-01-31,C1146,R2023,Navi Mumbai,884,33.0,3.2,UPI,Delivered,3.0,88.0,46,New,Royal Biryani,Biryani
+O51019,2026-04-08,C1084,R2017,Mumbai,884,53.0,3.6,CARD,Delivered,5.0,44.0,42,New,Pasta Corner,Multi-Cuisine
+O51016,2026-05-29,C1099,R2006,Mumbai,885,39.0,4.9,UPI,Delivered,2.0,44.0,45,New,Biryani Bowl,Maharashtrian
+O50899,2026-08-30,C1137,R2018,Navi Mumbai,887,26.0,5.2,UPI,Pending,,44.0,53,Returning,Street Chaat,Biryani
+O50259,2026-05-12,C1092,R2010,Thane,889,43.0,6.9,CARD,Delivered,5.0,178.0,33,Returning,Cafe Aroma,Pizza
+O50709,2026-06-25,C1021,R2028,Mumbai,890,58.0,2.1,UPI,Delivered,4.0,0.0,42,Returning,Sweet & Spice,Fast Food
+O51191,2026-05-11,C1145,R2027,Pune,894,28.0,6.3,UPI,Delivered,4.0,0.0,47,New,Mumbai Tiffin,Maharashtrian
+O50106,2026-02-23,C1124,R2028,Pune,896,31.0,8.6,CARD,Delivered,5.0,134.0,41,New,Sweet & Spice,Fast Food
+O50527,2026-04-18,C1097,R2027,Navi Mumbai,898,19.0,0.8,UPI,Delivered,3.0,0.0,57,Returning,Mumbai Tiffin,Maharashtrian
+O50784,2026-06-06,C1023,R2017,Mumbai,898,33.0,3.4,CASH,Cancelled,,180.0,39,New,Pasta Corner,Multi-Cuisine
+O50416,2026-08-21,C1048,R2004,Mumbai,899,24.0,5.4,UPI,Delivered,4.0,0.0,50,Returning,Burger Hub,North Indian
+O50672,2026-08-26,C1060,R2027,Mumbai,899,29.0,2.8,CARD,Delivered,5.0,90.0,56,New,Mumbai Tiffin,Maharashtrian
+O50740,2026-06-09,C1002,R2001,Mumbai,899,39.0,2.3,UPI,Delivered,5.0,0.0,42,Returning,Spice Route,Burgers
+O50628,2026-05-19,C1047,R2029,Thane,900,23.0,5.3,UPI,Delivered,5.0,135.0,24,New,Kitchen 24,Biryani
+O50206,2026-01-06,C1109,R2027,Pune,902,29.0,3.1,WALLET,Delivered,4.0,90.0,43,New,Mumbai Tiffin,Maharashtrian
+O50741,2026-08-07,C1022,R2025,Mumbai,902,41.0,2.4,CARD,Delivered,3.0,45.0,50,New,Desi Rasoi,Biryani
+O50322,2026-04-28,C1025,R2012,Mumbai,906,39.0,2.9,UPI,Delivered,5.0,136.0,34,Returning,Punjabi Zaika,Burgers
+O50717,2026-08-14,C1089,R2002,Mumbai,908,44.0,5.0,UPI,Delivered,4.0,136.0,41,Returning,Urban Tadka,Maharashtrian
+O51050,2026-07-28,C1141,R2008,Pune,908,41.0,3.6,UPI,Delivered,4.0,45.0,32,Returning,Curry Culture,Burgers
+O50258,2026-01-03,C1023,R2010,Mumbai,909,59.0,4.3,UPI,Delivered,4.0,0.0,41,New,Cafe Aroma,Pizza
+O50614,2026-01-09,C1019,R2006,Thane,909,55.0,5.3,CARD,Delivered,4.0,136.0,36,Returning,Biryani Bowl,Maharashtrian
+O50856,2026-01-23,C1108,R2023,Navi Mumbai,909,30.0,6.1,UPI,Delivered,5.0,0.0,41,Returning,Royal Biryani,Biryani
+O50074,2026-01-02,C1093,R2012,Mumbai,910,28.0,6.5,UPI,Pending,,136.0,41,Returning,Punjabi Zaika,Burgers
+O51132,2026-01-05,C1023,R2009,Mumbai,910,24.0,5.1,CARD,Delivered,5.0,91.0,31,New,The Sandwich Co,North Indian
+O50656,2026-03-18,C1049,R2011,Navi Mumbai,911,30.0,5.3,CASH,Delivered,5.0,91.0,42,Returning,South Street,Maharashtrian
+O51163,2026-07-01,C1120,R2006,Mumbai,911,46.0,3.4,UPI,Delivered,5.0,137.0,53,Returning,Biryani Bowl,Maharashtrian
+O50872,2026-02-25,C1108,R2006,Navi Mumbai,914,16.0,6.0,UPI,Cancelled,,183.0,29,Returning,Biryani Bowl,Maharashtrian
+O50296,2026-07-08,C1134,R2026,Navi Mumbai,915,52.0,3.7,UPI,Delivered,5.0,46.0,43,New,Grill House,Fast Food
+O50945,2026-06-28,C1053,R2021,Mumbai,917,21.0,7.5,CARD,Delivered,5.0,138.0,55,Returning,Wrap & Roll,Maharashtrian
+O50671,2026-05-06,C1041,R2029,Navi Mumbai,919,36.0,6.6,WALLET,Delivered,5.0,46.0,62,New,Kitchen 24,Biryani
+O50871,2026-08-13,C1069,R2022,Navi Mumbai,919,13.0,4.0,UPI,Cancelled,,92.0,46,New,Noodle Nation,Pizza
+O50970,2026-04-22,C1137,R2017,Navi Mumbai,919,39.0,2.3,UPI,Delivered,4.0,92.0,43,Returning,Pasta Corner,Multi-Cuisine
+O51057,2026-03-26,C1045,R2016,Pune,919,44.0,2.7,UPI,Delivered,4.0,184.0,22,New,Tandoori Tales,Burgers
+O50045,2026-02-15,C1073,R2008,Mumbai,920,26.0,9.1,UPI,Delivered,5.0,0.0,55,New,Curry Culture,Burgers
+O50189,2026-05-09,C1002,R2014,Mumbai,920,52.0,2.8,CASH,Delivered,4.0,138.0,49,Returning,Healthy Bites,Fast Food
+O50849,2026-02-24,C1009,R2024,Navi Mumbai,920,48.0,5.5,CARD,Delivered,5.0,0.0,52,Returning,Green Leaf,Pizza
+O51172,2026-01-21,C1006,R2003,Mumbai,921,23.0,4.6,UPI,Delivered,5.0,138.0,40,New,Dosa House,North Indian
+O50059,2026-06-03,C1023,R2015,Mumbai,922,35.0,4.5,CARD,Delivered,5.0,92.0,48,New,Maharaja Meals,Pizza
+O51046,2026-04-26,C1051,R2022,Thane,922,46.0,5.2,WALLET,Delivered,4.0,46.0,27,Returning,Noodle Nation,Pizza
+O51149,2026-01-15,C1139,R2016,Mumbai,922,38.0,3.3,UPI,Delivered,5.0,46.0,52,New,Tandoori Tales,Burgers
+O50456,2026-07-26,C1038,R2003,Mumbai,925,23.0,4.2,CASH,Delivered,4.0,46.0,51,New,Dosa House,North Indian
+O50536,2026-02-19,C1025,R2028,Mumbai,925,20.0,3.7,CARD,Delivered,5.0,92.0,55,Returning,Sweet & Spice,Fast Food
+O50732,2026-06-23,C1086,R2004,Mumbai,925,42.0,5.3,CARD,Cancelled,,46.0,41,New,Burger Hub,North Indian
+O51017,2026-04-06,C1142,R2025,Thane,925,32.0,3.2,CASH,Delivered,3.0,92.0,46,New,Desi Rasoi,Biryani
+O51187,2026-08-28,C1029,R2006,Mumbai,925,48.0,2.3,UPI,Pending,,92.0,44,Returning,Biryani Bowl,Maharashtrian
+O50249,2026-06-15,C1144,R2021,Mumbai,926,52.0,3.5,UPI,Delivered,5.0,185.0,55,New,Wrap & Roll,Maharashtrian
+O50874,2026-07-19,C1094,R2025,Pune,926,28.0,5.1,UPI,Delivered,4.0,185.0,44,Returning,Desi Rasoi,Biryani
+O51135,2026-03-06,C1048,R2026,Mumbai,927,31.0,5.8,UPI,Delivered,5.0,46.0,56,Returning,Grill House,Fast Food
+O50898,2026-04-26,C1039,R2026,Navi Mumbai,928,30.0,3.3,WALLET,Delivered,4.0,139.0,52,Returning,Grill House,Fast Food
+O50508,2026-08-13,C1136,R2016,Mumbai,929,46.0,4.8,CARD,Cancelled,,93.0,28,New,Tandoori Tales,Burgers
+O50686,2026-01-18,C1144,R2008,Mumbai,930,27.0,3.7,UPI,Delivered,5.0,186.0,51,New,Curry Culture,Burgers
+O50986,2026-02-04,C1150,R2016,Thane,930,36.0,5.4,WALLET,Delivered,3.0,93.0,39,New,Tandoori Tales,Burgers
+O50996,2026-06-05,C1150,R2004,Thane,930,42.0,1.2,UPI,Delivered,1.0,93.0,46,New,Burger Hub,North Indian
+O50245,2026-07-26,C1055,R2021,Mumbai,932,18.0,1.8,UPI,Cancelled,,140.0,38,Returning,Wrap & Roll,Maharashtrian
+O50673,2026-08-08,C1108,R2029,Navi Mumbai,932,46.0,2.1,UPI,Cancelled,,140.0,65,Returning,Kitchen 24,Biryani
+O50510,2026-01-01,C1104,R2021,Thane,934,21.0,4.9,UPI,Delivered,5.0,0.0,49,Returning,Wrap & Roll,Maharashtrian
+O50305,2026-07-18,C1091,R2018,Thane,935,34.0,5.3,CASH,Delivered,3.0,94.0,34,New,Street Chaat,Biryani
+O50703,2026-06-21,C1149,R2009,Thane,935,37.0,4.2,WALLET,Delivered,3.0,47.0,49,New,The Sandwich Co,North Indian
+O51068,2026-02-17,C1008,R2012,Thane,936,43.0,0.8,CARD,Delivered,4.0,94.0,42,Returning,Punjabi Zaika,Burgers
+O50852,2026-02-23,C1060,R2003,Mumbai,938,28.0,3.9,UPI,Delivered,5.0,94.0,47,New,Dosa House,North Indian
+O50159,2026-06-30,C1009,R2018,Navi Mumbai,940,46.0,3.8,CARD,Delivered,5.0,188.0,54,Returning,Street Chaat,Biryani
+O50731,2026-05-10,C1043,R2010,Mumbai,940,51.0,3.2,CASH,Delivered,1.0,94.0,46,New,Cafe Aroma,Pizza
+O50166,2026-03-17,C1049,R2007,Navi Mumbai,941,27.0,5.7,CASH,Delivered,5.0,0.0,42,Returning,Wok Express,Chinese
+O50264,2026-06-27,C1104,R2020,Thane,941,38.0,2.0,UPI,Delivered,5.0,47.0,25,Returning,The Food Lab,Burgers
+O50467,2026-04-20,C1078,R2011,Mumbai,941,47.0,5.6,CASH,Delivered,5.0,141.0,36,New,South Street,Maharashtrian
+O50180,2026-05-02,C1119,R2009,Mumbai,943,40.0,1.2,UPI,Delivered,4.0,94.0,29,Returning,The Sandwich Co,North Indian
+O50230,2026-05-22,C1070,R2023,Mumbai,946,19.0,5.7,WALLET,Delivered,5.0,47.0,66,Returning,Royal Biryani,Biryani
+O50265,2026-07-28,C1108,R2018,Navi Mumbai,947,40.0,4.0,UPI,Cancelled,,142.0,38,Returning,Street Chaat,Biryani
+O50793,2026-05-01,C1041,R2011,Navi Mumbai,947,37.0,4.6,CARD,Delivered,5.0,47.0,26,New,South Street,Maharashtrian
+O51128,2026-05-12,C1032,R2026,Navi Mumbai,950,41.0,7.2,UPI,Delivered,1.0,0.0,39,New,Grill House,Fast Food
+O50069,2026-08-18,C1076,R2024,Pune,951,51.0,2.1,CASH,Delivered,3.0,0.0,47,Returning,Green Leaf,Pizza
+O51038,2026-07-07,C1009,R2010,Navi Mumbai,951,12.0,7.4,WALLET,Delivered,5.0,190.0,34,Returning,Cafe Aroma,Pizza
+O50476,2026-02-01,C1002,R2023,Mumbai,953,32.0,1.1,UPI,Delivered,5.0,95.0,33,Returning,Royal Biryani,Biryani
+O50281,2026-03-21,C1002,R2018,Mumbai,954,18.0,4.1,UPI,Delivered,5.0,48.0,51,Returning,Street Chaat,Biryani
+O50228,2026-07-29,C1003,R2003,Mumbai,955,43.0,5.6,CARD,Delivered,5.0,191.0,46,Returning,Dosa House,North Indian
+O50150,2026-06-19,C1047,R2024,Thane,959,15.0,7.3,CARD,Delivered,5.0,96.0,26,New,Green Leaf,Pizza
+O50901,2026-08-28,C1077,R2030,Pune,959,34.0,6.9,CASH,Delivered,5.0,96.0,30,Returning,Food Junction,Multi-Cuisine
+O50174,2026-02-23,C1089,R2005,Mumbai,960,46.0,4.3,CARD,Cancelled,,96.0,38,Returning,Pizza Point,Pizza
+O50758,2026-08-20,C1049,R2018,Navi Mumbai,960,40.0,3.3,CARD,Cancelled,,144.0,37,Returning,Street Chaat,Biryani
+O51080,2026-07-28,C1076,R2028,Pune,960,13.0,3.0,CARD,Delivered,5.0,48.0,48,Returning,Sweet & Spice,Fast Food
+O51091,2026-08-04,C1051,R2019,Thane,961,24.0,7.5,CASH,Delivered,2.0,0.0,43,Returning,Coastal Kitchen,Biryani
+O50777,2026-07-24,C1113,R2027,Mumbai,962,39.0,6.7,CASH,Delivered,2.0,144.0,44,Returning,Mumbai Tiffin,Maharashtrian
+O50179,2026-03-29,C1108,R2028,Navi Mumbai,963,35.0,4.8,UPI,Delivered,4.0,144.0,37,Returning,Sweet & Spice,Fast Food
+O50361,2026-05-05,C1080,R2004,Mumbai,965,42.0,2.4,CARD,Cancelled,,193.0,39,New,Burger Hub,North Indian
+O51008,2026-05-17,C1012,R2002,Thane,967,22.0,5.4,UPI,Pending,,145.0,23,Returning,Urban Tadka,Maharashtrian
+O50538,2026-03-18,C1111,R2015,Thane,968,46.0,3.7,UPI,Delivered,5.0,97.0,25,New,Maharaja Meals,Pizza
+O50013,2026-03-30,C1008,R2012,Thane,970,12.0,3.6,WALLET,Delivered,5.0,0.0,35,Returning,Punjabi Zaika,Burgers
+O50286,2026-04-06,C1150,R2018,Thane,970,65.0,3.6,CASH,Delivered,4.0,146.0,44,New,Street Chaat,Biryani
+O50745,2026-01-07,C1074,R2003,Navi Mumbai,970,35.0,6.8,WALLET,Delivered,5.0,48.0,38,Returning,Dosa House,North Indian
+O50088,2026-06-23,C1117,R2006,Thane,971,51.0,5.0,CASH,Delivered,3.0,194.0,45,Returning,Biryani Bowl,Maharashtrian
+O50330,2026-03-28,C1012,R2017,Thane,971,30.0,6.5,UPI,Delivered,5.0,49.0,47,Returning,Pasta Corner,Multi-Cuisine
+O50994,2026-04-03,C1028,R2015,Mumbai,971,49.0,3.1,CARD,Delivered,4.0,49.0,53,Returning,Maharaja Meals,Pizza
+O51090,2026-04-04,C1142,R2009,Thane,972,41.0,1.3,UPI,Delivered,1.0,49.0,29,New,The Sandwich Co,North Indian
+O50890,2026-03-17,C1038,R2006,Mumbai,974,35.0,5.4,WALLET,Delivered,5.0,146.0,36,New,Biryani Bowl,Maharashtrian
+O50327,2026-05-22,C1025,R2019,Mumbai,979,37.0,7.7,UPI,Cancelled,,196.0,51,Returning,Coastal Kitchen,Biryani
+O50534,2026-07-23,C1108,R2002,Navi Mumbai,981,32.0,6.9,CARD,Cancelled,,0.0,46,Returning,Urban Tadka,Maharashtrian
+O51111,2026-01-28,C1101,R2029,Navi Mumbai,981,52.0,0.8,CARD,Delivered,5.0,147.0,54,New,Kitchen 24,Biryani
+O50466,2026-08-26,C1068,R2029,Mumbai,982,21.0,5.7,UPI,Delivered,1.0,98.0,43,Returning,Kitchen 24,Biryani
+O50943,2026-08-23,C1089,R2025,Mumbai,983,30.0,9.7,WALLET,Delivered,5.0,147.0,26,Returning,Desi Rasoi,Biryani
+O50012,2026-05-18,C1119,R2014,Mumbai,986,23.0,2.7,CASH,Delivered,5.0,148.0,47,Returning,Healthy Bites,Fast Food
+O50177,2026-01-01,C1069,R2008,Navi Mumbai,987,12.0,2.7,WALLET,Delivered,5.0,0.0,47,New,Curry Culture,Burgers
+O50075,2026-06-01,C1049,R2006,Navi Mumbai,988,19.0,2.8,UPI,Delivered,5.0,198.0,42,Returning,Biryani Bowl,Maharashtrian
+O50109,2026-04-26,C1036,R2015,Thane,989,38.0,5.4,UPI,Delivered,5.0,99.0,48,Returning,Maharaja Meals,Pizza
+O50105,2026-07-29,C1117,R2018,Thane,990,30.0,2.6,UPI,Delivered,4.0,148.0,26,Returning,Street Chaat,Biryani
+O50363,2026-03-12,C1097,R2025,Navi Mumbai,990,43.0,4.5,UPI,Delivered,5.0,148.0,24,Returning,Desi Rasoi,Biryani
+O50605,2026-02-18,C1063,R2006,Mumbai,990,48.0,4.1,CARD,Delivered,4.0,0.0,38,Returning,Biryani Bowl,Maharashtrian
+O50517,2026-08-03,C1029,R2009,Mumbai,991,34.0,1.5,UPI,Delivered,5.0,99.0,39,Returning,The Sandwich Co,North Indian
+O50062,2026-06-17,C1075,R2021,Pune,994,36.0,2.2,UPI,Cancelled,,99.0,37,Returning,Wrap & Roll,Maharashtrian
+O50255,2026-04-14,C1003,R2023,Mumbai,994,50.0,3.5,UPI,Delivered,4.0,0.0,52,Returning,Royal Biryani,Biryani
+O50104,2026-04-30,C1047,R2027,Thane,995,12.0,5.9,CASH,Delivered,1.0,199.0,35,New,Mumbai Tiffin,Maharashtrian
+O50315,2026-04-14,C1065,R2025,Mumbai,996,21.0,1.2,UPI,Delivered,4.0,149.0,32,New,Desi Rasoi,Biryani
+O50454,2026-05-31,C1064,R2014,Mumbai,997,21.0,5.4,UPI,Delivered,5.0,150.0,23,New,Healthy Bites,Fast Food
+O50507,2026-07-13,C1126,R2016,Pune,997,37.0,1.9,WALLET,Cancelled,,100.0,39,Returning,Tandoori Tales,Burgers
+O50626,2026-03-14,C1004,R2030,Mumbai,997,24.0,7.4,WALLET,Delivered,3.0,199.0,42,Returning,Food Junction,Multi-Cuisine
+O51118,2026-07-13,C1021,R2009,Mumbai,997,25.0,2.8,UPI,Delivered,5.0,50.0,38,Returning,The Sandwich Co,North Indian
+O50312,2026-05-13,C1033,R2029,Mumbai,998,36.0,0.8,UPI,Delivered,5.0,100.0,37,New,Kitchen 24,Biryani
+O50950,2026-01-22,C1002,R2025,Mumbai,998,28.0,4.6,CARD,Delivered,5.0,0.0,29,Returning,Desi Rasoi,Biryani
+O51107,2026-06-12,C1012,R2014,Thane,1000,45.0,4.6,UPI,Delivered,5.0,100.0,31,Returning,Healthy Bites,Fast Food
+O50023,2026-08-29,C1119,R2029,Mumbai,1002,12.0,2.8,UPI,Delivered,3.0,100.0,36,Returning,Kitchen 24,Biryani
+O51195,2026-02-05,C1069,R2004,Navi Mumbai,1004,42.0,6.9,CARD,Delivered,5.0,151.0,62,New,Burger Hub,North Indian
+O50365,2026-08-19,C1004,R2009,Mumbai,1005,14.0,3.4,CARD,Delivered,5.0,201.0,41,Returning,The Sandwich Co,North Indian
+O50378,2026-01-21,C1007,R2028,Mumbai,1006,39.0,0.9,CARD,Delivered,5.0,151.0,41,New,Sweet & Spice,Fast Food
+O50764,2026-07-24,C1068,R2027,Mumbai,1006,44.0,2.7,UPI,Delivered,5.0,151.0,38,Returning,Mumbai Tiffin,Maharashtrian
+O50414,2026-04-13,C1130,R2008,Mumbai,1007,43.0,7.6,CASH,Delivered,5.0,201.0,42,Returning,Curry Culture,Burgers
+O51114,2026-04-25,C1127,R2029,Mumbai,1007,21.0,5.9,UPI,Delivered,5.0,151.0,37,Returning,Kitchen 24,Biryani
+O50444,2026-06-05,C1139,R2010,Mumbai,1008,49.0,0.8,UPI,Pending,,151.0,38,New,Cafe Aroma,Pizza
+O50702,2026-05-06,C1143,R2012,Mumbai,1010,17.0,5.6,UPI,Delivered,2.0,50.0,31,Returning,Punjabi Zaika,Burgers
+O50011,2026-01-31,C1124,R2021,Pune,1011,58.0,4.4,CASH,Delivered,5.0,152.0,58,New,Wrap & Roll,Maharashtrian
+O50084,2026-03-24,C1085,R2006,Mumbai,1011,23.0,1.3,WALLET,Delivered,5.0,51.0,41,New,Biryani Bowl,Maharashtrian
+O50076,2026-07-27,C1035,R2017,Mumbai,1013,43.0,8.3,UPI,Delivered,4.0,51.0,31,Returning,Pasta Corner,Multi-Cuisine
+O50097,2026-07-13,C1070,R2025,Mumbai,1014,27.0,7.0,CARD,Delivered,1.0,152.0,43,Returning,Desi Rasoi,Biryani
+O50169,2026-04-04,C1068,R2004,Mumbai,1014,37.0,0.8,CARD,Delivered,5.0,152.0,29,Returning,Burger Hub,North Indian
+O50215,2026-04-09,C1013,R2028,Mumbai,1015,49.0,3.4,CARD,Cancelled,,51.0,37,Returning,Sweet & Spice,Fast Food
+O50248,2026-02-05,C1055,R2019,Mumbai,1016,48.0,3.7,UPI,Delivered,3.0,102.0,44,Returning,Coastal Kitchen,Biryani
+O51085,2026-06-19,C1029,R2027,Mumbai,1016,28.0,3.6,UPI,Delivered,5.0,152.0,44,Returning,Mumbai Tiffin,Maharashtrian
+O50400,2026-01-15,C1034,R2006,Pune,1021,21.0,0.8,CARD,Delivered,4.0,153.0,50,Returning,Biryani Bowl,Maharashtrian
+O51099,2026-01-26,C1002,R2004,Mumbai,1021,39.0,2.9,CASH,Pending,,153.0,39,Returning,Burger Hub,North Indian
+O50220,2026-03-17,C1027,R2002,Pune,1023,47.0,4.5,CARD,Delivered,5.0,0.0,38,New,Urban Tadka,Maharashtrian
+O50954,2026-04-18,C1086,R2009,Mumbai,1025,25.0,7.5,CASH,Delivered,5.0,0.0,62,New,The Sandwich Co,North Indian
+O50499,2026-04-07,C1032,R2001,Navi Mumbai,1026,13.0,2.9,CARD,Delivered,4.0,51.0,33,New,Spice Route,Burgers
+O51072,2026-02-01,C1082,R2005,Mumbai,1026,51.0,4.3,UPI,Delivered,2.0,205.0,25,Returning,Pizza Point,Pizza
+O50407,2026-03-08,C1141,R2013,Pune,1029,22.0,4.9,CARD,Cancelled,,103.0,61,Returning,Roll Nation,Maharashtrian
+O50844,2026-06-30,C1097,R2029,Navi Mumbai,1030,46.0,6.1,CARD,Delivered,1.0,0.0,38,Returning,Kitchen 24,Biryani
+O51053,2026-08-27,C1139,R2024,Mumbai,1030,18.0,5.0,UPI,Delivered,5.0,0.0,61,New,Green Leaf,Pizza
+O51026,2026-02-26,C1043,R2016,Mumbai,1033,46.0,2.9,UPI,Delivered,5.0,52.0,44,New,Tandoori Tales,Burgers
+O50917,2026-03-01,C1113,R2024,Mumbai,1035,30.0,5.9,UPI,Delivered,4.0,0.0,44,Returning,Green Leaf,Pizza
+O50902,2026-04-17,C1115,R2005,Thane,1036,37.0,2.9,CARD,Delivered,5.0,104.0,36,Returning,Pizza Point,Pizza
+O50669,2026-04-04,C1100,R2012,Mumbai,1037,27.0,5.0,CARD,Delivered,4.0,52.0,42,New,Punjabi Zaika,Burgers
+O50440,2026-05-10,C1148,R2021,Mumbai,1038,49.0,2.0,UPI,Delivered,4.0,0.0,38,Returning,Wrap & Roll,Maharashtrian
+O51183,2026-07-25,C1087,R2010,Mumbai,1038,19.0,4.6,CARD,Delivered,3.0,208.0,31,Returning,Cafe Aroma,Pizza
+O50504,2026-07-01,C1149,R2025,Thane,1041,54.0,7.2,UPI,Delivered,5.0,208.0,37,New,Desi Rasoi,Biryani
+O50851,2026-07-26,C1134,R2004,Navi Mumbai,1041,45.0,5.6,UPI,Delivered,5.0,52.0,33,New,Burger Hub,North Indian
+O50952,2026-06-18,C1125,R2004,Mumbai,1041,45.0,7.4,UPI,Delivered,5.0,52.0,34,New,Burger Hub,North Indian
+O50323,2026-04-01,C1141,R2004,Pune,1044,36.0,6.2,CASH,Delivered,5.0,157.0,59,Returning,Burger Hub,North Indian
+O50780,2026-03-05,C1044,R2009,Mumbai,1045,27.0,2.4,UPI,Delivered,5.0,104.0,47,Returning,The Sandwich Co,North Indian
+O50812,2026-08-29,C1107,R2014,Navi Mumbai,1045,28.0,2.3,UPI,Delivered,5.0,157.0,53,New,Healthy Bites,Fast Food
+O50990,2026-07-09,C1020,R2001,Pune,1045,30.0,3.3,CASH,Delivered,5.0,157.0,23,New,Spice Route,Burgers
+O50326,2026-03-23,C1149,R2015,Thane,1046,33.0,2.6,UPI,Delivered,5.0,105.0,39,New,Maharaja Meals,Pizza
+O50832,2026-07-11,C1109,R2027,Pune,1047,31.0,2.7,UPI,Delivered,5.0,157.0,33,New,Mumbai Tiffin,Maharashtrian
+O50598,2026-06-08,C1120,R2020,Mumbai,1048,14.0,4.5,UPI,Delivered,4.0,157.0,46,Returning,The Food Lab,Burgers
+O50035,2026-08-18,C1001,R2018,Mumbai,1049,39.0,5.4,CARD,Delivered,4.0,210.0,45,New,Street Chaat,Biryani
+O50566,2026-06-01,C1121,R2010,Mumbai,1051,33.0,6.0,UPI,Cancelled,,0.0,50,Returning,Cafe Aroma,Pizza
+O50711,2026-04-16,C1069,R2011,Navi Mumbai,1051,29.0,5.4,UPI,Delivered,4.0,0.0,27,New,South Street,Maharashtrian
+O50836,2026-01-23,C1004,R2003,Mumbai,1053,28.0,6.2,CARD,Delivered,5.0,211.0,34,Returning,Dosa House,North Indian
+O50987,2026-06-26,C1021,R2015,Mumbai,1053,57.0,4.1,UPI,Delivered,5.0,105.0,43,Returning,Maharaja Meals,Pizza
+O50918,2026-06-13,C1025,R2022,Mumbai,1054,52.0,1.9,CASH,Delivered,4.0,0.0,51,Returning,Noodle Nation,Pizza
+O50498,2026-07-12,C1122,R2025,Mumbai,1056,39.0,4.5,UPI,Delivered,5.0,211.0,57,Returning,Desi Rasoi,Biryani
+O50838,2026-08-06,C1059,R2001,Mumbai,1057,42.0,3.4,UPI,Delivered,4.0,0.0,49,New,Spice Route,Burgers
+O50136,2026-08-27,C1074,R2022,Navi Mumbai,1058,29.0,3.3,UPI,Delivered,4.0,212.0,48,Returning,Noodle Nation,Pizza
+O50369,2026-03-09,C1101,R2019,Navi Mumbai,1061,32.0,3.7,CARD,Delivered,4.0,53.0,40,New,Coastal Kitchen,Biryani
+O50791,2026-03-21,C1074,R2004,Navi Mumbai,1061,38.0,6.1,WALLET,Delivered,4.0,159.0,32,Returning,Burger Hub,North Indian
+O50817,2026-02-22,C1124,R2015,Pune,1064,49.0,6.1,CARD,Cancelled,,53.0,44,New,Maharaja Meals,Pizza
+O50893,2026-02-17,C1057,R2015,Navi Mumbai,1064,21.0,3.7,UPI,Delivered,4.0,0.0,35,New,Maharaja Meals,Pizza
+O50433,2026-04-13,C1077,R2003,Pune,1066,41.0,0.8,UPI,Delivered,4.0,213.0,43,Returning,Dosa House,North Indian
+O51078,2026-08-28,C1084,R2005,Mumbai,1067,44.0,8.1,UPI,Delivered,5.0,53.0,27,New,Pizza Point,Pizza
+O51081,2026-07-26,C1122,R2014,Mumbai,1070,18.0,4.2,UPI,Delivered,4.0,107.0,45,Returning,Healthy Bites,Fast Food
+O50276,2026-03-08,C1036,R2004,Thane,1071,39.0,5.1,UPI,Delivered,4.0,107.0,33,Returning,Burger Hub,North Indian
+O50488,2026-04-26,C1146,R2010,Navi Mumbai,1071,22.0,7.4,CARD,Delivered,3.0,161.0,48,New,Cafe Aroma,Pizza
+O50553,2026-05-29,C1149,R2015,Thane,1071,35.0,8.0,CASH,Delivered,4.0,214.0,37,New,Maharaja Meals,Pizza
+O50448,2026-01-12,C1051,R2006,Thane,1075,37.0,6.2,CARD,Delivered,4.0,108.0,73,Returning,Biryani Bowl,Maharashtrian
+O50814,2026-04-05,C1129,R2023,Mumbai,1077,13.0,4.2,WALLET,Delivered,4.0,162.0,48,New,Royal Biryani,Biryani
+O50151,2026-04-09,C1123,R2003,Mumbai,1078,28.0,3.8,UPI,Delivered,5.0,108.0,26,New,Dosa House,North Indian
+O50662,2026-07-19,C1090,R2023,Mumbai,1078,41.0,7.8,WALLET,Delivered,5.0,0.0,37,Returning,Royal Biryani,Biryani
+O50667,2026-05-22,C1024,R2006,Pune,1078,66.0,8.1,CASH,Delivered,5.0,162.0,47,New,Biryani Bowl,Maharashtrian
+O51141,2026-01-16,C1007,R2012,Mumbai,1080,51.0,3.3,UPI,Delivered,4.0,0.0,22,New,Punjabi Zaika,Burgers
+O51011,2026-04-28,C1136,R2004,Mumbai,1084,28.0,0.8,UPI,Delivered,5.0,217.0,33,New,Burger Hub,North Indian
+O50562,2026-06-06,C1058,R2010,Thane,1085,39.0,7.8,CARD,Delivered,3.0,54.0,53,New,Cafe Aroma,Pizza
+O50002,2026-03-11,C1029,R2023,Mumbai,1089,45.0,6.9,CARD,Delivered,2.0,218.0,32,Returning,Royal Biryani,Biryani
+O50594,2026-05-29,C1003,R2017,Mumbai,1090,51.0,4.1,UPI,Delivered,5.0,218.0,61,Returning,Pasta Corner,Multi-Cuisine
+O50452,2026-05-11,C1096,R2017,Mumbai,1091,52.0,6.3,UPI,Delivered,4.0,164.0,52,Returning,Pasta Corner,Multi-Cuisine
+O50637,2026-02-08,C1144,R2011,Mumbai,1095,36.0,1.2,CASH,Delivered,4.0,219.0,36,New,South Street,Maharashtrian
+O50700,2026-07-14,C1143,R2029,Mumbai,1097,32.0,1.0,CARD,Delivered,5.0,110.0,47,Returning,Kitchen 24,Biryani
+O50577,2026-06-25,C1132,R2028,Thane,1098,17.0,5.4,CASH,Delivered,5.0,220.0,39,New,Sweet & Spice,Fast Food
+O50546,2026-04-12,C1003,R2009,Mumbai,1100,12.0,4.6,UPI,Delivered,5.0,165.0,56,Returning,The Sandwich Co,North Indian
+O50072,2026-06-10,C1147,R2014,Pune,1101,46.0,4.0,UPI,Delivered,5.0,110.0,44,Returning,Healthy Bites,Fast Food
+O50591,2026-05-07,C1071,R2014,Mumbai,1101,27.0,3.0,WALLET,Delivered,5.0,110.0,42,Returning,Healthy Bites,Fast Food
+O50668,2026-01-29,C1057,R2004,Navi Mumbai,1103,26.0,5.8,UPI,Delivered,4.0,221.0,47,New,Burger Hub,North Indian
+O50080,2026-06-03,C1110,R2016,Thane,1105,66.0,9.8,CARD,Delivered,5.0,166.0,41,New,Tandoori Tales,Burgers
+O50337,2026-02-12,C1078,R2017,Mumbai,1106,47.0,3.3,CASH,Delivered,5.0,55.0,41,New,Pasta Corner,Multi-Cuisine
+O50776,2026-06-06,C1026,R2010,Mumbai,1107,37.0,3.9,CARD,Delivered,4.0,0.0,27,Returning,Cafe Aroma,Pizza
+O50719,2026-03-24,C1128,R2008,Thane,1112,15.0,3.3,CASH,Delivered,1.0,167.0,52,Returning,Curry Culture,Burgers
+O51126,2026-01-15,C1108,R2002,Navi Mumbai,1113,47.0,4.6,UPI,Delivered,5.0,0.0,22,Returning,Urban Tadka,Maharashtrian
+O50429,2026-02-11,C1069,R2004,Navi Mumbai,1114,23.0,5.8,CASH,Delivered,5.0,223.0,32,New,Burger Hub,North Indian
+O50947,2026-02-08,C1041,R2006,Navi Mumbai,1114,31.0,1.6,CARD,Pending,,56.0,47,New,Biryani Bowl,Maharashtrian
+O51075,2026-08-17,C1127,R2017,Mumbai,1116,32.0,0.8,WALLET,Delivered,3.0,223.0,38,Returning,Pasta Corner,Multi-Cuisine
+O50641,2026-05-13,C1050,R2028,Pune,1117,31.0,4.8,UPI,Delivered,5.0,0.0,46,New,Sweet & Spice,Fast Food
+O50558,2026-01-20,C1013,R2027,Mumbai,1118,25.0,6.1,UPI,Delivered,4.0,224.0,54,Returning,Mumbai Tiffin,Maharashtrian
+O50563,2026-08-30,C1054,R2025,Thane,1118,18.0,2.3,UPI,Delivered,4.0,168.0,63,Returning,Desi Rasoi,Biryani
+O50650,2026-02-14,C1147,R2024,Pune,1118,15.0,4.7,CARD,Pending,,168.0,32,Returning,Green Leaf,Pizza
+O50795,2026-02-05,C1072,R2019,Mumbai,1120,26.0,5.3,UPI,Delivered,5.0,224.0,38,New,Coastal Kitchen,Biryani
+O50624,2026-02-26,C1045,R2030,Pune,1121,41.0,1.8,UPI,Delivered,1.0,0.0,28,New,Food Junction,Multi-Cuisine
+O50934,2026-07-19,C1019,R2011,Thane,1122,20.0,7.9,CARD,Delivered,4.0,56.0,50,Returning,South Street,Maharashtrian
+O50094,2026-08-23,C1015,R2015,Mumbai,1123,47.0,4.6,UPI,Delivered,5.0,225.0,65,New,Maharaja Meals,Pizza
+O50616,2026-04-25,C1113,R2030,Mumbai,1123,18.0,6.0,UPI,Delivered,2.0,168.0,51,Returning,Food Junction,Multi-Cuisine
+O51094,2026-03-25,C1039,R2027,Navi Mumbai,1124,44.0,6.8,CARD,Delivered,4.0,56.0,48,Returning,Mumbai Tiffin,Maharashtrian
+O51160,2026-07-24,C1113,R2027,Mumbai,1124,36.0,5.7,UPI,Delivered,5.0,0.0,59,Returning,Mumbai Tiffin,Maharashtrian
+O50085,2026-05-17,C1026,R2023,Mumbai,1126,12.0,5.9,CASH,Delivered,5.0,113.0,39,Returning,Royal Biryani,Biryani
+O50188,2026-04-15,C1077,R2002,Pune,1128,45.0,3.9,UPI,Delivered,5.0,0.0,54,Returning,Urban Tadka,Maharashtrian
+O50473,2026-06-08,C1149,R2006,Thane,1129,38.0,3.1,CARD,Delivered,5.0,169.0,25,New,Biryani Bowl,Maharashtrian
+O50862,2026-04-28,C1041,R2005,Navi Mumbai,1129,57.0,2.5,UPI,Delivered,5.0,56.0,47,New,Pizza Point,Pizza
+O51144,2026-05-04,C1047,R2003,Thane,1129,38.0,4.7,CASH,Delivered,5.0,169.0,46,New,Dosa House,North Indian
+O50015,2026-01-16,C1129,R2012,Mumbai,1131,17.0,2.7,UPI,Delivered,5.0,226.0,47,New,Punjabi Zaika,Burgers
+O50213,2026-06-11,C1123,R2002,Mumbai,1132,18.0,5.0,CARD,Delivered,5.0,170.0,34,New,Urban Tadka,Maharashtrian
+O50142,2026-05-18,C1036,R2010,Thane,1133,30.0,4.8,CARD,Cancelled,,113.0,50,Returning,Cafe Aroma,Pizza
+O50999,2026-02-07,C1086,R2019,Mumbai,1133,56.0,4.0,UPI,Delivered,5.0,170.0,26,New,Coastal Kitchen,Biryani
+O50003,2026-05-16,C1039,R2019,Navi Mumbai,1136,13.0,4.1,CARD,Delivered,5.0,114.0,49,Returning,Coastal Kitchen,Biryani
+O50144,2026-06-21,C1118,R2030,Pune,1139,,4.7,UPI,Delivered,4.0,228.0,51,New,Food Junction,Multi-Cuisine
+O50576,2026-05-08,C1125,R2015,Mumbai,1142,45.0,4.6,CARD,Delivered,5.0,228.0,33,New,Maharaja Meals,Pizza
+O50907,2026-08-05,C1046,R2014,Mumbai,1144,30.0,1.6,UPI,Delivered,5.0,172.0,57,Returning,Healthy Bites,Fast Food
+O50046,2026-04-09,C1089,R2028,Mumbai,1146,46.0,8.5,UPI,Delivered,5.0,229.0,37,Returning,Sweet & Spice,Fast Food
+O50297,2026-07-23,C1067,R2029,Thane,1146,41.0,6.2,UPI,Delivered,5.0,0.0,47,New,Kitchen 24,Biryani
+O51180,2026-02-11,C1124,R2006,Pune,1147,31.0,4.9,CARD,Delivered,5.0,0.0,33,New,Biryani Bowl,Maharashtrian
+O51175,2026-02-22,C1143,R2030,Mumbai,1149,40.0,3.1,CASH,Delivered,4.0,172.0,44,Returning,Food Junction,Multi-Cuisine
+O50800,2026-08-02,C1104,R2019,Thane,1151,29.0,1.8,CARD,Delivered,4.0,115.0,46,Returning,Coastal Kitchen,Biryani
+O50953,2026-07-01,C1110,R2017,Thane,1151,26.0,7.0,UPI,Delivered,4.0,58.0,37,New,Pasta Corner,Multi-Cuisine
+O50509,2026-02-09,C1046,R2011,Mumbai,1152,33.0,0.8,CARD,Delivered,5.0,115.0,52,Returning,South Street,Maharashtrian
+O50906,2026-02-12,C1120,R2019,Mumbai,1154,25.0,4.6,WALLET,Delivered,5.0,0.0,43,Returning,Coastal Kitchen,Biryani
+O51129,2026-08-27,C1079,R2005,Thane,1154,46.0,1.2,CARD,Delivered,5.0,0.0,57,New,Pizza Point,Pizza
+O50465,2026-08-21,C1126,R2024,Pune,1155,33.0,5.5,UPI,Delivered,2.0,173.0,44,Returning,Green Leaf,Pizza
+O50941,2026-01-03,C1120,R2020,Mumbai,1157,48.0,8.1,CASH,Delivered,5.0,116.0,66,Returning,The Food Lab,Burgers
+O51165,2026-05-29,C1067,R2027,Thane,1157,39.0,1.8,CARD,Delivered,5.0,174.0,26,New,Mumbai Tiffin,Maharashtrian
+O50147,2026-06-09,C1129,R2012,Mumbai,1158,53.0,4.6,WALLET,Delivered,5.0,0.0,69,New,Punjabi Zaika,Burgers
+O50735,2026-05-05,C1098,R2024,Navi Mumbai,1163,12.0,8.3,CARD,Delivered,5.0,174.0,48,Returning,Green Leaf,Pizza
+O50835,2026-07-20,C1013,R2015,Mumbai,1164,30.0,5.5,CASH,Delivered,4.0,116.0,31,Returning,Maharaja Meals,Pizza
+O50167,2026-06-25,C1091,R2003,Thane,1165,45.0,1.3,CARD,Delivered,3.0,116.0,44,New,Dosa House,North Indian
+O50613,2026-06-13,C1100,R2005,Mumbai,1165,40.0,3.8,UPI,Cancelled,,233.0,62,New,Pizza Point,Pizza
+O50164,2026-06-21,C1125,R2007,Mumbai,1166,36.0,2.8,UPI,Delivered,4.0,0.0,45,New,Wok Express,Chinese
+O50253,2026-08-16,C1140,R2022,Pune,1166,16.0,0.8,UPI,Delivered,1.0,233.0,48,Returning,Noodle Nation,Pizza
+O50379,2026-02-09,C1092,R2009,Thane,1166,52.0,4.2,UPI,Delivered,5.0,175.0,32,Returning,The Sandwich Co,North Indian
+O50966,2026-06-07,C1069,R2007,Navi Mumbai,1166,50.0,0.8,CARD,Delivered,4.0,233.0,52,New,Wok Express,Chinese
+O50193,2026-06-29,C1085,R2006,Mumbai,1167,32.0,1.3,UPI,Delivered,4.0,175.0,37,New,Biryani Bowl,Maharashtrian
+O50816,2026-02-11,C1101,R2020,Navi Mumbai,1168,55.0,6.1,CARD,Delivered,4.0,117.0,58,New,The Food Lab,Burgers
+O50824,2026-04-05,C1137,R2016,Navi Mumbai,1168,31.0,4.7,CARD,Delivered,5.0,58.0,46,Returning,Tandoori Tales,Burgers
+O50913,2026-01-23,C1147,R2022,Pune,1172,56.0,5.7,UPI,Delivered,3.0,234.0,46,Returning,Noodle Nation,Pizza
+O51117,2026-04-23,C1028,R2010,Mumbai,1176,13.0,7.4,CARD,Cancelled,,235.0,43,Returning,Cafe Aroma,Pizza
+O51092,2026-01-23,C1118,R2022,Pune,1177,23.0,6.8,CASH,Delivered,5.0,177.0,44,New,Noodle Nation,Pizza
+O50967,2026-01-29,C1048,R2029,Mumbai,1178,22.0,3.3,UPI,Delivered,4.0,118.0,50,Returning,Kitchen 24,Biryani
+O50274,2026-08-16,C1038,R2022,Mumbai,1179,36.0,9.3,UPI,Delivered,3.0,177.0,52,New,Noodle Nation,Pizza
+O50316,2026-03-07,C1110,R2001,Thane,1179,46.0,3.0,UPI,Delivered,2.0,59.0,50,New,Spice Route,Burgers
+O50973,2026-02-27,C1065,R2009,Mumbai,1179,30.0,2.5,UPI,Delivered,4.0,59.0,59,New,The Sandwich Co,North Indian
+O50489,2026-08-28,C1059,R2027,Mumbai,1180,43.0,6.7,CARD,Cancelled,,0.0,46,New,Mumbai Tiffin,Maharashtrian
+O50830,2026-01-05,C1129,R2014,Mumbai,1181,36.0,4.4,UPI,Delivered,4.0,236.0,37,New,Healthy Bites,Fast Food
+O50848,2026-06-04,C1133,R2024,Mumbai,1182,29.0,3.6,UPI,Delivered,4.0,236.0,60,New,Green Leaf,Pizza
+O50978,2026-01-31,C1076,R2006,Pune,1184,45.0,3.0,UPI,Delivered,5.0,0.0,47,Returning,Biryani Bowl,Maharashtrian
+O50449,2026-08-13,C1005,R2024,Pune,1185,24.0,8.7,CASH,Delivered,5.0,59.0,52,New,Green Leaf,Pizza
+O50257,2026-03-06,C1030,R2030,Mumbai,1187,51.0,4.4,WALLET,Delivered,4.0,59.0,37,New,Food Junction,Multi-Cuisine
+O50332,2026-02-05,C1128,R2016,Thane,1190,44.0,6.5,UPI,Delivered,5.0,178.0,37,Returning,Tandoori Tales,Burgers
+O50244,2026-05-11,C1047,R2030,Thane,1192,28.0,3.0,UPI,Cancelled,,60.0,36,New,Food Junction,Multi-Cuisine
+O50458,2026-03-28,C1112,R2003,Pune,1192,27.0,4.1,UPI,Delivered,5.0,179.0,33,New,Dosa House,North Indian
+O50720,2026-06-21,C1140,R2016,Pune,1192,41.0,6.5,UPI,Delivered,5.0,0.0,64,Returning,Tandoori Tales,Burgers
+O50792,2026-04-11,C1008,R2005,Thane,1195,26.0,1.7,CARD,Delivered,3.0,60.0,46,Returning,Pizza Point,Pizza
+O50891,2026-04-27,C1143,R2019,Mumbai,1195,33.0,0.8,WALLET,Delivered,5.0,120.0,50,Returning,Coastal Kitchen,Biryani
+O51043,2026-04-19,C1017,R2023,Thane,1195,57.0,6.0,UPI,Delivered,4.0,0.0,37,New,Royal Biryani,Biryani
+O50828,2026-02-28,C1119,R2014,Mumbai,1197,27.0,3.5,CASH,Delivered,2.0,60.0,45,Returning,Healthy Bites,Fast Food
+O50580,2026-01-04,C1024,R2001,Pune,1198,15.0,9.6,CARD,Delivered,5.0,60.0,33,New,Spice Route,Burgers
+O50175,2026-04-17,C1146,R2013,Navi Mumbai,1200,37.0,4.9,CARD,Delivered,3.0,0.0,39,New,Roll Nation,Maharashtrian
+O50775,2026-05-06,C1028,R2023,Mumbai,1201,38.0,4.6,WALLET,Pending,,180.0,47,Returning,Royal Biryani,Biryani
+O50879,2026-03-01,C1016,R2006,Mumbai,1201,18.0,8.0,CARD,Delivered,2.0,240.0,55,New,Biryani Bowl,Maharashtrian
+O51104,2026-02-18,C1040,R2007,Thane,1202,43.0,2.6,WALLET,Delivered,4.0,60.0,45,Returning,Wok Express,Chinese
+O50783,2026-07-13,C1006,R2001,Mumbai,1203,42.0,4.2,UPI,Cancelled,,241.0,48,New,Spice Route,Burgers
+O50287,2026-08-19,C1143,R2024,Mumbai,1205,38.0,7.4,WALLET,Delivered,4.0,0.0,40,Returning,Green Leaf,Pizza
+O51095,2026-04-26,C1028,R2002,Mumbai,1206,39.0,5.2,UPI,Delivered,5.0,241.0,39,Returning,Urban Tadka,Maharashtrian
+O50526,2026-07-25,C1022,R2022,Mumbai,1207,36.0,7.2,CARD,Delivered,5.0,60.0,41,New,Noodle Nation,Pizza
+O50127,2026-01-13,C1002,R2027,Mumbai,1209,31.0,2.8,UPI,Delivered,4.0,181.0,42,Returning,Mumbai Tiffin,Maharashtrian
+O50557,2026-06-07,C1112,R2017,Pune,1209,36.0,5.8,CASH,Delivered,5.0,181.0,46,New,Pasta Corner,Multi-Cuisine
+O50840,2026-07-21,C1027,R2015,Pune,1209,33.0,6.2,UPI,Delivered,5.0,181.0,57,New,Maharaja Meals,Pizza
+O50038,2026-08-23,C1142,R2025,Thane,1211,12.0,7.4,UPI,Delivered,4.0,182.0,38,New,Desi Rasoi,Biryani
+O50132,2026-06-23,C1094,R2029,Pune,1212,39.0,3.2,UPI,Pending,,0.0,30,Returning,Kitchen 24,Biryani
+O50181,2026-01-16,C1149,R2001,Thane,1212,36.0,5.5,UPI,Pending,,121.0,48,New,Spice Route,Burgers
+O50235,2026-08-09,C1098,R2027,Navi Mumbai,1212,35.0,2.4,CARD,Delivered,5.0,242.0,39,Returning,Mumbai Tiffin,Maharashtrian
+O50565,2026-06-12,C1014,R2025,Mumbai,1214,48.0,6.1,CARD,Delivered,5.0,182.0,38,New,Desi Rasoi,Biryani
+O50410,2026-07-24,C1017,R2013,Thane,1215,29.0,5.9,UPI,Cancelled,,182.0,44,New,Roll Nation,Maharashtrian
+O50078,2026-06-11,C1011,R2019,Mumbai,1218,27.0,6.8,CARD,Delivered,4.0,244.0,27,New,Coastal Kitchen,Biryani
+O50331,2026-08-12,C1032,R2006,Navi Mumbai,1218,39.0,0.8,CARD,Delivered,5.0,0.0,48,New,Biryani Bowl,Maharashtrian
+O51084,2026-04-04,C1002,R2024,Mumbai,1219,23.0,5.8,UPI,Delivered,5.0,0.0,27,Returning,Green Leaf,Pizza
+O50007,2026-07-13,C1126,R2013,Pune,1222,60.0,4.7,UPI,Delivered,5.0,61.0,45,Returning,Roll Nation,Maharashtrian
+O50441,2026-08-25,C1021,R2012,Mumbai,1224,42.0,1.0,CARD,Delivered,5.0,245.0,53,Returning,Punjabi Zaika,Burgers
+O50727,2026-05-25,C1061,R2003,Mumbai,1225,31.0,2.4,CARD,Delivered,4.0,245.0,39,New,Dosa House,North Indian
+O50866,2026-07-22,C1075,R2009,Pune,1225,25.0,0.8,CARD,Delivered,4.0,61.0,33,Returning,The Sandwich Co,North Indian
+O50722,2026-02-19,C1127,R2022,Mumbai,1228,53.0,8.9,CARD,Delivered,5.0,184.0,38,Returning,Noodle Nation,Pizza
+O50725,2026-02-27,C1033,R2025,Mumbai,1229,31.0,6.4,UPI,Pending,,61.0,35,New,Desi Rasoi,Biryani
+O50905,2026-08-06,C1098,R2027,Navi Mumbai,1231,39.0,2.3,CASH,Pending,,246.0,37,Returning,Mumbai Tiffin,Maharashtrian
+O50300,2026-08-03,C1014,R2022,Mumbai,1232,40.0,5.2,CASH,Delivered,5.0,123.0,34,New,Noodle Nation,Pizza
+O51004,2026-03-03,C1087,R2014,Mumbai,1234,55.0,3.6,UPI,Delivered,4.0,247.0,36,Returning,Healthy Bites,Fast Food
+O50043,2026-07-09,C1090,R2007,Mumbai,1235,24.0,1.8,CARD,Delivered,3.0,0.0,50,Returning,Wok Express,Chinese
+O51109,2026-02-22,C1055,R2019,Mumbai,1235,45.0,7.0,UPI,Delivered,5.0,247.0,39,Returning,Coastal Kitchen,Biryani
+O50582,2026-01-02,C1054,R2015,Thane,1237,48.0,5.7,UPI,Delivered,3.0,186.0,51,Returning,Maharaja Meals,Pizza
+O50606,2026-04-14,C1110,R2027,Thane,1237,12.0,10.0,CARD,Delivered,5.0,124.0,48,New,Mumbai Tiffin,Maharashtrian
+O50837,2026-01-14,C1102,R2005,Pune,1237,41.0,2.7,CARD,Delivered,5.0,247.0,35,Returning,Pizza Point,Pizza
+O50317,2026-02-26,C1080,R2011,Mumbai,1241,19.0,5.6,CARD,Delivered,5.0,186.0,36,New,South Street,Maharashtrian
+O50951,2026-06-22,C1105,R2019,Pune,1241,42.0,1.8,WALLET,Delivered,5.0,124.0,52,Returning,Coastal Kitchen,Biryani
+O50714,2026-03-24,C1049,R2010,Navi Mumbai,1244,50.0,5.8,CASH,Delivered,5.0,187.0,39,Returning,Cafe Aroma,Pizza
+O50940,2026-05-11,C1064,R2016,Mumbai,1244,30.0,3.4,CARD,Delivered,4.0,187.0,38,New,Tandoori Tales,Burgers
+O50053,2026-02-20,C1102,R2027,Pune,1247,35.0,2.3,CARD,Delivered,5.0,62.0,46,Returning,Mumbai Tiffin,Maharashtrian
+O50785,2026-08-26,C1089,R2022,Mumbai,1247,43.0,1.6,CARD,Delivered,5.0,62.0,35,Returning,Noodle Nation,Pizza
+O50803,2026-08-03,C1012,R2028,Thane,1249,42.0,0.8,UPI,Delivered,4.0,250.0,53,Returning,Sweet & Spice,Fast Food
+O51064,2026-08-17,C1012,R2008,Thane,1250,33.0,5.3,UPI,Delivered,5.0,0.0,36,Returning,Curry Culture,Burgers
+O50101,2026-01-07,C1021,R2019,Mumbai,1252,32.0,5.4,UPI,Pending,,250.0,31,Returning,Coastal Kitchen,Biryani
+O50133,2026-08-05,C1007,R2023,Mumbai,1255,40.0,7.7,UPI,Delivered,5.0,126.0,31,New,Royal Biryani,Biryani
+O50511,2026-07-23,C1135,R2004,Mumbai,1256,45.0,4.6,UPI,Delivered,5.0,0.0,47,Returning,Burger Hub,North Indian
+O51171,2026-01-27,C1050,R2020,Pune,1256,18.0,4.1,CARD,Delivered,5.0,0.0,45,New,The Food Lab,Burgers
+O50847,2026-04-20,C1126,R2029,Pune,1259,34.0,1.2,UPI,Delivered,5.0,189.0,39,Returning,Kitchen 24,Biryani
+O50602,2026-07-02,C1060,R2022,Mumbai,1260,18.0,2.4,CASH,Delivered,5.0,0.0,38,New,Noodle Nation,Pizza
+O50231,2026-01-11,C1130,R2014,Mumbai,1262,19.0,4.0,CARD,Delivered,5.0,252.0,28,Returning,Healthy Bites,Fast Food
+O51145,2026-01-02,C1148,R2010,Mumbai,1265,57.0,6.5,CASH,Cancelled,,190.0,35,Returning,Cafe Aroma,Pizza
+O51086,2026-07-30,C1105,R2001,Pune,1266,37.0,4.6,UPI,Delivered,5.0,63.0,45,Returning,Spice Route,Burgers
+O50399,2026-04-08,C1026,R2009,Mumbai,1269,15.0,4.7,UPI,Delivered,3.0,254.0,39,Returning,The Sandwich Co,North Indian
+O50461,2026-05-11,C1104,R2017,Thane,1269,20.0,2.0,UPI,Cancelled,,254.0,29,Returning,Pasta Corner,Multi-Cuisine
+O50202,2026-06-12,C1068,R2002,Mumbai,1275,29.0,3.4,UPI,Delivered,3.0,0.0,41,Returning,Urban Tadka,Maharashtrian
+O50040,2026-05-26,C1048,R2026,Mumbai,1277,59.0,6.0,UPI,Delivered,4.0,64.0,40,Returning,Grill House,Fast Food
+O50398,2026-02-23,C1117,R2009,Thane,1278,22.0,3.7,UPI,Delivered,2.0,64.0,49,Returning,The Sandwich Co,North Indian
+O50121,2026-03-17,C1027,R2017,Pune,1280,33.0,4.7,UPI,Delivered,5.0,64.0,56,New,Pasta Corner,Multi-Cuisine
+O50894,2026-04-04,C1117,R2009,Thane,1280,41.0,4.9,CARD,Delivered,5.0,192.0,45,Returning,The Sandwich Co,North Indian
+O50413,2026-04-23,C1129,R2024,Mumbai,1281,51.0,6.2,CARD,Delivered,5.0,0.0,32,New,Green Leaf,Pizza
+O50870,2026-05-02,C1017,R2028,Thane,1281,31.0,4.0,CASH,Delivered,5.0,256.0,41,New,Sweet & Spice,Fast Food
+O50246,2026-03-23,C1106,R2013,Navi Mumbai,1282,25.0,3.6,UPI,Delivered,5.0,64.0,53,New,Roll Nation,Maharashtrian
+O50263,2026-01-01,C1005,R2020,Pune,1282,22.0,4.0,CASH,Delivered,5.0,192.0,37,New,The Food Lab,Burgers
+O50815,2026-07-17,C1008,R2010,Thane,1283,37.0,0.8,WALLET,Delivered,4.0,64.0,32,Returning,Cafe Aroma,Pizza
+O50380,2026-03-15,C1014,R2003,Mumbai,1284,28.0,9.1,UPI,Delivered,5.0,128.0,32,New,Dosa House,North Indian
+O50549,2026-08-27,C1064,R2024,Mumbai,1285,35.0,3.2,WALLET,Cancelled,,193.0,41,New,Green Leaf,Pizza
+O51071,2026-08-19,C1084,R2011,Mumbai,1285,26.0,5.1,CARD,Delivered,5.0,0.0,47,New,South Street,Maharashtrian
+O50272,2026-06-04,C1032,R2024,Navi Mumbai,1287,23.0,4.8,UPI,Delivered,4.0,257.0,59,New,Green Leaf,Pizza
+O50459,2026-01-07,C1081,R2015,Pune,1287,45.0,9.7,CARD,Delivered,3.0,64.0,46,Returning,Maharaja Meals,Pizza
+O50712,2026-05-19,C1131,R2021,Pune,1290,30.0,3.5,WALLET,Delivered,4.0,129.0,42,New,Wrap & Roll,Maharashtrian
+O51193,2026-03-28,C1022,R2002,Mumbai,1290,30.0,5.3,WALLET,Delivered,5.0,258.0,33,New,Urban Tadka,Maharashtrian
+O51010,2026-04-23,C1027,R2023,Pune,1291,25.0,4.5,UPI,Delivered,5.0,194.0,41,New,Royal Biryani,Biryani
+O50260,2026-07-12,C1115,R2004,Thane,1292,41.0,4.7,UPI,Delivered,5.0,65.0,50,Returning,Burger Hub,North Indian
+O50279,2026-02-03,C1105,R2023,Pune,1292,37.0,8.1,WALLET,Delivered,5.0,129.0,46,Returning,Royal Biryani,Biryani
+O50457,2026-03-08,C1111,R2025,Thane,1292,34.0,5.7,UPI,Delivered,4.0,194.0,32,New,Desi Rasoi,Biryani
+O50676,2026-06-13,C1084,R2011,Mumbai,1292,37.0,5.8,CASH,Delivered,4.0,65.0,48,New,South Street,Maharashtrian
+O51137,2026-07-03,C1118,R2009,Pune,1292,13.0,1.6,UPI,Delivered,4.0,65.0,49,New,The Sandwich Co,North Indian
+O50156,2026-08-16,C1021,R2015,Mumbai,1293,42.0,6.7,CASH,Delivered,5.0,259.0,23,Returning,Maharaja Meals,Pizza
+O50678,2026-01-19,C1108,R2021,Navi Mumbai,1293,15.0,3.7,CARD,Delivered,5.0,129.0,59,Returning,Wrap & Roll,Maharashtrian
+O50889,2026-07-27,C1047,R2012,Thane,1298,37.0,10.2,UPI,Delivered,5.0,130.0,20,New,Punjabi Zaika,Burgers
+O50353,2026-06-10,C1056,R2011,Mumbai,1299,12.0,4.8,CARD,Delivered,5.0,0.0,25,Returning,South Street,Maharashtrian
+O50143,2026-04-02,C1084,R2010,Mumbai,1300,22.0,6.5,CARD,Delivered,5.0,65.0,57,New,Cafe Aroma,Pizza
+O50853,2026-08-03,C1121,R2002,Mumbai,1301,50.0,6.4,UPI,Delivered,5.0,65.0,52,Returning,Urban Tadka,Maharashtrian
+O50767,2026-08-28,C1143,R2001,Mumbai,1303,25.0,3.3,CARD,Delivered,5.0,130.0,32,Returning,Spice Route,Burgers
+O50888,2026-04-13,C1004,R2028,Mumbai,1306,12.0,4.0,CASH,Cancelled,,0.0,57,Returning,Sweet & Spice,Fast Food
+O50911,2026-02-02,C1072,R2027,Mumbai,1308,55.0,5.9,CARD,Delivered,4.0,196.0,78,New,Mumbai Tiffin,Maharashtrian
+O51061,2026-04-03,C1076,R2018,Pune,1310,37.0,5.9,WALLET,Delivered,5.0,131.0,46,Returning,Street Chaat,Biryani
+O50738,2026-07-04,C1085,R2002,Mumbai,1312,44.0,4.1,CARD,Delivered,5.0,197.0,25,New,Urban Tadka,Maharashtrian
+O51136,2026-03-17,C1057,R2020,Navi Mumbai,1313,21.0,4.3,CARD,Delivered,3.0,66.0,42,New,The Food Lab,Burgers
+O50495,2026-06-17,C1113,R2006,Mumbai,1315,38.0,5.7,UPI,Delivered,5.0,66.0,53,Returning,Biryani Bowl,Maharashtrian
+O50585,2026-07-05,C1038,R2024,Mumbai,1315,42.0,1.1,UPI,Delivered,4.0,132.0,41,New,Green Leaf,Pizza
+O51031,2026-06-29,C1039,R2030,Navi Mumbai,1322,57.0,0.8,CASH,Delivered,4.0,198.0,60,Returning,Food Junction,Multi-Cuisine
+O50082,2026-07-13,C1009,R2012,Navi Mumbai,1324,23.0,0.8,UPI,Delivered,5.0,0.0,42,Returning,Punjabi Zaika,Burgers
+O50285,2026-04-12,C1006,R2002,Mumbai,1326,50.0,4.9,UPI,Delivered,3.0,66.0,33,New,Urban Tadka,Maharashtrian
+O50120,2026-01-30,C1052,R2017,Mumbai,1327,38.0,2.6,UPI,Delivered,5.0,133.0,54,Returning,Pasta Corner,Multi-Cuisine
+O51124,2026-05-08,C1122,R2010,Mumbai,1327,31.0,5.1,CARD,Delivered,3.0,0.0,42,Returning,Cafe Aroma,Pizza
+O50514,2026-06-15,C1089,R2004,Mumbai,1328,41.0,3.8,UPI,Delivered,5.0,66.0,52,Returning,Burger Hub,North Indian
+O50359,2026-07-11,C1115,R2011,Thane,1330,45.0,3.9,UPI,Delivered,4.0,200.0,33,Returning,South Street,Maharashtrian
+O50683,2026-02-25,C1120,R2008,Mumbai,1330,33.0,4.0,CARD,Delivered,4.0,266.0,52,Returning,Curry Culture,Burgers
+O50376,2026-04-30,C1116,R2016,Pune,1331,44.0,2.1,WALLET,Delivered,5.0,266.0,41,Returning,Tandoori Tales,Burgers
+O50590,2026-01-29,C1119,R2009,Mumbai,1333,44.0,3.7,UPI,Delivered,5.0,67.0,33,Returning,The Sandwich Co,North Indian
+O50293,2026-05-21,C1042,R2015,Mumbai,1334,35.0,0.8,UPI,Delivered,5.0,133.0,49,Returning,Maharaja Meals,Pizza
+O50041,2026-03-14,C1069,R2019,Navi Mumbai,1336,31.0,3.8,UPI,Delivered,4.0,200.0,57,New,Coastal Kitchen,Biryani
+O50389,2026-05-30,C1058,R2007,Thane,1336,44.0,6.0,CARD,Delivered,5.0,134.0,55,New,Wok Express,Chinese
+O50227,2026-04-21,C1058,R2007,Thane,1338,22.0,5.8,WALLET,Delivered,5.0,268.0,46,New,Wok Express,Chinese
+O51002,2026-07-16,C1001,R2003,Mumbai,1344,21.0,5.5,UPI,Delivered,5.0,269.0,57,New,Dosa House,North Indian
+O50786,2026-01-18,C1123,R2002,Mumbai,1347,41.0,0.8,CARD,Delivered,1.0,0.0,50,New,Urban Tadka,Maharashtrian
+O50024,2026-03-06,C1114,R2003,Thane,1348,30.0,5.1,UPI,Delivered,5.0,67.0,33,Returning,Dosa House,North Indian
+O50314,2026-01-11,C1014,R2011,Mumbai,1354,38.0,8.0,CARD,Cancelled,,0.0,51,New,South Street,Maharashtrian
+O50597,2026-06-13,C1132,R2020,Thane,1355,35.0,6.8,CARD,Delivered,5.0,271.0,35,New,The Food Lab,Burgers
+O50750,2026-07-10,C1086,R2003,Mumbai,1355,45.0,8.0,UPI,Delivered,5.0,271.0,51,New,Dosa House,North Indian
+O50645,2026-02-01,C1094,R2016,Pune,1360,20.0,2.8,UPI,Delivered,3.0,68.0,36,Returning,Tandoori Tales,Burgers
+O50225,2026-08-14,C1044,R2028,Mumbai,1362,41.0,5.9,CARD,Delivered,3.0,272.0,40,Returning,Sweet & Spice,Fast Food
+O50367,2026-03-29,C1040,R2020,Thane,1362,47.0,2.4,UPI,Delivered,5.0,68.0,58,Returning,The Food Lab,Burgers
+O50688,2026-06-15,C1070,R2004,Mumbai,1364,45.0,6.2,UPI,Delivered,4.0,273.0,38,Returning,Burger Hub,North Indian
+O50205,2026-06-26,C1032,R2019,Navi Mumbai,1365,18.0,6.5,CARD,Delivered,4.0,273.0,42,New,Coastal Kitchen,Biryani
+O50860,2026-05-16,C1021,R2023,Mumbai,1368,28.0,2.2,UPI,Delivered,4.0,274.0,53,Returning,Royal Biryani,Biryani
+O50633,2026-02-17,C1075,R2012,Pune,1372,19.0,3.7,UPI,Delivered,4.0,0.0,56,Returning,Punjabi Zaika,Burgers
+O51035,2026-06-27,C1107,R2016,Navi Mumbai,1373,12.0,6.5,UPI,Delivered,5.0,137.0,54,New,Tandoori Tales,Burgers
+O50842,2026-06-10,C1025,R2027,Mumbai,1376,30.0,0.8,CASH,Delivered,4.0,69.0,40,Returning,Mumbai Tiffin,Maharashtrian
+O50568,2026-07-15,C1020,R2013,Pune,1379,31.0,4.7,UPI,Delivered,3.0,69.0,29,New,Roll Nation,Maharashtrian
+O50051,2026-02-21,C1098,R2022,Navi Mumbai,1380,39.0,8.3,CARD,Delivered,4.0,207.0,26,Returning,Noodle Nation,Pizza
+O50341,2026-07-24,C1134,R2029,Navi Mumbai,1380,40.0,6.3,CARD,Delivered,4.0,207.0,23,New,Kitchen 24,Biryani
+O50859,2026-07-02,C1030,R2020,Mumbai,1380,34.0,5.8,UPI,Delivered,5.0,0.0,64,New,The Food Lab,Burgers
+O50145,2026-06-07,C1007,R2021,Mumbai,1386,24.0,4.4,CASH,Delivered,5.0,139.0,46,New,Wrap & Roll,Maharashtrian
+O50388,2026-08-22,C1138,R2028,Pune,1388,48.0,5.1,UPI,Delivered,4.0,139.0,61,Returning,Sweet & Spice,Fast Food
+O51170,2026-04-23,C1051,R2019,Thane,1391,36.0,5.4,UPI,Delivered,5.0,70.0,30,Returning,Coastal Kitchen,Biryani
+O50158,2026-01-15,C1026,R2019,Mumbai,1393,27.0,1.8,CARD,Delivered,5.0,70.0,39,Returning,Coastal Kitchen,Biryani
+O50117,2026-01-22,C1078,R2020,Mumbai,1397,45.0,3.4,CASH,Delivered,4.0,279.0,32,New,The Food Lab,Burgers
+O50768,2026-05-28,C1120,R2018,Mumbai,1397,20.0,6.3,CARD,Delivered,5.0,70.0,42,Returning,Street Chaat,Biryani
+O50535,2026-07-02,C1111,R2002,Thane,1398,15.0,3.3,CARD,Delivered,5.0,70.0,49,New,Urban Tadka,Maharashtrian
+O50086,2026-07-19,C1072,R2026,Mumbai,1399,34.0,7.1,UPI,Pending,,280.0,48,New,Grill House,Fast Food
+O50649,2026-03-31,C1051,R2016,Thane,1399,43.0,4.2,UPI,Delivered,5.0,0.0,37,Returning,Tandoori Tales,Burgers
+O50903,2026-06-10,C1134,R2025,Navi Mumbai,1401,27.0,4.8,UPI,Delivered,4.0,280.0,44,New,Desi Rasoi,Biryani
+O51125,2026-05-19,C1030,R2017,Mumbai,1401,60.0,4.6,CARD,Delivered,4.0,70.0,37,New,Pasta Corner,Multi-Cuisine
+O50798,2026-05-02,C1047,R2012,Thane,1402,21.0,7.1,UPI,Delivered,4.0,70.0,33,New,Punjabi Zaika,Burgers
+O50027,2026-08-21,C1136,R2002,Mumbai,1405,12.0,5.5,UPI,Delivered,4.0,211.0,39,New,Urban Tadka,Maharashtrian
+O50368,2026-08-19,C1017,R2019,Thane,1411,29.0,2.7,UPI,Delivered,4.0,282.0,48,New,Coastal Kitchen,Biryani
+O50218,2026-07-07,C1130,R2028,Mumbai,1415,12.0,12.0,CARD,Delivered,4.0,283.0,37,Returning,Sweet & Spice,Fast Food
+O50983,2026-07-11,C1026,R2017,Mumbai,1415,38.0,4.5,CASH,Delivered,5.0,212.0,52,Returning,Pasta Corner,Multi-Cuisine
+O50710,2026-05-22,C1082,R2010,Mumbai,1416,44.0,4.9,WALLET,Cancelled,,0.0,33,Returning,Cafe Aroma,Pizza
+O51120,2026-05-10,C1146,R2008,Navi Mumbai,1417,35.0,5.3,UPI,Delivered,5.0,283.0,37,New,Curry Culture,Burgers
+O50490,2026-03-12,C1078,R2015,Mumbai,1419,34.0,9.4,CARD,Delivered,2.0,142.0,30,New,Maharaja Meals,Pizza
+O50691,2026-01-24,C1045,R2001,Pune,1419,50.0,5.6,CARD,Pending,,142.0,39,New,Spice Route,Burgers
+O50584,2026-04-17,C1149,R2006,Thane,1424,53.0,5.6,CARD,Delivered,4.0,214.0,62,New,Biryani Bowl,Maharashtrian
+O50290,2026-05-01,C1101,R2009,Navi Mumbai,1425,28.0,3.2,UPI,Delivered,3.0,71.0,43,New,The Sandwich Co,North Indian
+O50450,2026-03-14,C1005,R2002,Pune,1425,49.0,5.3,CARD,Delivered,2.0,0.0,34,New,Urban Tadka,Maharashtrian
+O50079,2026-08-14,C1099,R2026,Mumbai,1426,37.0,5.7,CASH,Delivered,3.0,0.0,47,New,Grill House,Fast Food
+O50811,2026-07-27,C1114,R2021,Thane,1426,32.0,0.8,CASH,Delivered,5.0,285.0,27,Returning,Wrap & Roll,Maharashtrian
+O50137,2026-03-31,C1039,R2029,Navi Mumbai,1428,61.0,4.8,UPI,Delivered,5.0,0.0,35,Returning,Kitchen 24,Biryani
+O50715,2026-06-23,C1147,R2028,Pune,1429,46.0,0.8,UPI,Delivered,4.0,71.0,36,Returning,Sweet & Spice,Fast Food
+O50595,2026-03-22,C1080,R2018,Mumbai,1430,19.0,5.7,CASH,Delivered,5.0,214.0,53,New,Street Chaat,Biryani
+O50583,2026-04-22,C1103,R2020,Pune,1431,22.0,4.4,UPI,Delivered,5.0,143.0,25,New,The Food Lab,Burgers
+O50266,2026-04-04,C1065,R2014,Mumbai,1434,12.0,5.0,CASH,Delivered,5.0,143.0,43,New,Healthy Bites,Fast Food
+O50747,2026-08-18,C1144,R2020,Mumbai,1436,23.0,5.3,CARD,Delivered,3.0,72.0,38,New,The Food Lab,Burgers
+O50607,2026-06-23,C1150,R2002,Thane,1444,52.0,1.7,UPI,Delivered,5.0,289.0,35,New,Urban Tadka,Maharashtrian
+O50739,2026-01-22,C1005,R2019,Pune,1445,23.0,7.7,UPI,Delivered,5.0,289.0,50,New,Coastal Kitchen,Biryani
+O50779,2026-08-20,C1131,R2009,Pune,1445,44.0,3.0,CARD,Delivered,5.0,289.0,57,New,The Sandwich Co,North Indian
+O50162,2026-04-24,C1122,R2017,Mumbai,1446,23.0,4.2,UPI,Delivered,4.0,72.0,48,Returning,Pasta Corner,Multi-Cuisine
+O50483,2026-07-29,C1124,R2026,Pune,1450,43.0,3.6,CASH,Delivered,5.0,290.0,66,New,Grill House,Fast Food
+O50506,2026-06-10,C1149,R2012,Thane,1459,39.0,3.5,CARD,Delivered,5.0,292.0,48,New,Punjabi Zaika,Burgers
+O50867,2026-07-12,C1023,R2025,Mumbai,1461,52.0,5.9,UPI,Delivered,5.0,292.0,56,New,Desi Rasoi,Biryani
+O50451,2026-08-30,C1094,R2022,Pune,1462,22.0,2.0,UPI,Delivered,4.0,219.0,46,Returning,Noodle Nation,Pizza
+O50157,2026-05-25,C1137,R2003,Navi Mumbai,1464,17.0,4.0,WALLET,Delivered,3.0,146.0,33,Returning,Dosa House,North Indian
+O50176,2026-03-27,C1147,R2008,Pune,1473,37.0,2.0,UPI,Delivered,5.0,0.0,43,Returning,Curry Culture,Burgers
+O50619,2026-08-21,C1116,R2018,Pune,1473,36.0,2.0,CARD,Cancelled,,147.0,44,Returning,Street Chaat,Biryani
+O50957,2026-07-18,C1016,R2008,Mumbai,1479,21.0,5.3,CASH,Cancelled,,222.0,30,New,Curry Culture,Burgers
+O50447,2026-03-21,C1028,R2005,Mumbai,1480,26.0,8.3,CASH,Delivered,4.0,0.0,57,Returning,Pizza Point,Pizza
+O50270,2026-04-18,C1084,R2020,Mumbai,1488,33.0,5.2,UPI,Delivered,5.0,298.0,36,New,The Food Lab,Burgers
+O50910,2026-01-07,C1100,R2016,Mumbai,1490,25.0,1.4,UPI,Delivered,4.0,149.0,30,New,Tandoori Tales,Burgers
+O50184,2026-02-04,C1143,R2002,Mumbai,1491,36.0,4.9,CARD,Delivered,4.0,224.0,32,Returning,Urban Tadka,Maharashtrian
+O50455,2026-05-03,C1138,R2010,Pune,1493,36.0,7.7,CARD,Delivered,5.0,75.0,66,Returning,Cafe Aroma,Pizza
+O51150,2026-03-25,C1049,R2002,Navi Mumbai,1493,35.0,8.3,UPI,Delivered,5.0,75.0,20,Returning,Urban Tadka,Maharashtrian
+O50713,2026-01-22,C1087,R2024,Mumbai,1495,19.0,3.8,CARD,Delivered,5.0,299.0,36,Returning,Green Leaf,Pizza
+O50196,2026-05-10,C1042,R2008,Mumbai,1503,30.0,2.2,WALLET,Delivered,4.0,225.0,37,Returning,Curry Culture,Burgers
+O50493,2026-02-09,C1022,R2002,Mumbai,1507,37.0,3.5,CARD,Delivered,2.0,151.0,41,New,Urban Tadka,Maharashtrian
+O50232,2026-08-08,C1002,R2024,Mumbai,1512,29.0,1.4,UPI,Delivered,5.0,76.0,48,Returning,Green Leaf,Pizza
+O51140,2026-01-31,C1034,R2017,Pune,1516,29.0,4.0,CASH,Delivered,1.0,227.0,59,Returning,Pasta Corner,Multi-Cuisine
+O50761,2026-06-22,C1021,R2029,Mumbai,1517,15.0,1.5,CARD,Delivered,5.0,76.0,30,Returning,Kitchen 24,Biryani
+O50756,2026-02-19,C1099,R2014,Mumbai,1520,36.0,4.8,UPI,Delivered,5.0,228.0,55,New,Healthy Bites,Fast Food
+O50031,2026-05-09,C1072,R2029,Mumbai,1528,27.0,1.9,UPI,Delivered,5.0,153.0,40,New,Kitchen 24,Biryani
+O50020,2026-05-22,C1086,R2001,Mumbai,1530,34.0,4.4,CARD,Delivered,4.0,230.0,45,New,Spice Route,Burgers
+O50406,2026-08-22,C1042,R2004,Mumbai,1530,40.0,4.6,CARD,Delivered,4.0,153.0,51,Returning,Burger Hub,North Indian
+O50965,2026-03-13,C1149,R2026,Thane,1532,34.0,4.1,UPI,Delivered,3.0,77.0,32,New,Grill House,Fast Food
+O50547,2026-08-06,C1132,R2023,Thane,1534,50.0,3.8,WALLET,Delivered,5.0,77.0,41,New,Royal Biryani,Biryani
+O50778,2026-01-04,C1066,R2011,Mumbai,1535,40.0,8.1,UPI,Delivered,4.0,230.0,25,Returning,South Street,Maharashtrian
+O51176,2026-08-29,C1030,R2021,Mumbai,1539,33.0,2.6,CARD,Delivered,1.0,308.0,47,New,Wrap & Roll,Maharashtrian
+O50219,2026-05-06,C1005,R2002,Pune,1540,52.0,4.8,UPI,Pending,,0.0,49,New,Urban Tadka,Maharashtrian
+O50004,2026-05-16,C1038,R2003,Mumbai,1546,31.0,3.2,UPI,Delivered,5.0,309.0,40,New,Dosa House,North Indian
+O50392,2026-04-07,C1065,R2018,Mumbai,1546,37.0,6.5,UPI,Delivered,4.0,309.0,39,New,Street Chaat,Biryani
+O51003,2026-06-17,C1072,R2008,Mumbai,1548,40.0,4.5,UPI,Delivered,5.0,155.0,48,New,Curry Culture,Burgers
+O50131,2026-04-06,C1089,R2014,Mumbai,1551,33.0,1.8,UPI,Delivered,5.0,0.0,26,Returning,Healthy Bites,Fast Food
+O50434,2026-05-03,C1087,R2013,Mumbai,1552,31.0,4.4,CASH,Delivered,4.0,155.0,51,Returning,Roll Nation,Maharashtrian
+O50818,2026-01-08,C1107,R2018,Navi Mumbai,1554,27.0,7.1,UPI,Delivered,5.0,155.0,44,New,Street Chaat,Biryani
+O51162,2026-06-12,C1069,R2015,Navi Mumbai,1554,47.0,8.0,UPI,Delivered,5.0,233.0,33,New,Maharaja Meals,Pizza
+O50855,2026-01-21,C1108,R2017,Navi Mumbai,1555,25.0,4.9,UPI,Delivered,5.0,233.0,47,Returning,Pasta Corner,Multi-Cuisine
+O50932,2026-03-16,C1119,R2009,Mumbai,1564,19.0,2.4,CASH,Delivered,5.0,78.0,42,Returning,The Sandwich Co,North Indian
+O50475,2026-06-14,C1091,R2020,Thane,1567,36.0,5.2,UPI,Delivered,5.0,0.0,36,New,The Food Lab,Burgers
+O50081,2026-01-31,C1074,R2012,Navi Mumbai,1568,48.0,2.0,UPI,Delivered,5.0,314.0,43,Returning,Punjabi Zaika,Burgers
+O50223,2026-01-24,C1050,R2024,Pune,1575,37.0,4.3,WALLET,Delivered,4.0,79.0,33,New,Green Leaf,Pizza
+O50342,2026-01-12,C1093,R2001,Mumbai,1576,34.0,5.5,UPI,Delivered,5.0,158.0,55,Returning,Spice Route,Burgers
+O50485,2026-06-09,C1010,R2027,Mumbai,1577,52.0,3.5,UPI,Delivered,4.0,237.0,51,Returning,Mumbai Tiffin,Maharashtrian
+O50238,2026-02-28,C1008,R2007,Thane,1578,26.0,4.9,CASH,Delivered,5.0,79.0,36,Returning,Wok Express,Chinese
+O51021,2026-01-23,C1141,R2019,Pune,1578,28.0,5.7,UPI,Delivered,5.0,0.0,34,Returning,Coastal Kitchen,Biryani
+O50161,2026-02-06,C1010,R2026,Mumbai,1579,13.0,4.2,CARD,Delivered,4.0,79.0,38,Returning,Grill House,Fast Food
+O51037,2026-04-08,C1126,R2011,Pune,1585,34.0,6.3,CARD,Delivered,5.0,317.0,52,Returning,South Street,Maharashtrian
+O50029,2026-05-31,C1113,R2004,Mumbai,1587,54.0,1.7,CARD,Delivered,5.0,159.0,64,Returning,Burger Hub,North Indian
+O50318,2026-02-17,C1054,R2019,Thane,1590,21.0,2.6,CARD,Delivered,3.0,0.0,49,Returning,Coastal Kitchen,Biryani
+O50118,2026-07-02,C1125,R2013,Mumbai,1591,23.0,2.8,CARD,Delivered,4.0,159.0,38,New,Roll Nation,Maharashtrian
+O50858,2026-03-12,C1076,R2024,Pune,1592,28.0,5.8,CARD,Delivered,4.0,80.0,60,Returning,Green Leaf,Pizza
+O50301,2026-02-11,C1073,R2006,Mumbai,1593,29.0,7.0,UPI,Delivered,4.0,159.0,46,New,Biryani Bowl,Maharashtrian
+O50845,2026-01-28,C1025,R2004,Mumbai,1595,38.0,7.5,CASH,Delivered,3.0,160.0,38,Returning,Burger Hub,North Indian
+O50774,2026-07-19,C1058,R2020,Thane,1601,51.0,2.9,UPI,Delivered,2.0,320.0,36,New,The Food Lab,Burgers
+O50033,2026-07-20,C1046,R2003,Mumbai,1609,21.0,5.4,UPI,Delivered,5.0,0.0,44,Returning,Dosa House,North Indian
+O50692,2026-05-06,C1107,R2011,Navi Mumbai,1627,41.0,1.7,UPI,Delivered,3.0,244.0,61,New,South Street,Maharashtrian
+O50773,2026-03-02,C1125,R2020,Mumbai,1634,15.0,2.9,UPI,Delivered,5.0,82.0,30,New,The Food Lab,Burgers
+O50491,2026-04-22,C1124,R2030,Pune,1641,12.0,6.0,UPI,Delivered,5.0,164.0,25,New,Food Junction,Multi-Cuisine
+O50931,2026-06-28,C1124,R2030,Pune,1643,25.0,3.5,UPI,Delivered,2.0,329.0,46,New,Food Junction,Multi-Cuisine
+O50881,2026-02-15,C1047,R2029,Thane,1644,21.0,7.5,CARD,Delivered,5.0,0.0,46,New,Kitchen 24,Biryani
+O50008,2026-05-06,C1045,R2019,Pune,1651,13.0,4.7,UPI,Cancelled,,0.0,29,New,Coastal Kitchen,Biryani
+O50058,2026-01-20,C1141,R2013,Pune,1653,26.0,6.4,CARD,Delivered,5.0,83.0,35,Returning,Roll Nation,Maharashtrian
+O50114,2026-07-05,C1141,R2016,Pune,1658,40.0,4.2,UPI,Delivered,2.0,166.0,42,Returning,Tandoori Tales,Burgers
+O50883,2026-04-15,C1124,R2003,Pune,1662,34.0,8.9,UPI,Delivered,5.0,83.0,47,New,Dosa House,North Indian
+O50424,2026-05-28,C1008,R2028,Thane,1677,59.0,4.7,UPI,Delivered,4.0,168.0,33,Returning,Sweet & Spice,Fast Food
+O50877,2026-04-09,C1033,R2007,Mumbai,1677,46.0,7.1,WALLET,Delivered,5.0,168.0,27,New,Wok Express,Chinese
+O50203,2026-07-23,C1102,R2013,Pune,1679,41.0,1.8,UPI,Delivered,5.0,336.0,50,Returning,Roll Nation,Maharashtrian
+O50111,2026-08-23,C1015,R2007,Mumbai,1683,43.0,4.1,CASH,Delivered,3.0,252.0,36,New,Wok Express,Chinese
+O50160,2026-07-11,C1015,R2008,Mumbai,1690,27.0,4.4,UPI,Delivered,5.0,84.0,46,New,Curry Culture,Burgers
+O50214,2026-01-30,C1070,R2010,Mumbai,1690,37.0,4.5,CASH,Cancelled,,338.0,51,Returning,Cafe Aroma,Pizza
+O50247,2026-05-13,C1121,R2021,Mumbai,1691,48.0,1.9,CARD,Delivered,4.0,169.0,56,Returning,Wrap & Roll,Maharashtrian
+O51018,2026-08-06,C1035,R2001,Mumbai,1694,23.0,7.1,UPI,Delivered,5.0,169.0,38,Returning,Spice Route,Burgers
+O50006,2026-06-07,C1128,R2002,Thane,1706,33.0,4.5,CARD,Delivered,4.0,171.0,33,Returning,Urban Tadka,Maharashtrian
+O50100,2026-03-22,C1123,R2017,Mumbai,1710,23.0,4.6,UPI,Delivered,5.0,342.0,56,New,Pasta Corner,Multi-Cuisine
+O50208,2026-05-31,C1097,R2016,Navi Mumbai,1710,43.0,7.1,WALLET,Delivered,5.0,171.0,41,Returning,Tandoori Tales,Burgers
+O50124,2026-06-22,C1144,R2019,Mumbai,1714,30.0,8.0,CARD,Delivered,4.0,0.0,36,New,Coastal Kitchen,Biryani
+O50261,2026-04-08,C1104,R2008,Thane,1717,21.0,3.0,CASH,Delivered,5.0,0.0,48,Returning,Curry Culture,Burgers
+O50958,2026-03-08,C1062,R2015,Thane,1723,26.0,7.6,CARD,Delivered,3.0,86.0,42,New,Maharaja Meals,Pizza
+O50501,2026-07-11,C1039,R2026,Navi Mumbai,1729,39.0,10.1,CARD,Delivered,5.0,173.0,39,Returning,Grill House,Fast Food
+O50521,2026-02-01,C1027,R2023,Pune,1735,41.0,0.8,UPI,Delivered,4.0,260.0,59,New,Royal Biryani,Biryani
+O50345,2026-04-02,C1060,R2025,Mumbai,1745,43.0,2.0,UPI,Delivered,2.0,174.0,50,New,Desi Rasoi,Biryani
+O50639,2026-03-08,C1061,R2018,Mumbai,1749,55.0,3.3,UPI,Delivered,4.0,0.0,39,New,Street Chaat,Biryani
+O51024,2026-04-08,C1113,R2005,Mumbai,1752,46.0,5.7,UPI,Delivered,5.0,88.0,43,Returning,Pizza Point,Pizza
+O50168,2026-08-29,C1037,R2001,Mumbai,1753,32.0,7.4,UPI,Delivered,5.0,175.0,48,New,Spice Route,Burgers
+O50979,2026-07-05,C1047,R2020,Thane,1776,51.0,3.9,CARD,Pending,,178.0,31,New,The Food Lab,Burgers
+O50799,2026-06-29,C1143,R2026,Mumbai,1782,44.0,6.2,CASH,Cancelled,,0.0,44,Returning,Grill House,Fast Food
+O50307,2026-05-22,C1020,R2009,Pune,1790,31.0,6.0,UPI,Delivered,3.0,90.0,47,New,The Sandwich Co,North Indian
+O50239,2026-03-16,C1150,R2021,Thane,1791,12.0,5.4,CARD,Delivered,4.0,179.0,37,New,Wrap & Roll,Maharashtrian
+O50666,2026-02-08,C1129,R2026,Mumbai,1793,32.0,4.0,UPI,Delivered,3.0,269.0,35,New,Grill House,Fast Food
+O50640,2026-08-15,C1138,R2011,Pune,1804,22.0,6.4,CARD,Delivered,5.0,361.0,41,Returning,South Street,Maharashtrian
+O50980,2026-08-16,C1015,R2020,Mumbai,1811,30.0,4.7,CARD,Delivered,5.0,181.0,57,New,The Food Lab,Burgers
+O50746,2026-03-04,C1098,R2020,Navi Mumbai,1812,39.0,2.3,CARD,Cancelled,,362.0,41,Returning,The Food Lab,Burgers
+O50446,2026-02-26,C1135,R2013,Mumbai,1814,30.0,5.7,UPI,Delivered,5.0,272.0,56,Returning,Roll Nation,Maharashtrian
+O50271,2026-03-09,C1150,R2021,Thane,1820,12.0,4.8,CARD,Delivered,5.0,182.0,44,New,Wrap & Roll,Maharashtrian
+O50921,2026-08-26,C1102,R2021,Pune,1822,36.0,3.7,CARD,Delivered,5.0,91.0,64,Returning,Wrap & Roll,Maharashtrian
+O50071,2026-04-14,C1149,R2009,Thane,1833,34.0,6.3,CARD,Delivered,2.0,183.0,46,New,The Sandwich Co,North Indian
+O51173,2026-04-23,C1059,R2015,Mumbai,1841,44.0,5.8,UPI,Delivered,4.0,184.0,32,New,Maharaja Meals,Pizza
+O51108,2026-08-29,C1065,R2023,Mumbai,1847,15.0,6.2,CARD,Delivered,3.0,92.0,32,New,Royal Biryani,Biryani
+O51052,2026-07-05,C1147,R2014,Pune,1871,26.0,8.0,CARD,Delivered,1.0,94.0,38,Returning,Healthy Bites,Fast Food
+O50939,2026-04-25,C1009,R2004,Navi Mumbai,1888,15.0,6.5,CASH,Delivered,5.0,0.0,44,Returning,Burger Hub,North Indian
+O50610,2026-04-18,C1030,R2026,Mumbai,1953,26.0,9.8,UPI,Pending,,391.0,33,New,Grill House,Fast Food
+O50770,2026-05-04,C1116,R2026,Pune,1953,61.0,0.8,UPI,Delivered,4.0,391.0,49,Returning,Grill House,Fast Food
+O50140,2026-07-12,C1056,R2003,Mumbai,1963,12.0,2.7,CARD,Delivered,4.0,393.0,33,Returning,Dosa House,North Indian
+O50262,2026-06-17,C1118,R2022,Pune,1975,47.0,5.2,UPI,Delivered,4.0,395.0,43,New,Noodle Nation,Pizza
+O50925,2026-01-30,C1131,R2027,Pune,1992,24.0,7.2,UPI,Delivered,5.0,299.0,28,New,Mumbai Tiffin,Maharashtrian
+O50401,2026-04-14,C1052,R2011,Mumbai,1994,28.0,5.2,UPI,Cancelled,,299.0,39,Returning,South Street,Maharashtrian
+O51157,2026-02-22,C1065,R2011,Mumbai,2000,44.0,4.1,UPI,Delivered,4.0,100.0,49,New,South Street,Maharashtrian
+O50277,2026-01-07,C1114,R2013,Thane,2002,23.0,2.7,UPI,Delivered,4.0,300.0,41,Returning,Roll Nation,Maharashtrian
+O50608,2026-05-29,C1109,R2015,Pune,2019,49.0,2.9,CARD,Delivered,5.0,101.0,44,New,Maharaja Meals,Pizza
+O50217,2026-05-09,C1060,R2006,Mumbai,2032,23.0,3.5,UPI,Delivered,4.0,406.0,41,New,Biryani Bowl,Maharashtrian
+O50655,2026-08-02,C1064,R2012,Mumbai,2052,16.0,6.6,UPI,Delivered,5.0,308.0,44,New,Punjabi Zaika,Burgers
+O50250,2026-08-16,C1012,R2019,Thane,2061,34.0,6.3,UPI,Delivered,4.0,206.0,52,Returning,Coastal Kitchen,Biryani
+O50933,2026-04-11,C1121,R2017,Mumbai,2090,38.0,9.1,UPI,Delivered,4.0,104.0,22,Returning,Pasta Corner,Multi-Cuisine
+O50426,2026-07-19,C1145,R2022,Pune,2124,36.0,4.7,UPI,Delivered,4.0,0.0,52,New,Noodle Nation,Pizza
+O50010,2026-07-16,C1080,R2017,Mumbai,2125,12.0,4.0,CARD,Delivered,5.0,319.0,44,New,Pasta Corner,Multi-Cuisine
+O50759,2026-02-25,C1032,R2013,Navi Mumbai,2150,40.0,3.0,UPI,Delivered,4.0,430.0,43,New,Roll Nation,Maharashtrian
+O50520,2026-04-13,C1029,R2001,Mumbai,2216,12.0,5.1,CASH,Cancelled,,332.0,46,Returning,Spice Route,Burgers
+O50171,2026-04-18,C1019,R2005,Thane,2231,52.0,5.5,UPI,Delivered,4.0,335.0,50,Returning,Pizza Point,Pizza
+O50829,2026-03-13,C1016,R2028,Mumbai,2254,21.0,4.6,CARD,Delivered,2.0,113.0,25,New,Sweet & Spice,Fast Food
+O50237,2026-07-11,C1116,R2029,Pune,2257,38.0,1.9,CASH,Delivered,4.0,339.0,63,Returning,Kitchen 24,Biryani
+O50599,2026-07-22,C1024,R2009,Pune,2290,28.0,1.2,CARD,Delivered,5.0,0.0,49,New,The Sandwich Co,North Indian
+O50772,2026-04-04,C1014,R2013,Mumbai,2312,42.0,2.7,WALLET,Delivered,4.0,231.0,45,New,Roll Nation,Maharashtrian
+O50822,2026-01-20,C1019,R2008,Thane,2369,12.0,6.8,UPI,Delivered,2.0,355.0,49,Returning,Curry Culture,Burgers
+O50391,2026-03-31,C1133,R2013,Mumbai,2394,15.0,6.4,UPI,Delivered,4.0,239.0,34,New,Roll Nation,Maharashtrian
+O50430,2026-01-29,C1087,R2021,Mumbai,2394,47.0,4.1,CASH,Delivered,3.0,479.0,35,Returning,Wrap & Roll,Maharashtrian
+O51106,2026-04-15,C1081,R2023,Pune,2424,40.0,2.1,CARD,Delivered,3.0,121.0,55,Returning,Royal Biryani,Biryani
+O50236,2026-04-07,C1030,R2022,Mumbai,2437,48.0,6.1,UPI,Delivered,3.0,0.0,41,New,Noodle Nation,Pizza
+O50183,2026-08-16,C1037,R2003,Mumbai,2500,45.0,2.8,UPI,Delivered,3.0,0.0,25,New,Dosa House,North Indian
+O50494,2026-06-11,C1032,R2005,Navi Mumbai,2500,32.0,3.6,UPI,Delivered,4.0,0.0,33,New,Pizza Point,Pizza
+O50805,2026-01-28,C1007,R2015,Mumbai,2500,42.0,5.9,CARD,Delivered,3.0,0.0,37,New,Maharaja Meals,Pizza
+O50892,2026-07-03,C1021,R2004,Mumbai,2500,35.0,3.9,UPI,Delivered,5.0,250.0,48,Returning,Burger Hub,North Indian
+O51100,2026-05-05,C1093,R2001,Mumbai,2500,29.0,5.0,UPI,Delivered,5.0,0.0,35,Returning,Spice Route,Burgers

@@ -1,0 +1,151 @@
+Customer_ID,Customer_Type,Signup_Date,City
+C1001,New,2025-04-11,Mumbai
+C1002,Returning,2026-04-10,Mumbai
+C1003,Returning,2025-09-15,Mumbai
+C1004,Returning,2026-03-15,Mumbai
+C1005,New,2025-08-01,Pune
+C1006,New,2025-09-10,Mumbai
+C1007,New,2026-05-27,Mumbai
+C1008,Returning,2025-03-05,Thane
+C1009,Returning,2025-10-27,Navi Mumbai
+C1010,Returning,2026-01-17,Mumbai
+C1011,New,2025-01-13,Mumbai
+C1012,Returning,2025-05-16,Thane
+C1013,Returning,2026-05-26,Mumbai
+C1014,New,2025-06-12,Mumbai
+C1015,New,2026-01-22,Mumbai
+C1016,New,2026-04-16,Mumbai
+C1017,New,2025-11-08,Thane
+C1018,Returning,2026-02-22,Mumbai
+C1019,Returning,2025-03-19,Thane
+C1020,New,2025-12-30,Pune
+C1021,Returning,2026-03-01,Mumbai
+C1022,New,2026-02-12,Mumbai
+C1023,New,2025-08-13,Mumbai
+C1024,New,2025-07-15,Pune
+C1025,Returning,2025-03-15,Mumbai
+C1026,Returning,2025-12-23,Mumbai
+C1027,New,2026-05-17,Pune
+C1028,Returning,2026-02-16,Mumbai
+C1029,Returning,2026-02-12,Mumbai
+C1030,New,2026-02-18,Mumbai
+C1031,Returning,2026-04-19,Mumbai
+C1032,New,2025-10-10,Navi Mumbai
+C1033,New,2025-03-16,Mumbai
+C1034,Returning,2025-02-17,Pune
+C1035,Returning,2026-02-03,Mumbai
+C1036,Returning,2026-01-21,Thane
+C1037,New,2025-09-02,Mumbai
+C1038,New,2025-08-15,Mumbai
+C1039,Returning,2025-05-01,Navi Mumbai
+C1040,Returning,2025-05-04,Thane
+C1041,New,2025-05-31,Navi Mumbai
+C1042,Returning,2025-06-20,Mumbai
+C1043,New,2025-12-12,Mumbai
+C1044,Returning,2025-04-16,Mumbai
+C1045,New,2026-04-22,Pune
+C1046,Returning,2025-07-09,Mumbai
+C1047,New,2025-02-11,Thane
+C1048,Returning,2025-07-23,Mumbai
+C1049,Returning,2025-10-23,Navi Mumbai
+C1050,New,2025-05-21,Pune
+C1051,Returning,2026-05-22,Thane
+C1052,Returning,2025-04-27,Mumbai
+C1053,Returning,2026-02-16,Mumbai
+C1054,Returning,2026-01-30,Thane
+C1055,Returning,2026-05-03,Mumbai
+C1056,Returning,2025-07-05,Mumbai
+C1057,New,2025-06-03,Navi Mumbai
+C1058,New,2025-08-23,Thane
+C1059,New,2026-02-18,Mumbai
+C1060,New,2025-02-20,Mumbai
+C1061,New,2026-06-23,Mumbai
+C1062,New,2026-01-07,Thane
+C1063,Returning,2025-11-24,Mumbai
+C1064,New,2026-07-22,Mumbai
+C1065,New,2026-05-02,Mumbai
+C1066,Returning,2026-01-15,Mumbai
+C1067,New,2026-02-07,Thane
+C1068,Returning,2025-03-02,Mumbai
+C1069,New,2026-06-27,Navi Mumbai
+C1070,Returning,2025-09-29,Mumbai
+C1071,Returning,2025-12-25,Mumbai
+C1072,New,2025-05-25,Mumbai
+C1073,New,2025-11-19,Mumbai
+C1074,Returning,2025-03-11,Navi Mumbai
+C1075,Returning,2025-12-23,Pune
+C1076,Returning,2025-10-27,Pune
+C1077,Returning,2025-09-25,Pune
+C1078,New,2025-07-23,Mumbai
+C1079,New,2026-01-30,Thane
+C1080,New,2025-05-08,Mumbai
+C1081,Returning,2026-04-03,Pune
+C1082,Returning,2026-01-19,Mumbai
+C1083,New,2025-05-11,Mumbai
+C1084,New,2025-12-27,Mumbai
+C1085,New,2025-09-02,Mumbai
+C1086,New,2025-09-09,Mumbai
+C1087,Returning,2025-05-13,Mumbai
+C1088,Returning,2025-08-15,Navi Mumbai
+C1089,Returning,2026-02-26,Mumbai
+C1090,Returning,2025-04-03,Mumbai
+C1091,New,2025-03-03,Thane
+C1092,Returning,2025-08-07,Thane
+C1093,Returning,2026-06-28,Mumbai
+C1094,Returning,2026-07-18,Pune
+C1095,Returning,2026-05-17,Pune
+C1096,Returning,2025-10-02,Mumbai
+C1097,Returning,2025-07-21,Navi Mumbai
+C1098,Returning,2026-03-27,Navi Mumbai
+C1099,New,2025-05-02,Mumbai
+C1100,New,2025-05-23,Mumbai
+C1101,New,2026-04-19,Navi Mumbai
+C1102,Returning,2025-12-12,Pune
+C1103,New,2025-12-19,Pune
+C1104,Returning,2026-03-24,Thane
+C1105,Returning,2026-05-02,Pune
+C1106,New,2025-09-30,Navi Mumbai
+C1107,New,2025-04-19,Navi Mumbai
+C1108,Returning,2025-03-09,Navi Mumbai
+C1109,New,2026-07-11,Pune
+C1110,New,2025-10-16,Thane
+C1111,New,2026-07-16,Thane
+C1112,New,2026-03-15,Pune
+C1113,Returning,2026-02-19,Mumbai
+C1114,Returning,2026-07-18,Thane
+C1115,Returning,2025-01-23,Thane
+C1116,Returning,2026-04-23,Pune
+C1117,Returning,2025-07-31,Thane
+C1118,New,2026-05-20,Pune
+C1119,Returning,2025-05-03,Mumbai
+C1120,Returning,2025-04-28,Mumbai
+C1121,Returning,2025-03-12,Mumbai
+C1122,Returning,2025-11-02,Mumbai
+C1123,New,2025-11-11,Mumbai
+C1124,New,2025-05-12,Pune
+C1125,New,2025-08-11,Mumbai
+C1126,Returning,2026-02-09,Pune
+C1127,Returning,2025-08-27,Mumbai
+C1128,Returning,2026-01-20,Thane
+C1129,New,2026-07-23,Mumbai
+C1130,Returning,2025-07-04,Mumbai
+C1131,New,2026-04-18,Pune
+C1132,New,2026-03-09,Thane
+C1133,New,2025-05-26,Mumbai
+C1134,New,2025-08-29,Navi Mumbai
+C1135,Returning,2025-09-18,Mumbai
+C1136,New,2026-05-21,Mumbai
+C1137,Returning,2025-05-28,Navi Mumbai
+C1138,Returning,2025-03-01,Pune
+C1139,New,2025-02-09,Mumbai
+C1140,Returning,2026-03-05,Pune
+C1141,Returning,2026-02-27,Pune
+C1142,New,2026-06-21,Thane
+C1143,Returning,2025-11-17,Mumbai
+C1144,New,2025-05-11,Mumbai
+C1145,New,2025-11-10,Pune
+C1146,New,2025-10-20,Navi Mumbai
+C1147,Returning,2026-05-02,Pune
+C1148,Returning,2026-06-06,Mumbai
+C1149,New,2026-07-30,Thane
+C1150,New,2026-04-06,Thane
